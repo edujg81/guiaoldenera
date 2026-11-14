@@ -31,6 +31,24 @@ import {
   Star
 } from 'lucide-react';
 
+const cityAssetUrls = import.meta.glob(
+  '/src/assets/icons/cities/*_city_alpha.png',
+  {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  }
+) as Record<string, string>;
+
+const CITY_IMAGE_BY_FACTION: Record<FactionId, string> = {
+  Mazmorra: 'dungeon_city_alpha.png',
+  Templo: 'human_city_alpha.png',
+  Foresta: 'nature_city_alpha.png',
+  Necrópolis: 'undead_city_alpha.png',
+  Colmena: 'demon_city_alpha.png',
+  Cisma: 'unfrozen_city_alpha.png',
+};
+
 interface TownStructuresBrowserProps {
   selectedFaction: FactionId;
   themeMode?: 'dark' | 'light';
@@ -49,6 +67,9 @@ export const TownStructuresBrowser: React.FC<TownStructuresBrowserProps> = ({
 
   const meta = FACTIONS_METADATA[selectedFaction] || FACTIONS_METADATA.Mazmorra;
   const theme = getFactionTheme(selectedFaction, themeMode);
+  const cityImageUrl = cityAssetUrls[
+    `/src/assets/icons/cities/${CITY_IMAGE_BY_FACTION[selectedFaction]}`
+  ];
 
   const categories = [
     'Todas',
@@ -232,7 +253,13 @@ export const TownStructuresBrowser: React.FC<TownStructuresBrowserProps> = ({
       {/* Header Banner & Rush Summary */}
       <div className={`p-4 sm:p-5 rounded-2xl border ${theme.borderSubtle} ${theme.bgCard} backdrop-blur-md transition-colors duration-300`}>
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-          <div>
+          <div className="flex min-w-0 items-center gap-4">
+            <img
+              src={cityImageUrl}
+              alt={`Ciudad de la facción ${meta.name}`}
+              className="w-24 h-24 sm:w-32 sm:h-32 shrink-0 object-contain"
+            />
+            <div className="min-w-0">
             <div className="flex items-center gap-2 mb-1.5 flex-wrap">
               <span className={`text-[11px] font-bold tracking-widest uppercase px-2.5 py-0.5 rounded border font-mono flex items-center gap-1.5 ${theme.bgBadge} ${theme.borderSubtle} ${theme.textAccent}`}>
                 <Castle className="w-3.5 h-3.5 text-yellow-400" />
@@ -258,6 +285,7 @@ export const TownStructuresBrowser: React.FC<TownStructuresBrowserProps> = ({
             <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-3xl">
               Explora los costes exactos, prerrequisitos estrictos y opciones de mejora disponibles para la facción <strong className={theme.textAccent}>{selectedFaction}</strong>: desde los 3 niveles del palacio cívico y los 3 niveles de fortificaciones, hasta las moradas de criaturas Tier 1 a 7 con sus ramas dobles de evolución.
             </p>
+            </div>
           </div>
 
           {/* Rush Tier 7 Cost Widget */}

@@ -109,8 +109,8 @@ export const UnitMatrix: React.FC<UnitMatrixProps> = ({
           ? 'bg-white border-slate-200 shadow-md text-slate-900'
           : `bg-black/40 ${theme.border} text-white`
       }`}>
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div>
+        <div className="flex flex-col items-start gap-4 w-full">
+          <div className="w-full">
             <div className={`text-[10px] uppercase font-mono tracking-widest font-bold mb-1 ${
               themeMode === 'light' ? 'text-purple-800' : theme.textAccent
             }`}>
@@ -126,7 +126,7 @@ export const UnitMatrix: React.FC<UnitMatrixProps> = ({
                 </h2>
               </div>
             </div>
-            <p className={`text-xs sm:text-sm mt-1 max-w-3xl leading-relaxed ${
+            <p className={`w-full text-xs sm:text-sm mt-1 leading-relaxed ${
               themeMode === 'light' ? 'text-slate-700' : 'text-slate-300'
             }`}>
               {isNeutral
@@ -134,7 +134,7 @@ export const UnitMatrix: React.FC<UnitMatrixProps> = ({
                 : <>En Olden Era, cada criatura de {meta.name} dispone de una forma <strong>Base</strong> y dos mejoras alternativas: <strong>Rama A</strong> (enfoque ofensivo o especializado) y <strong>Rama B</strong> (enfoque táctico, de control o defensivo). Alterna libremente entre ellas para comparar atributos, habilidades y recomendaciones.</>}
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-2 self-start md:self-auto shrink-0">
+          <div className="flex flex-wrap items-center gap-2 self-start w-full">
             <button
               id="view-mode-catalog"
               onClick={() => {
