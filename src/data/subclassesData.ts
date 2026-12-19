@@ -312,36 +312,31 @@ const CLASS_TYPE_MAP: Record<string, SubclassInfo['classType']> = {
   magic: 'Magia',
 };
 
-export const OFFICIAL_SUBCLASSES: SubclassInfo[] = GUIDE_SUBCLASSES
-  .map((guide) => {
-    const api = API_SUBCLASSES_DATA.find((item) => item.id === guide.id);
-    if (!api) {
-      throw new Error(`API data not found for guide id ${guide.id}`);
-    }
-
-    return {
-      id: api.id,
-      name: api.name,
-      nameEn: api.name,
-      faction: FACTION_MAP[api.faction],
-      baseClass: api.classDisplay,
-      classType: CLASS_TYPE_MAP[api.classType],
-      bonusTitle: api.description,
-      bonusEffect: api.description,
-      icon: api.icon,
-      requiredSkills: api.requiredSkills.map((skill) => ({
-        skillId: skill.skillId,
-        name: skill.skillName,
-        nameEn: skill.skillName,
-        icon: skill.icon,
-        tier: 'Experta' as const,
-      })),
-      recommendedHeroes: guide.recommendedHeroes ?? [],
-      tacticalTier: guide.tacticalTier ?? 'Tier A',
-      strategicAnalysis: guide.strategicAnalysis ?? '',
-      synergyNotes: guide.synergyNotes ?? '',
-    };
-  });
+export const OFFICIAL_SUBCLASSES: SubclassInfo[] = API_SUBCLASSES_DATA.map((api) => {
+  const guide = GUIDE_BY_ID.get(api.id);
+  return {
+    id: api.id,
+    name: api.name,
+    nameEn: api.name,
+    faction: FACTION_MAP[api.faction],
+    baseClass: api.classDisplay,
+    classType: CLASS_TYPE_MAP[api.classType],
+    bonusTitle: api.description,
+    bonusEffect: api.description,
+    icon: api.icon,
+    requiredSkills: api.requiredSkills.map((skill) => ({
+      skillId: skill.skillId,
+      name: skill.skillName,
+      nameEn: skill.skillName,
+      icon: skill.icon,
+      tier: 'Experta' as const,
+    })),
+    recommendedHeroes: guide?.recommendedHeroes ?? [],
+    tacticalTier: guide?.tacticalTier ?? 'Dato no verificado',
+    strategicAnalysis: guide?.strategicAnalysis ?? 'Dato no verificado',
+    synergyNotes: guide?.synergyNotes ?? 'Dato no verificado',
+  };
+});
 
 export const getSubclassWithGuide = (id: string): SubclassInfo | undefined => {
   return OFFICIAL_SUBCLASSES.find((subclass) => subclass.id === id);

@@ -11,6 +11,7 @@ import { MultiUnitRadarChart, MultiUnitSlot } from '../../ui/MultiUnitRadarChart
 import { parseAverageDamage } from '../../ui/UnitStatRadarChart';
 import { UnitImage } from '../../ui/UnitImage';
 import { FactionImage } from '../../ui/FactionImage';
+import { ResolvedText } from '../../ui/ResolvedText';
 import {
   isAbilityExclusiveToBranch,
   parseAbility,
@@ -1158,8 +1159,9 @@ export const CrossUnitComparator: React.FC<CrossUnitComparatorProps> = ({
                           {parsed.description && (
                             <p
                               className="text-[11px] opacity-90 leading-relaxed font-sans"
-                              dangerouslySetInnerHTML={{ __html: parsed.description }}
-                            />
+                            >
+                              <ResolvedText text={parsed.description} />
+                            </p>
                           )}
                         </li>
                       );
@@ -1179,8 +1181,9 @@ export const CrossUnitComparator: React.FC<CrossUnitComparatorProps> = ({
                           <strong className="font-semibold text-slate-200">{parsed.title}:</strong>{' '}
                           <span
                             className="text-slate-300"
-                            dangerouslySetInnerHTML={{ __html: parsed.description || parsed.raw }}
-                          />
+                          >
+                            <ResolvedText text={parsed.description || parsed.raw} />
+                          </span>
                         </div>
                       </li>
                     );

@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { OFFICIAL_SKILLS_DATA } from '../data/officialSkillsData';
 import type { ApiSkill } from '../types-api';
+import { ResolvedText } from './ui/ResolvedText';
 
 interface OfficialSkillsBrowserProps {
   themeMode?: 'dark' | 'light';
@@ -309,7 +310,7 @@ export const OfficialSkillsBrowser: React.FC<OfficialSkillsBrowserProps> = ({
                   themeMode === 'light' ? 'text-slate-700' : 'text-slate-300'
                 }`}
               >
-                {selectedSkill.level1.description}
+                <ResolvedText text={selectedSkill.level1.description} />
               </p>
             </section>
 
@@ -442,7 +443,7 @@ export const OfficialSkillsBrowser: React.FC<OfficialSkillsBrowserProps> = ({
                             : 'text-slate-300'
                         }`}
                       >
-                        {subskill.description}
+                        <ResolvedText text={subskill.description} />
                       </p>
                     </div>
                   ))}
@@ -504,7 +505,7 @@ export const OfficialSkillsBrowser: React.FC<OfficialSkillsBrowserProps> = ({
                             : 'text-slate-300'
                         }`}
                       >
-                        {subskill.description}
+                        <ResolvedText text={subskill.description} />
                       </p>
                     </div>
                   ))}

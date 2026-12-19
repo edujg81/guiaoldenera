@@ -44,6 +44,36 @@ const NEUTRAL_UNIT_EDITORIAL: Record<string, NeutralUnitEditorial> = {
     tacticalUsage: 'Análisis táctico: busca líneas de ataque que permitan alcanzar una segunda criatura con el aliento y utiliza el vuelo para sortear obstáculos y trampas.',
     idealMatchup: 'Formaciones compactas y ejércitos que dependan de hechizos de rango bajo o medio.',
   },
+  magic_dragon: {
+    role: 'Atacante mágico volador',
+    strengths: 'Es volador e inmune a todo el daño mágico. Sus aptitudes activas infligen daño mágico, pueden prender fuego o congelar objetivos, y sus aptitudes pueden asestar golpes de suerte.',
+    tacticalUsage: 'Dato no verificado',
+    idealMatchup: 'Dato no verificado',
+  },
+  mirage_dragon_copy: {
+    role: 'Copia voladora de dragón',
+    strengths: 'Es voladora, dispone de Golpe de aliento de dragón y es inmune a hechizos de rango V o inferior. Fingir muerte devuelve una formación amistosa o un cadáver a su tamaño original y reduce en 1 el tamaño de su formación.',
+    tacticalUsage: 'Dato no verificado',
+    idealMatchup: 'Dato no verificado',
+  },
+  mirage_dragon: {
+    role: 'Dragón volador de espejismos',
+    strengths: 'Es volador, dispone de Golpe de aliento de dragón y es inmune a hechizos de rango V o inferior. Sus aptitudes pueden crear espejismos o copias de criaturas.',
+    tacticalUsage: 'Dato no verificado',
+    idealMatchup: 'Dato no verificado',
+  },
+  rage_dragon: {
+    role: 'Dragón gélido de represalia',
+    strengths: 'Es inmune a hechizos de rango IV o inferior. Puede atacar cuando una criatura adyacente recibe un ataque y, al recibir daño de otra formación, inflige daño mágico y reduce su iniciativa a cero hasta el final de la siguiente ronda.',
+    tacticalUsage: 'Dato no verificado',
+    idealMatchup: 'Dato no verificado',
+  },
+  time_dragon: {
+    role: 'Dragón volador de manipulación temporal',
+    strengths: 'Es volador e inmune a hechizos de rango V o inferior, puede contraatacar ilimitadas veces por ronda y retrasa hasta la ronda siguiente el daño que recibe durante una ronda. También puede terminar la ronda actual al instante.',
+    tacticalUsage: 'Dato no verificado',
+    idealMatchup: 'Dato no verificado',
+  },
   animated_armor: {
     role: 'Defensor resistente',
     strengths: 'Reduce en un 60 % el daño cuerpo a cuerpo, a distancia y mágico.',

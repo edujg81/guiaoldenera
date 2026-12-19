@@ -8,6 +8,7 @@ import { UnitImage } from './ui/UnitImage';
 import { FactionImage } from './ui/FactionImage';
 import { ALL_UNITS_SORTED, type UnitFactionId } from '../data/unitsData';
 import { UnitCatalogTable } from './features/units/UnitCatalogTable';
+import { ResolvedText } from './ui/ResolvedText';
 import {
   isAbilityExclusiveToBranch,
   parseAbility,
@@ -850,8 +851,9 @@ export const UnitMatrix: React.FC<UnitMatrixProps> = ({
                             {parsed.description && (
                               <p
                                 className="text-[11px] opacity-90 leading-relaxed font-sans"
-                                dangerouslySetInnerHTML={{ __html: parsed.description }}
-                              />
+                              >
+                                <ResolvedText text={parsed.description} />
+                              </p>
                             )}
                           </li>
                         );
@@ -871,7 +873,7 @@ export const UnitMatrix: React.FC<UnitMatrixProps> = ({
                               </span>
                             )}
                             <strong className="font-semibold">{parsed.title}:</strong>{' '}
-                            <span dangerouslySetInnerHTML={{ __html: parsed.description || parsed.raw }} />
+                            <ResolvedText text={parsed.description || parsed.raw} />
                           </div>
                         </li>
                       );
@@ -1303,8 +1305,9 @@ export const UnitMatrix: React.FC<UnitMatrixProps> = ({
                         {parsed.description && (
                           <p
                             className="text-xs opacity-90 leading-relaxed font-sans"
-                            dangerouslySetInnerHTML={{ __html: parsed.description }}
-                          />
+                          >
+                            <ResolvedText text={parsed.description} />
+                          </p>
                         )}
                       </li>
                     );
@@ -1324,7 +1327,7 @@ export const UnitMatrix: React.FC<UnitMatrixProps> = ({
                           </span>
                         )}
                         <strong className="font-semibold">{parsed.title}:</strong>{' '}
-                        <span dangerouslySetInnerHTML={{ __html: parsed.description || parsed.raw }} />
+                        <ResolvedText text={parsed.description || parsed.raw} />
                       </div>
                     </li>
                   );

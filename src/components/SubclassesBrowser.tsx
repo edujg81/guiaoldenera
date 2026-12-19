@@ -3,6 +3,7 @@ import { OFFICIAL_SUBCLASSES } from '../data/subclassesData';
 import { SubclassInfo } from '../types';
 import { useStickyState } from '../utils/useStickyState';
 import { FactionId, getFactionTheme } from '../data/factionDataProvider';
+import { ResolvedText } from './ui/ResolvedText';
 import { Award, Shield, Zap, Sparkles, Filter, ChevronRight, CheckCircle2, AlertCircle, Coins, Flame, BookOpen, Star } from 'lucide-react';
 
 interface SubclassesBrowserProps {
@@ -306,12 +307,12 @@ export const SubclassesBrowser: React.FC<SubclassesBrowserProps> = ({
               <div className={`text-base sm:text-lg font-bold font-serif ${
                 themeMode === 'light' ? 'text-slate-900' : 'text-white'
               }`}>
-                {activeSubclass.bonusTitle}
+                <ResolvedText text={activeSubclass.bonusTitle} />
               </div>
               <p className={`text-xs leading-relaxed font-sans ${
                 themeMode === 'light' ? 'text-slate-800' : 'text-slate-200'
               }`}>
-                {activeSubclass.bonusEffect}
+                <ResolvedText text={activeSubclass.bonusEffect} />
               </p>
             </div>
 
@@ -386,7 +387,7 @@ export const SubclassesBrowser: React.FC<SubclassesBrowserProps> = ({
                 <p className={`text-[11px] leading-relaxed font-sans ${
                   themeMode === 'light' ? 'text-slate-700' : 'text-slate-300'
                 }`}>
-                  {activeSubclass.strategicAnalysis}
+                  <ResolvedText text={activeSubclass.strategicAnalysis} />
                 </p>
               </div>
 

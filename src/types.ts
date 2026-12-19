@@ -332,7 +332,7 @@ export interface SubclassInfo {
   bonusEffect: string;
   requiredSkills: SubclassRequiredSkill[];
   recommendedHeroes: string[];
-  tacticalTier: 'Tier S+' | 'Tier S' | 'Tier A+' | 'Tier A' | 'Tier A (Económica)' | 'Tier S (Anti-Mago)';
+  tacticalTier: 'Tier S+' | 'Tier S' | 'Tier A+' | 'Tier A' | 'Tier A (Económica)' | 'Tier S (Anti-Mago)' | 'Dato no verificado';
   strategicAnalysis: string;
   synergyNotes: string;
 }

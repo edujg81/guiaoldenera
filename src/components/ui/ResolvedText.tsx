@@ -1,4 +1,5 @@
 import React from 'react';
+import unitDamageIcon from '../../assets/icons/unit_stats/unit_damage.png';
 
 /**
  * Props para el componente ResolvedText.
@@ -18,7 +19,7 @@ interface ResolvedTextProps {
 export const ResolvedText: React.FC<ResolvedTextProps> = ({ text, className = '' }) => {
   if (!text) return null;
 
-  type FormatTag = 'resolved' | 'b' | 'strong' | 'i' | 'em';
+  type FormatTag = 'resolved' | 'b' | 'strong' | 'i' | 'em' | 'positive' | 'negative';
   interface NodeFrame {
     tag: FormatTag | null;
     children: React.ReactNode[];
@@ -27,7 +28,7 @@ export const ResolvedText: React.FC<ResolvedTextProps> = ({ text, className = ''
 
   const root: NodeFrame = { tag: null, children: [], key: 0 };
   const stack = [root];
-  const tokens = text.split(/(<\/?(?:resolved|b|strong|i|em)\s*>|<br\s*\/?>)/gi);
+  const tokens = text.split(/(\[icon:PDMG\]|<\/?(?:resolved|b|strong|i|em|style(?:=(?:Positive_effect|Negative_effect))?)\s*>|<br\s*\/?>)/gi);
   let keyCounter = 1;
 
   const createNode = (frame: NodeFrame): React.ReactNode => {
@@ -41,6 +42,10 @@ export const ResolvedText: React.FC<ResolvedTextProps> = ({ text, className = ''
       case 'i':
       case 'em':
         return <em key={frame.key} className="italic">{children}</em>;
+      case 'positive':
+        return <span key={frame.key} className="text-emerald-400">{children}</span>;
+      case 'negative':
+        return <span key={frame.key} className="text-rose-400">{children}</span>;
       default:
         return children;
     }
@@ -54,16 +59,36 @@ export const ResolvedText: React.FC<ResolvedTextProps> = ({ text, className = ''
       continue;
     }
 
-    const tagMatch = token.match(/^<(\/?)(resolved|b|strong|i|em)\s*>$/i);
+    if (/^\[icon:PDMG\]$/i.test(token)) {
+      stack[stack.length - 1].children.push(
+        <img
+          key={keyCounter++}
+          src={unitDamageIcon}
+          alt="Puntos de daño"
+          title="Puntos de daño"
+          className="inline-block h-4 w-4 align-[-0.2em] object-contain"
+        />
+      );
+      continue;
+    }
+
+    const tagMatch = token.match(/^<(\/?)(resolved|b|strong|i|em|style(?:=(Positive_effect|Negative_effect))?)\s*>$/i);
     if (!tagMatch) {
       stack[stack.length - 1].children.push(token);
       continue;
     }
 
     const [, closing, rawTag] = tagMatch;
-    const tag = rawTag.toLowerCase() as FormatTag;
+    const normalizedTag = rawTag.toLowerCase();
+    const tag = normalizedTag === 'style=positive_effect'
+      ? 'positive'
+      : normalizedTag === 'style=negative_effect'
+      ? 'negative'
+      : normalizedTag as FormatTag | 'style';
     if (closing) {
-      if (stack.length > 1 && stack[stack.length - 1].tag === tag) {
+      const currentTag = stack[stack.length - 1].tag;
+      const closesStyle = tag === 'style' && (currentTag === 'positive' || currentTag === 'negative');
+      if (stack.length > 1 && (currentTag === tag || closesStyle)) {
         const frame = stack.pop();
         if (frame) stack[stack.length - 1].children.push(createNode(frame));
       } else {

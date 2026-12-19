@@ -12228,6 +12228,7 @@ function selectEighthSkill(
   const initialSkillIds = new Set(hero.startingSkills.map((skill) => skill.skillId));
   const ranked = API_SKILLS_DATA
     .filter((skill) => !usedSkillIds.has(skill.id))
+    .filter((skill) => skill.skillType === 'Class' || skill.skillType === 'Common' || skill.skillType === 'Faction')
     .filter((skill) => skill.skillType !== 'Faction' || initialSkillIds.has(skill.id))
     .map((skill) => {
       const focus = getEffectFocus(cleanDescription(skill.level1.description));
