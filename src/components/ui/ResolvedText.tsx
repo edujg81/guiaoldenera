@@ -80,14 +80,17 @@ export const ResolvedText: React.FC<ResolvedTextProps> = ({ text, className = ''
 
     const [, closing, rawTag] = tagMatch;
     const normalizedTag = rawTag.toLowerCase();
-    const tag = normalizedTag === 'style=positive_effect'
-      ? 'positive'
-      : normalizedTag === 'style=negative_effect'
-      ? 'negative'
-      : normalizedTag as FormatTag | 'style';
+    const tag: FormatTag | null =
+      normalizedTag === 'style=positive_effect'
+        ? 'positive'
+        : normalizedTag === 'style=negative_effect'
+          ? 'negative'
+          : normalizedTag === 'style'
+            ? null
+            : normalizedTag as FormatTag;
     if (closing) {
       const currentTag = stack[stack.length - 1].tag;
-      const closesStyle = tag === 'style' && (currentTag === 'positive' || currentTag === 'negative');
+      const closesStyle = tag === null && (currentTag === 'positive' || currentTag === 'negative');
       if (stack.length > 1 && (currentTag === tag || closesStyle)) {
         const frame = stack.pop();
         if (frame) stack[stack.length - 1].children.push(createNode(frame));

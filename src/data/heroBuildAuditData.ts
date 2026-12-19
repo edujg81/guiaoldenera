@@ -62,7 +62,7 @@ export const HERO_BUILD_AUDIT: Record<string, HeroBuildAudit> = {
         "advancedSubskillId": "sub_skill_battle_artistry_3",
         "advancedWhy": "Esgrima da ataque y defensa, de modo que el héroe no solo pega más, sino que también se mantiene más estable mientras ejecuta su plan de presión.",
         "expertSubskillId": "sub_skill_battle_artistry_1",
-        "expertWhy": "Golpe sin esfuerzo reduce la carga de concentración, permitiendo que el héroe recurra al golpe heroico con más frecuencia en la secuencia decisiva del combate.",
+        "expertWhy": "Ejecución destruye al objetivo si queda con 15 % o menos de su tamaño inicial después de un golpe heroico.",
       },
       {
         "skillId": "skill_tactics",
@@ -2179,7 +2179,7 @@ export const HERO_BUILD_AUDIT: Record<string, HeroBuildAudit> = {
         "appearanceChance": null,
         "why": "Combate es inicial y aumenta daño físico; encaja con la especialización 'Golpe venenoso' porque el golpe heroico debe ser lo más fuerte posible.",
         "advancedSubskillId": "sub_skill_battle_artistry_2",
-        "advancedWhy": "Esgrima (+2 Ataque, +2 Defensa) mejora la línea de vanguardia sin diluir la identidad ofensiva.",
+        "advancedWhy": "Esgrima (+1 Ataque, +1 Defensa) mejora la línea de vanguardia sin diluir la identidad ofensiva.",
         "expertSubskillId": "sub_skill_battle_artistry_1",
         "expertWhy": "Golpe poderoso aumenta el daño del golpe heroico, que es la mecánica central de Aguijón (daño base + veneno acumulativo).",
       },

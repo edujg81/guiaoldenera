@@ -36,7 +36,7 @@ export const SKILL_SELECTION_GUIDES: Record<string, SubskillSelectionGuide> = {
       recommendedName: 'Golpe poderoso',
       why: 'Aumenta el daño de Golpe heroico en un 10% adicional por nivel del héroe. Permite eliminar pilas completas de criaturas neutrales sin arriesgar tropas.',
       alternativeChoice: 'Esgrima',
-      alternativeCondition: '+2 Ataque y +2 Defensa directos. Ideal si buscas potenciar de forma plana a todo tu ejército en lugar del daño activo del héroe.',
+      alternativeCondition: '+1 Ataque y +1 Defensa directos. Ideal si buscas potenciar de forma plana a todo tu ejército en lugar del daño activo del héroe.',
     },
     expert: {
       recommendedName: 'Golpe de confusión',
@@ -424,7 +424,7 @@ export const SKILL_SELECTION_GUIDES: Record<string, SubskillSelectionGuide> = {
   'skill_wisdom': {
     advanced: {
       recommendedName: 'Brillo del taumaturgo',
-      why: '+2 de poder de hechizo y conocimiento directos, aumentando la potencia de los conjuros y la reserva de maná.',
+      why: '+1 de poder de hechizo y conocimiento directos, aumentando la potencia de los conjuros y la reserva de maná.',
       alternativeChoice: 'Antimago',
       alternativeCondition: 'Los hechizos enemigos cuestan +4 de maná adicional.',
     },
@@ -439,13 +439,13 @@ export const SKILL_SELECTION_GUIDES: Record<string, SubskillSelectionGuide> = {
   'skill_tactics': {
     advanced: {
       recommendedName: 'Uno para todos',
-      why: 'Las criaturas aliadas obtienen +2 de ataque (+4 con Ofensiva) por cada enemigo adyacente. Ideal para tropas que combaten rodeadas como Minotauros o Hidras.',
+      why: 'Las criaturas aliadas obtienen +1 de ataque (+2 con Ofensiva) por cada enemigo adyacente. Ideal para tropas que combaten rodeadas como Minotauros o Hidras.',
       alternativeChoice: 'Presa fácil',
       alternativeCondition: 'Otorga +2 de iniciativa a todo el ejército cuando una unidad enemiga espera en su turno.',
     },
     expert: {
       recommendedName: 'Todos para uno',
-      why: 'Las criaturas aliadas obtienen +2 de defensa (+4 con Defensa) por cada aliado adyacente. Forma un muro defensivo impenetrable protegiendo a los tiradores.',
+      why: 'Las criaturas aliadas obtienen +1 de defensa (+2 con Defensa) por cada aliado adyacente. Forma un muro defensivo impenetrable protegiendo a los tiradores.',
       alternativeChoice: 'Domino de estocada',
       alternativeCondition: 'Al matar a un enemigo con un contraataque, se reinician los contraataques durante esa ronda.',
     },
@@ -466,9 +466,9 @@ export const HERO_SUBSKILL_CHOICES: Record<string, HeroSubskillChoice[]> = {
     {
       skillName: 'Tácticas (Experta)',
       advancedSubskill: 'Uno para todos',
-      advancedReason: 'Otorga +2 de ataque (+4 con Ofensiva) por cada enemigo adyacente, potenciando la defensa cerrada de los guardianes de las Medusas.',
+      advancedReason: 'Otorga +1 de ataque (+2 con Ofensiva) por cada enemigo adyacente, potenciando la defensa cerrada de los guardianes de las Medusas.',
       expertSubskill: 'Todos para uno',
-      expertReason: 'Otorga +2 de defensa por cada aliado adyacente, formando un bloque defensivo impenetrable frente a la batería de tiradores.',
+      expertReason: 'Otorga +1 de defensa por cada aliado adyacente, formando un bloque defensivo impenetrable frente a la batería de tiradores.',
     },
     {
       skillName: 'Fuerza del Triunvirato (Experta)',
@@ -509,7 +509,7 @@ export const HERO_SUBSKILL_CHOICES: Record<string, HeroSubskillChoice[]> = {
     {
       skillName: 'Combate (Experta)',
       advancedSubskill: 'Esgrima',
-      advancedReason: '+2 Ataque y +2 Defensa directos para potenciar de forma plana la fuerza bruta de los Minotauros.',
+      advancedReason: '+1 Ataque y +1 Defensa directos para potenciar de forma plana la fuerza bruta de los Minotauros.',
       expertSubskill: 'Golpe de confusión',
       expertReason: 'Anula contraataques para que los Minotauros de Vanguardia ejecuten su carga demoledora con cero bajas aliadas.',
     },
@@ -611,7 +611,7 @@ export const HERO_SUBSKILL_CHOICES: Record<string, HeroSubskillChoice[]> = {
     {
       skillName: 'Combate (Experta)',
       advancedSubskill: 'Esgrima',
-      advancedReason: '+2 Ataque y +2 Defensa para el héroe y tropas aliadas.',
+      advancedReason: '+1 Ataque y +1 Defensa para el héroe y tropas aliadas.',
       expertSubskill: 'Emoción de la batalla',
       expertReason: 'Matar a una tropa con Golpe heroico permite encadenar un segundo golpe en la misma ronda.',
     },
@@ -750,7 +750,7 @@ export const HERO_SUBSKILL_CHOICES: Record<string, HeroSubskillChoice[]> = {
     {
       skillName: 'Combate (Avanzada)',
       advancedSubskill: 'Esgrima',
-      advancedReason: '+2 Ataque y +2 Defensa directos para las tropas de choque.',
+      advancedReason: '+1 Ataque y +1 Defensa directos para las tropas de choque.',
     },
     {
       skillName: 'Defensa (Avanzada)',
@@ -774,16 +774,16 @@ export const HERO_SUBSKILL_CHOICES: Record<string, HeroSubskillChoice[]> = {
     {
       skillName: 'Combate (Experta)',
       advancedSubskill: 'Esgrima',
-      advancedReason: '+2 Ataque y +2 Defensa para maximizar el impacto de las Danzantes de Ónice.',
+      advancedReason: '+1 Ataque y +1 Defensa para maximizar el impacto de las Danzantes de Ónice.',
       expertSubskill: 'Golpe de confusión',
       expertReason: 'El golpe heroico anula contraataques de la unidad más peligrosa del oponente.',
     },
     {
       skillName: 'Tácticas (Experta)',
       advancedSubskill: 'Uno para todos',
-      advancedReason: '+2 de ataque por enemigo adyacente cuando las Danzantes saltan a las líneas enemigas.',
+      advancedReason: '+1 de ataque por enemigo adyacente cuando las Danzantes saltan a las líneas enemigas.',
       expertSubskill: 'Todos para uno',
-      expertReason: '+2 de defensa por aliado adyacente para crear formaciones protectoras.',
+      expertReason: '+1 de defensa por aliado adyacente para crear formaciones protectoras.',
     },
     {
       skillName: 'Logística (Experta)',

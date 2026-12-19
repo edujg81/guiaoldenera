@@ -1657,11 +1657,11 @@ export const ENJAMBRE_UNITS: UnitInfo[] = [
         cost: {gold:750},
         stats: {
           hp: 45,
-          attack: 18,
+          attack: 19,
           defense: 12,
           damage: '10-40',
-          speed: 6,
-          initiative: 11,
+          speed: 7,
+          initiative: 12,
           attackType: 'Melé',
           weeklyGrowth: 3
         },
@@ -1672,7 +1672,7 @@ export const ENJAMBRE_UNITS: UnitInfo[] = [
           '[Activa] Asalto rápido: Realiza un ataque cuerpo a cuerpo que no provoca un contraataque.',
         ],
         strengths: 'Especialista de Tier 5 con Engendro de la Colmena y movimiento Terrestre.',
-        tacticalUsage: 'Despliegue táctico optimizado según iniciativa (11) y velocidad (6).',
+        tacticalUsage: 'Despliegue táctico optimizado según iniciativa (12) y velocidad (7).',
         idealMatchup: 'Unidades vulnerables en combate cuerpo a cuerpo',
         synergyLaws: ['Doctrina de Combate de Tier 5']
       },
@@ -1690,11 +1690,11 @@ export const ENJAMBRE_UNITS: UnitInfo[] = [
         cost: {gold:1080},
         stats: {
           hp: 45,
-          attack: 18,
-          defense: 18,
-          damage: '20-30',
-          speed: 7,
-          initiative: 12,
+          attack: 19,
+          defense: 12,
+          damage: '20-40',
+          speed: 8,
+          initiative: 13,
           attackType: 'Melé',
           weeklyGrowth: 3
         },
@@ -1708,7 +1708,7 @@ export const ENJAMBRE_UNITS: UnitInfo[] = [
           '[Activa] Terror: Evita que los enemigos de rango inferior ataquen a esta criatura hasta el final de la ronda. No finaliza el turno.',
         ],
         strengths: 'Especialista de Tier 5 con Engendro de la Colmena y movimiento Terrestre.',
-        tacticalUsage: 'Despliegue táctico optimizado según iniciativa (12) y velocidad (7).',
+        tacticalUsage: 'Despliegue táctico optimizado según iniciativa (13) y velocidad (8).',
         idealMatchup: 'Unidades vulnerables en combate cuerpo a cuerpo',
         synergyLaws: ['Doctrina de Combate de Tier 5']
       },
@@ -1726,10 +1726,10 @@ export const ENJAMBRE_UNITS: UnitInfo[] = [
         cost: {gold:1080},
         stats: {
           hp: 45,
-          attack: 18,
+          attack: 19,
           defense: 12,
           damage: '10-40',
-          speed: 6,
+          speed: 7,
           initiative: 12,
           attackType: 'Melé',
           weeklyGrowth: 3
