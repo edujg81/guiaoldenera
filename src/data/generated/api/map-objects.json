@@ -7467,7 +7467,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>1</resolved> de forma permanente la defensa de los héroes visitantes.",
+    "description": "Aumenta en <style=Positive_effect><resolved>1</resolved> [icon:DEF]</style> de forma permanente la defensa de los héroes visitantes.",
     "narrativeDescription": "El herrero automatizado repara cualquier armadura que se coloque delante de él.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -7507,7 +7507,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar parásitos en esta vivienda. Su crecimiento semanal aumenta en <resolved>4</resolved>.",
+    "description": "Puedes reclutar parásitos en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>4</resolved></style>.",
     "narrativeDescription": "A los parásitos no les importa mucho el estado de las casas de sus huéspedes.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -7584,7 +7584,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar langostas en esta vivienda. Su crecimiento semanal aumenta en <resolved>3</resolved>.",
+    "description": "Puedes reclutar langostas en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>3</resolved></style>.",
     "narrativeDescription": "El olor es insoportable.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -7661,7 +7661,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar avispones en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar avispones en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Cabe señalar que uno de los mayores logros de la civilización, el papel, se inventó en un nido de avispones, aunque sus habitantes nunca aprendieron a escribir.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -7738,7 +7738,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar escorpiones en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar escorpiones en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Fabricado a partir de los robustos caparazones de sus habitantes.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -7832,7 +7832,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar asoladores en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar asoladores en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Los asoladores <b>nunca</b> se conformarían con un edificio más bajo, sin importar lo práctico que pueda ser.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -7926,7 +7926,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar vermes en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar vermes en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Los túneles de los vermes se extienden a lo largo de muchas leguas en todas direcciones.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -8020,7 +8020,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar reinas de la Colmena en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar reinas de la Colmena en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "\"Ven, cariño, y sé testigo de la suave caricia de nuestro señor…\".",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -8114,7 +8114,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar trogloditas en esta vivienda. Su crecimiento semanal aumenta en <resolved>4</resolved>.",
+    "description": "Puedes reclutar trogloditas en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>4</resolved></style>.",
     "narrativeDescription": "En las madrigueras de los trogloditas reina la oscuridad total, lo que hace imposible orientarse con la vista.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -8191,7 +8191,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar infiltrados en esta vivienda. Su crecimiento semanal aumenta en <resolved>3</resolved>.",
+    "description": "Puedes reclutar infiltrados en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>3</resolved></style>.",
     "narrativeDescription": "Se quedan una noche y luego parten hacia una nueva misión.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -8268,7 +8268,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar bailarinas de ónice en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar bailarinas de ónice en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "En tiempos de paz, las bailarinas disfrutan cambiando de accesorios, aunque algunos admiradores prefieren que mantengan el aspecto de siempre.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -8345,7 +8345,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar minotauros en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar minotauros en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Construida por minotauros, Guarida de Baltasar es posiblemente la ciudad de mayor esplendor de Jadame.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -8439,7 +8439,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar medusas en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar medusas en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Muestra respeto o tu voz también se silenciará.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -8533,7 +8533,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar hidras en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar hidras en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "La casa sirve de alojamiento para los criadores de hidras, mientras que las criaturas se mantienen en grandes recintos subterráneos.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -8627,7 +8627,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar dragones de cueva en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar dragones de cueva en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Aunque existe una gran cantidad de dragones viviendo en la superficie, estos prefieren permanecer en las sombras.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -8721,7 +8721,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar espadachines en esta vivienda. Su crecimiento semanal aumenta en <resolved>4</resolved>.",
+    "description": "Puedes reclutar espadachines en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>4</resolved></style>.",
     "narrativeDescription": "Las tácticas sofisticadas pueden ser útiles, pero no servirán de mucho sin infantería básica.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -8798,7 +8798,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar saeteros en esta vivienda. Su crecimiento semanal aumenta en <resolved>3</resolved>.",
+    "description": "Puedes reclutar saeteros en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>3</resolved></style>.",
     "narrativeDescription": "Aunque los ballesteros acabaron suplantando a las antiguas unidades de arqueros, las pajareras de halcones resistieron, testigos de una época pasada.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -8875,7 +8875,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar grifos en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar grifos en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Sí, es increíblemente lujosa. Los grifos tienen derecho a los mejores nidos del país.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -8952,7 +8952,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar tejedoras de luz en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar tejedoras de luz en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Reza al Cáliz y él te sanará y fortalecerá. O deja que los profesionales recen por ti.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9046,7 +9046,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar caballerías en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar caballerías en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "En los hipódromos se celebran carreras de caballos con regularidad, e incluso, ocasionalmente, torneos de justas.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9140,7 +9140,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar inquisidores en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar inquisidores en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Aquí residen humanos a punto de convertirse en luz pura, pero que aún conservan su forma humana y sus roles sociales.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9234,7 +9234,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar ángeles en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar ángeles en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "A los detractores de la Iglesia les gusta decir que los verdaderos ángeles se separaron de los templarios. Pero, si es así, ¿de quién son las armaduras que se forjan aquí?",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9328,7 +9328,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar faunas en esta vivienda. Su crecimiento semanal aumenta en <resolved>4</resolved>.",
+    "description": "Puedes reclutar faunas en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>4</resolved></style>.",
     "narrativeDescription": "Los feéricos hacen de este sitio su hogar y fabrican sus herramientas y armas de guerra con la materia misma de la tierra.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -9405,7 +9405,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar lupuciérnagas en esta vivienda. Su crecimiento semanal aumenta en <resolved>3</resolved>.",
+    "description": "Puedes reclutar lupuciérnagas en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>3</resolved></style>.",
     "narrativeDescription": "Aunque a algunos les parecen adorables, las lupuciérnagas son feroces defensoras del Bosque Murmullo, y estas humildes casas son su fortaleza.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -9482,7 +9482,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar íriyad de enredadera en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar íriyad de enredadera en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Aquí los árboles y las piedras están vivos y, en ocasiones, se alejan por su propia cuenta.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -9559,7 +9559,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar náyades en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar náyades en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Aquellos que cuidan el agua serán recompensados por las criaturas que habitan en ella.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9653,7 +9653,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar herbomantes en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar herbomantes en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Los mantes más experimentados se aíslan dentro de estas peculiares estructuras para comunicarse con el Micelio.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9747,7 +9747,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar qilin en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar qilin en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Los dominios del aire son tempestuosos y se requiere un gran tributo para domar a las criaturas infundidas de viento que habitan en ellos.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9841,7 +9841,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar fénix en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar fénix en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Las llamas no provienen de la madera, sino de la fuerza vital colectiva del propio bosque.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -9935,7 +9935,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar esqueletos en esta vivienda. Su crecimiento semanal aumenta en <resolved>4</resolved>.",
+    "description": "Puedes reclutar esqueletos en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>4</resolved></style>.",
     "narrativeDescription": "La forma más sencilla de obtener esqueletos no fracturados es desde una tumba.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -10012,7 +10012,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar apariciones en esta vivienda. Su crecimiento semanal aumenta en <resolved>3</resolved>.",
+    "description": "Puedes reclutar apariciones en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>3</resolved></style>.",
     "narrativeDescription": "Traídas de vuelta contra su voluntad, se sienten atraídas por los reflejos, tanto físicos como mentales.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -10089,7 +10089,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar mascotas no muertas en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar mascotas no muertas en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Los perros son tan leales a sus amos que a menudo siguen sirviéndolos despreocupadamente incluso después de morir.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -10166,7 +10166,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar ladrones de tumbas en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar ladrones de tumbas en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Los nigromantes no suelen estar tan implicados como para recolectar huesos por sí mismos, ¡y ahí es donde entran los empresarios astutos!",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -10260,7 +10260,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar liches en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar liches en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "La aristocracia no muerta persigue incansablemente el estudio de la muerte y, al hacerlo, se adentra en el estudio del mismo tiempo.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -10354,7 +10354,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar caballeros del terror en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar caballeros del terror en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "La guerra nunca termina: aquí, permanece en las mentes de los que perecieron.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -10448,7 +10448,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar vampiros en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar vampiros en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "La vida eterna implica festines eternos y lujos sin fin.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -12182,7 +12182,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar a ra'shoth en esta vivienda. Su crecimiento semanal aumenta en <resolved>4</resolved>.",
+    "description": "Puedes reclutar a ra'shoth en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>4</resolved></style>.",
     "narrativeDescription": "La invocación puede ser tumultuosa, pero las cadenas hacen que permanezcan firmes en su lugar.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -12259,7 +12259,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar cultores en esta vivienda. Su crecimiento semanal aumenta en <resolved>3</resolved>.",
+    "description": "Puedes reclutar cultores en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>3</resolved></style>.",
     "narrativeDescription": "Las habitaciones no son adecuadas para practicar un autocontrol riguroso.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -12336,7 +12336,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Puedes reclutar jinetes de aga'shoth en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar jinetes de aga'shoth en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "Los aga'shoth duermen cómodamente en el interior. Los jinetes tienen su propio espacio en el piso de arriba, pero a menudo se unen a sus monturas.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -12413,7 +12413,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar shoth majestuosos en esta vivienda. Su crecimiento semanal aumenta en <resolved>2</resolved>.",
+    "description": "Puedes reclutar shoth majestuosos en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>2</resolved></style>.",
     "narrativeDescription": "El centro del portal resplandece y centellea con colores de más allá de este mundo.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -12507,7 +12507,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar cóncubos en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar cóncubos en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Las ventanas aquí son diminutas, pues los habitantes han renunciado a toda necesidad de luz.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -12601,7 +12601,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar árbitros en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar árbitros en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Medio sumergida en emanaciones abisales, la mansión late con vida.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -12695,7 +12695,7 @@
     "bankType": "Interact",
     "hasGuards": true,
     "rewardTypes": null,
-    "description": "Puedes reclutar enviados abisales en esta vivienda. Su crecimiento semanal aumenta en <resolved>1</resolved>.",
+    "description": "Puedes reclutar enviados abisales en esta vivienda. Su crecimiento semanal aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
     "narrativeDescription": "Vendrán cuando se les llame.",
     "creatureBankInfo": {
       "hasGuards": true,
@@ -12789,7 +12789,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>3</resolved> la suerte de cada héroe visitante hasta el final de la semana.",
+    "description": "Aumenta en <style=Positive_effect><resolved>3</resolved> [icon:LUCK]</style> la suerte de cada héroe visitante hasta el final de la semana.",
     "narrativeDescription": "A menudo llamada \"oro líquido\", una buena cerveza puede dar lugar a muchas aventuras e historias.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -16603,7 +16603,7 @@
       "experience",
       "resource"
     ],
-    "description": "Da la opción de conseguir <resolved>1000-2000</resolved> de oro o la mitad de esa cantidad en EXP.",
+    "description": "Da la opción de conseguir <style=Positive_effect><resolved>1000-2000</resolved></style> de oro o la mitad de esa cantidad en EXP.",
     "narrativeDescription": "Una elección entre una riqueza fugaz y la sabiduría eterna.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -17150,6 +17150,46 @@
     }
   },
   {
+    "id": "cm_dc_pile_of_books",
+    "name": "Escrituras ancestrales",
+    "category": "Interact",
+    "icon": "objects/interactive/pile_of_books",
+    "isOrphan": false,
+    "prefabPath": null,
+    "bankType": "Interact",
+    "hasGuards": false,
+    "rewardTypes": null,
+    "description": "Nos acerca más a la verdad.",
+    "narrativeDescription": "Parecen envueltos en una tenue bruma.",
+    "creatureBankInfo": {
+      "hasGuards": false,
+      "visitType": "Unlimited",
+      "variants": [
+        {
+          "rollChance": 100,
+          "value": 0,
+          "customGuardValue": null,
+          "guards": [],
+          "rewards": {
+            "resources": [],
+            "artifactPools": [],
+            "spellPools": [],
+            "units": [],
+            "experience": null,
+            "cursePools": null
+          },
+          "rewardApplyType": "ForAll",
+          "rewardOptions": null
+        }
+      ],
+      "isBarracks": false,
+      "difficultyLevels": null,
+      "difficultyLabel": null,
+      "guardsLabel": "¡Guardias",
+      "bankType": "Interact"
+    }
+  },
+  {
     "id": "college_of_wonder",
     "name": "Monasterio de la montaña",
     "category": "Interact",
@@ -17159,7 +17199,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>2</resolved> de forma permanente el ataque, la defensa, el poder de hechizo y el conocimiento de cada héroe visitante por <resolved>5000</resolved> de oro.",
+    "description": "Aumenta en <style=Positive_effect><resolved>2</resolved></style> de forma permanente el ataque [icon:ATK], la defensa [icon:DEF], el poder de hechizo [icon:SP] y el conocimiento [icon:KNW] de cada héroe visitante por <resolved>5000</resolved> de oro.",
     "narrativeDescription": "Estos monasterios, construidos para la iluminación y la serenidad, albergan generaciones de conocimiento a las que se puede acceder… pagando.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -25023,7 +25063,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -25129,12 +25169,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -25229,12 +25263,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -25326,7 +25354,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -25432,12 +25460,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -25532,12 +25554,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -26719,7 +26735,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -26825,12 +26841,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -26925,12 +26935,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -27387,7 +27391,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -27493,12 +27497,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -27593,12 +27591,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -27876,7 +27868,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>2</resolved> de forma permanente el ataque o la defensa de los héroes visitantes por <resolved>1000</resolved> de oro.",
+    "description": "Aumenta en <style=Positive_effect><resolved>2</resolved></style> de forma permanente el ataque [icon:ATK] o la defensa [icon:DEF] de los héroes visitantes por <resolved>1000</resolved> de oro.",
     "narrativeDescription": "Renunciaron a la magia y lo compensaron con un entrenamiento incesante.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -27933,7 +27925,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga +<resolved>40</resolved> puntos de movimiento en este turno.",
+    "description": "Otorga <style=Positive_effect>+<resolved>40</resolved></style> puntos de movimiento en este turno.",
     "narrativeDescription": "Los eruditos de Jadame lo confirman: los caballos beben.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -27973,7 +27965,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga +<resolved>40</resolved> puntos de movimiento en este turno.",
+    "description": "Otorga <style=Positive_effect>+<resolved>40</resolved></style> puntos de movimiento en este turno.",
     "narrativeDescription": "Los eruditos de Jadame lo confirman: los caballos beben.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -30306,7 +30298,7 @@
                   {
                     "id": "heros_crypt_debuff_common1",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> de ataque y defensa.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF].",
                     "effects": [
                       {
                         "stat": "offence",
@@ -30323,7 +30315,7 @@
                   {
                     "id": "heros_crypt_debuff_common2",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> de poder de hechizo y conocimiento.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved></style> de poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
                     "effects": [
                       {
                         "stat": "spellPower",
@@ -30340,7 +30332,7 @@
                   {
                     "id": "heros_crypt_debuff_common4",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> de moral.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved> [icon:MOR]</style> de moral.",
                     "effects": [
                       {
                         "stat": "moral",
@@ -30352,7 +30344,7 @@
                   {
                     "id": "heros_crypt_debuff_common5",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> de suerte.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved> [icon:LUCK]</style> de suerte.",
                     "effects": [
                       {
                         "stat": "luck",
@@ -31119,7 +31111,7 @@
                   {
                     "id": "heros_crypt_debuff_rare1",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> de ataque, defensa, poder de hechizo y conocimiento.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
                     "effects": [
                       {
                         "stat": "offence",
@@ -31146,7 +31138,7 @@
                   {
                     "id": "heros_crypt_debuff_rare2",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>5</resolved> % de maná recargado al comienzo de cada día.",
+                    "description": "<style=Negative_effect>-<resolved>5</resolved> %</style> de maná recargado al comienzo de cada día.",
                     "effects": [
                       {
                         "stat": "manaRestoreBonusPercent",
@@ -31158,7 +31150,7 @@
                   {
                     "id": "heros_crypt_debuff_rare3",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> al radio de visión.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved></style> al radio de visión.",
                     "effects": [
                       {
                         "stat": "viewRadius",
@@ -31170,7 +31162,7 @@
                   {
                     "id": "heros_crypt_debuff_rare5",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> de moral y suerte.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved></style> de moral [icon:MOR] y suerte [icon:LUCK].",
                     "effects": [
                       {
                         "stat": "moral",
@@ -31187,7 +31179,7 @@
                   {
                     "id": "heros_crypt_debuff_rare7",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>2</resolved> de ataque y defensa.",
+                    "description": "<style=Negative_effect>-<resolved>2</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF].",
                     "effects": [
                       {
                         "stat": "offence",
@@ -31204,7 +31196,7 @@
                   {
                     "id": "heros_crypt_debuff_rare8",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>2</resolved> de poder de hechizo y conocimiento.",
+                    "description": "<style=Negative_effect>-<resolved>2</resolved></style> de poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
                     "effects": [
                       {
                         "stat": "spellPower",
@@ -31616,7 +31608,7 @@
                   {
                     "id": "heros_crypt_debuff_epic1",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>3</resolved> de ataque y defensa.",
+                    "description": "<style=Negative_effect>-<resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF].",
                     "effects": [
                       {
                         "stat": "offence",
@@ -31633,7 +31625,7 @@
                   {
                     "id": "heros_crypt_debuff_epic2",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>3</resolved> de poder de hechizo y conocimiento.",
+                    "description": "<style=Negative_effect>-<resolved>3</resolved></style> de poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
                     "effects": [
                       {
                         "stat": "spellPower",
@@ -31650,7 +31642,7 @@
                   {
                     "id": "heros_crypt_debuff_epic3",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>2</resolved> al radio de visión.",
+                    "description": "<style=Negative_effect>-<resolved>2</resolved></style> al radio de visión.",
                     "effects": [
                       {
                         "stat": "viewRadius",
@@ -31662,7 +31654,7 @@
                   {
                     "id": "heros_crypt_debuff_epic4",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>5</resolved> % de puntos de movimiento.",
+                    "description": "<style=Negative_effect>-<resolved>5</resolved> %</style> de puntos de movimiento.",
                     "effects": [
                       {
                         "stat": "movementPerBonus",
@@ -31674,7 +31666,7 @@
                   {
                     "id": "heros_crypt_debuff_epic5",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>2</resolved> de moral y suerte.",
+                    "description": "<style=Negative_effect>-<resolved>2</resolved></style> de moral [icon:MOR] y suerte [icon:LUCK].",
                     "effects": [
                       {
                         "stat": "moral",
@@ -31691,7 +31683,7 @@
                   {
                     "id": "heros_crypt_debuff_epic6",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>10</resolved> % de maná recargado al comienzo de cada día.",
+                    "description": "<style=Negative_effect>-<resolved>10</resolved> %</style> de maná recargado al comienzo de cada día.",
                     "effects": [
                       {
                         "stat": "manaRestoreBonusPercent",
@@ -31703,7 +31695,7 @@
                   {
                     "id": "heros_crypt_debuff_epic7",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>1</resolved> nivel(es) a todos los hechizos del héroe.",
+                    "description": "<style=Negative_effect>-<resolved>1</resolved></style> nivel(es) a todos los hechizos del héroe.",
                     "effects": [
                       {
                         "stat": "magicSchoolSet",
@@ -31757,7 +31749,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -31863,12 +31855,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -31965,12 +31951,6 @@
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
                       },
                       {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
-                      },
-                      {
                         "id": "warlord_boots_artifact",
                         "name": "Botas de señor de la guerra",
                         "rarity": "legendary",
@@ -31991,7 +31971,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary1",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>4</resolved> de ataque y defensa.",
+                    "description": "<style=Negative_effect>-<resolved>4</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF].",
                     "effects": [
                       {
                         "stat": "offence",
@@ -32008,7 +31988,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary2",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>4</resolved> de poder de hechizo y conocimiento.",
+                    "description": "<style=Negative_effect>-<resolved>4</resolved></style> de poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
                     "effects": [
                       {
                         "stat": "spellPower",
@@ -32025,7 +32005,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary3",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>2</resolved> de ataque, defensa, poder de hechizo y conocimiento.",
+                    "description": "<style=Negative_effect>-<resolved>2</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
                     "effects": [
                       {
                         "stat": "offence",
@@ -32052,7 +32032,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary4",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>3</resolved> al radio de visión.",
+                    "description": "<style=Negative_effect>-<resolved>3</resolved></style> al radio de visión.",
                     "effects": [
                       {
                         "stat": "viewRadius",
@@ -32064,7 +32044,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary5",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>10</resolved> % de puntos de movimiento.",
+                    "description": "<style=Negative_effect>-<resolved>10</resolved> %</style> de puntos de movimiento.",
                     "effects": [
                       {
                         "stat": "movementPerBonus",
@@ -32076,7 +32056,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary6",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>3</resolved> de moral y suerte.",
+                    "description": "<style=Negative_effect>-<resolved>3</resolved></style> de moral [icon:MOR] y suerte [icon:LUCK].",
                     "effects": [
                       {
                         "stat": "moral",
@@ -32093,7 +32073,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary7",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>20</resolved> % de maná recargado al comienzo de cada día.",
+                    "description": "<style=Negative_effect>-<resolved>20</resolved> %</style> de maná recargado al comienzo de cada día.",
                     "effects": [
                       {
                         "stat": "manaRestoreBonusPercent",
@@ -32105,7 +32085,7 @@
                   {
                     "id": "heros_crypt_debuff_legendary8",
                     "name": "Tumba del héroe anónimo",
-                    "description": "-<resolved>4</resolved> nivel(es) a todos los hechizos del héroe.",
+                    "description": "<style=Negative_effect>-<resolved>4</resolved></style> nivel(es) a todos los hechizos del héroe.",
                     "effects": [
                       {
                         "stat": "magicSchoolSet",
@@ -32161,7 +32141,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Restaura el <resolved>50</resolved> % de los puntos de movimiento máximos y el <resolved>50</resolved> % del maná máximo del héroe.",
+    "description": "Restaura el <style=Positive_effect><resolved>50</resolved> %</style> de los puntos de movimiento máximos y el <style=Positive_effect><resolved>50</resolved> %</style> del maná máximo del héroe.",
     "narrativeDescription": "Siéntate y descansa tus piernas fatigadas.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -32274,7 +32254,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga al propietario un nivel adicional de conocimiento sobre sus oponentes, así como <resolved>250</resolved> puntos de ley diarios.",
+    "description": "Otorga al propietario un nivel adicional de conocimiento sobre sus oponentes, así como <style=Positive_effect><resolved>250</resolved></style> puntos de ley diarios.",
     "narrativeDescription": "La deidad de las oportunidades y el progreso vigila atentamente a los mejores.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -32944,7 +32924,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>1</resolved> de forma permanente el conocimiento de los héroes visitantes.",
+    "description": "Aumenta en <style=Positive_effect><resolved>1</resolved> [icon:KNW]</style> de forma permanente el conocimiento de los héroes visitantes.",
     "narrativeDescription": "El mejor lugar para leer.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -32986,7 +32966,7 @@
     "rewardTypes": [
       "experience"
     ],
-    "description": "Otorga +<resolved>1000</resolved> de EXP a cada héroe visitante.",
+    "description": "Otorga <style=Positive_effect>+<resolved>1000</resolved></style> de EXP a cada héroe visitante.",
     "narrativeDescription": "Un artefacto atemporal, cuyo conocimiento se transmite de generación en generación y ofrece sabiduría a quienes la buscan.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -33415,7 +33395,7 @@
     "rewardTypes": [
       "experience"
     ],
-    "description": "Otorga al primer héroe visitante <resolved>6000-10000</resolved> de EXP.",
+    "description": "Otorga al primer héroe visitante <style=Positive_effect><resolved>6000-10000</resolved></style> de EXP.",
     "narrativeDescription": "Los escalones son infinitos. Dicen que llega hasta el mismo Abismo.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -33638,6 +33618,92 @@
     }
   },
   {
+    "id": "magic_dragon_bank",
+    "name": "Cueva elemental",
+    "category": "Interact",
+    "icon": "objects/interactive/magic_dragon_bank",
+    "isOrphan": false,
+    "prefabPath": null,
+    "bankType": "Interact",
+    "hasGuards": true,
+    "rewardTypes": null,
+    "description": "Tras derrotar a sus guardianes, podrás reclutar un dragón místico.\nCada semana podrás volver a enfrentarte a los guardianes, pero su número aumentará con cada enfrentamiento.",
+    "narrativeDescription": "La energía de otros planos se concentra en estos cristales.",
+    "creatureBankInfo": {
+      "hasGuards": true,
+      "visitType": "",
+      "variants": [
+        {
+          "rollChance": 100,
+          "value": 0,
+          "customGuardValue": null,
+          "guards": [
+            {
+              "unitId": "magic_dragon",
+              "unitName": "Dragón místico",
+              "amount": 2,
+              "icon": "icons/units/hex_portraits/magic_dragon",
+              "minAmount": 1,
+              "maxAmount": 4
+            }
+          ],
+          "rewards": {
+            "resources": [],
+            "artifactPools": [],
+            "spellPools": [],
+            "units": [],
+            "experience": null,
+            "cursePools": null
+          },
+          "rewardApplyType": null,
+          "rewardOptions": null
+        }
+      ],
+      "isBarracks": false,
+      "difficultyLevels": [
+        {
+          "name": "easy",
+          "power": 0.5,
+          "icon": "Assets/Texture2D/icon_difficulty_0.png",
+          "tooltip": "Fácil (50 %)"
+        },
+        {
+          "name": "normal",
+          "power": 0.75,
+          "icon": "Assets/Texture2D/icon_difficulty_1.png",
+          "tooltip": "Normal (75 %)"
+        },
+        {
+          "name": "hard",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_2.png",
+          "tooltip": "Difícil (100 %)"
+        },
+        {
+          "name": "impossible",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_3.png",
+          "tooltip": "Injusta (125 %)"
+        },
+        {
+          "name": "deadly",
+          "power": 1.25,
+          "icon": "Assets/Texture2D/icon_difficulty_4.png",
+          "tooltip": "Imposible (150 %)"
+        },
+        {
+          "name": "hell",
+          "power": 1.5,
+          "icon": "Assets/Texture2D/icon_difficulty_5.png",
+          "tooltip": "Apocalíptica (200 %)"
+        }
+      ],
+      "difficultyLabel": "Dificultad",
+      "guardsLabel": "¡Guardias",
+      "bankType": "Interact"
+    }
+  },
+  {
     "id": "magic_wheel",
     "name": "Rueda mágica",
     "category": "Interact",
@@ -33647,7 +33713,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta de forma permanente el poder de hechizo de los héroes visitantes en <resolved>1</resolved>.",
+    "description": "Aumenta de forma permanente el poder de hechizo de los héroes visitantes en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style>.",
     "narrativeDescription": "Meditar frente a la rueda te imbuye misteriosamente de poder mágico.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -33767,7 +33833,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>2</resolved> de forma permanente el atributo que eligen los héroes visitantes.",
+    "description": "Aumenta en <style=Positive_effect><resolved>2</resolved></style> de forma permanente el atributo que eligen los héroes visitantes.",
     "narrativeDescription": "Un laberinto de autodescubrimiento, donde solo los más fuertes emergen con su verdadera fuerza.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -34131,7 +34197,7 @@
     "bankType": "Mine",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Produce <resolved>1</resolved> cristal(es) al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> cristal(es) al día.",
     "narrativeDescription": "Los alquimistas experimentados saben que lo importante no es el cristal, sino su contenido.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -34171,7 +34237,7 @@
     "bankType": "Mine",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Produce <resolved>1</resolved> gema(s) al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> gema(s) al día.",
     "narrativeDescription": "El seductor brillo de las gemas preciosas ha sembrado numerosos conflictos.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -34211,7 +34277,7 @@
     "bankType": "Mine",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Produce <resolved>1000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día.",
     "narrativeDescription": "El oro no solo es el método de intercambio más importante, sino también un componente mágico muy popular.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -34251,7 +34317,7 @@
     "bankType": "Mine",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Produce <resolved>1</resolved> de mercurio al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> de mercurio al día.",
     "narrativeDescription": "Una sustancia única, perfectamente adecuada para ritos arcanos.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -34291,7 +34357,7 @@
     "bankType": "Mine",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Produce <resolved>2</resolved> de mineral al día.",
+    "description": "Produce <style=Positive_effect><resolved>2</resolved></style> de mineral al día.",
     "narrativeDescription": "Las minas de Jadame contienen una gran variedad de metales.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -34331,7 +34397,7 @@
     "bankType": "Mine",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Produce <resolved>2</resolved> de madera al día.",
+    "description": "Produce <style=Positive_effect><resolved>2</resolved></style> de madera al día.",
     "narrativeDescription": "La madera es la base de la supervivencia. Desde la construcción y el combustible hasta la fabricación de armas, su utilidad no tiene parangón.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -34405,6 +34471,92 @@
       "isBarracks": false,
       "difficultyLevels": null,
       "difficultyLabel": null,
+      "guardsLabel": "¡Guardias",
+      "bankType": "Interact"
+    }
+  },
+  {
+    "id": "mirage_dragon_bank",
+    "name": "Caverna de las Ilusiones",
+    "category": "Interact",
+    "icon": "objects/interactive/mirage_dragon_bank",
+    "isOrphan": false,
+    "prefabPath": null,
+    "bankType": "Interact",
+    "hasGuards": true,
+    "rewardTypes": null,
+    "description": "Tras derrotar a sus guardianes, podrás reclutar una Fata Morgana.\nCada semana podrás volver a enfrentarte a los guardianes, pero su número aumentará con cada enfrentamiento.",
+    "narrativeDescription": "No confíes en tus ojos.",
+    "creatureBankInfo": {
+      "hasGuards": true,
+      "visitType": "",
+      "variants": [
+        {
+          "rollChance": 100,
+          "value": 0,
+          "customGuardValue": null,
+          "guards": [
+            {
+              "unitId": "mirage_dragon",
+              "unitName": "Fata Morgana",
+              "amount": 2,
+              "icon": "icons/units/hex_portraits/mirage_dragon",
+              "minAmount": 1,
+              "maxAmount": 4
+            }
+          ],
+          "rewards": {
+            "resources": [],
+            "artifactPools": [],
+            "spellPools": [],
+            "units": [],
+            "experience": null,
+            "cursePools": null
+          },
+          "rewardApplyType": null,
+          "rewardOptions": null
+        }
+      ],
+      "isBarracks": false,
+      "difficultyLevels": [
+        {
+          "name": "easy",
+          "power": 0.5,
+          "icon": "Assets/Texture2D/icon_difficulty_0.png",
+          "tooltip": "Fácil (50 %)"
+        },
+        {
+          "name": "normal",
+          "power": 0.75,
+          "icon": "Assets/Texture2D/icon_difficulty_1.png",
+          "tooltip": "Normal (75 %)"
+        },
+        {
+          "name": "hard",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_2.png",
+          "tooltip": "Difícil (100 %)"
+        },
+        {
+          "name": "impossible",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_3.png",
+          "tooltip": "Injusta (125 %)"
+        },
+        {
+          "name": "deadly",
+          "power": 1.25,
+          "icon": "Assets/Texture2D/icon_difficulty_4.png",
+          "tooltip": "Imposible (150 %)"
+        },
+        {
+          "name": "hell",
+          "power": 1.5,
+          "icon": "Assets/Texture2D/icon_difficulty_5.png",
+          "tooltip": "Apocalíptica (200 %)"
+        }
+      ],
+      "difficultyLabel": "Dificultad",
       "guardsLabel": "¡Guardias",
       "bankType": "Interact"
     }
@@ -39796,7 +39948,7 @@
                     {
                       "groupName": "Legendaria artefacto",
                       "rarity": "legendary",
-                      "count": 36,
+                      "count": 34,
                       "percentage": 100,
                       "artifacts": [
                         {
@@ -39902,12 +40054,6 @@
                           "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                         },
                         {
-                          "id": "demonic_heart_artifact",
-                          "name": "Corazón demoniaco",
-                          "rarity": "legendary",
-                          "icon": "icons/artifacts/demonic_heart_artifact"
-                        },
-                        {
                           "id": "elixir_of_life_lifeblood_fairy_artifact",
                           "name": "Hada de sangre vital",
                           "rarity": "legendary",
@@ -40002,12 +40148,6 @@
                           "name": "Hechizos embotellados",
                           "rarity": "legendary",
                           "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                        },
-                        {
-                          "id": "two_faced_mask_artifact",
-                          "name": "Máscara de dos caras",
-                          "rarity": "legendary",
-                          "icon": "icons/artifacts/two_faced_mask_artifact"
                         },
                         {
                           "id": "warlord_boots_artifact",
@@ -40036,7 +40176,7 @@
                     {
                       "groupName": "Legendaria artefacto",
                       "rarity": "legendary",
-                      "count": 36,
+                      "count": 34,
                       "percentage": 100,
                       "artifacts": [
                         {
@@ -40142,12 +40282,6 @@
                           "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                         },
                         {
-                          "id": "demonic_heart_artifact",
-                          "name": "Corazón demoniaco",
-                          "rarity": "legendary",
-                          "icon": "icons/artifacts/demonic_heart_artifact"
-                        },
-                        {
                           "id": "elixir_of_life_lifeblood_fairy_artifact",
                           "name": "Hada de sangre vital",
                           "rarity": "legendary",
@@ -40242,12 +40376,6 @@
                           "name": "Hechizos embotellados",
                           "rarity": "legendary",
                           "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                        },
-                        {
-                          "id": "two_faced_mask_artifact",
-                          "name": "Máscara de dos caras",
-                          "rarity": "legendary",
-                          "icon": "icons/artifacts/two_faced_mask_artifact"
                         },
                         {
                           "id": "warlord_boots_artifact",
@@ -40276,7 +40404,7 @@
                     {
                       "groupName": "Legendaria artefacto",
                       "rarity": "legendary",
-                      "count": 36,
+                      "count": 34,
                       "percentage": 100,
                       "artifacts": [
                         {
@@ -40382,12 +40510,6 @@
                           "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                         },
                         {
-                          "id": "demonic_heart_artifact",
-                          "name": "Corazón demoniaco",
-                          "rarity": "legendary",
-                          "icon": "icons/artifacts/demonic_heart_artifact"
-                        },
-                        {
                           "id": "elixir_of_life_lifeblood_fairy_artifact",
                           "name": "Hada de sangre vital",
                           "rarity": "legendary",
@@ -40482,12 +40604,6 @@
                           "name": "Hechizos embotellados",
                           "rarity": "legendary",
                           "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                        },
-                        {
-                          "id": "two_faced_mask_artifact",
-                          "name": "Máscara de dos caras",
-                          "rarity": "legendary",
-                          "icon": "icons/artifacts/two_faced_mask_artifact"
                         },
                         {
                           "id": "warlord_boots_artifact",
@@ -40525,7 +40641,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta un <resolved>50</resolved> % el maná máximo de cada héroe visitante hasta el final de la semana.",
+    "description": "Aumenta un <style=Positive_effect><resolved>50</resolved> %</style> el maná máximo de cada héroe visitante hasta el final de la semana.",
     "narrativeDescription": "Una pequeña grieta en la realidad deja que se filtre la magia pura. ¡Úsala!",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -40567,7 +40683,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Otorga <resolved>1</resolved> percepción(es) al primer héroe visitante. Se puede usar como siempre para aprender o mejorar hechizos del mapa global.",
+    "description": "Otorga <style=Positive_effect><resolved>1</resolved></style> percepción(es) al primer héroe visitante. Se puede usar como siempre para aprender o mejorar hechizos del mapa global.",
     "narrativeDescription": "Este altar contiene conocimiento nacido de las estrellas, revelado únicamente a aquellos considerados dignos.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -40613,7 +40729,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>2</resolved> de forma permanente el poder de hechizo o el conocimiento de cada héroe visitante por <resolved>1000</resolved> de oro.",
+    "description": "Aumenta en <style=Positive_effect><resolved>2</resolved></style> de forma permanente el poder de hechizo [icon:SP] o el conocimiento [icon:KNW] de cada héroe visitante por <resolved>1000</resolved> de oro.",
     "narrativeDescription": "Los cuatro eruditos escribieron hechizos en las estrellas. Ahora nos toca a nosotros leerlos.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -46083,7 +46199,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta los EXP que obtiene cada héroe visitante un <resolved>25</resolved> % hasta el final de la semana.",
+    "description": "Aumenta los EXP que obtiene cada héroe visitante un <style=Positive_effect><resolved>25</resolved> %</style> hasta el final de la semana.",
     "narrativeDescription": "Los fragmentos que leas aquí permanecerán en tu mente durante un tiempo.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -47585,7 +47701,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>3</resolved> la moral de cada héroe visitante hasta el final de la semana.",
+    "description": "Aumenta en <style=Positive_effect><resolved>3</resolved> [icon:MOR]</style> la moral de cada héroe visitante hasta el final de la semana.",
     "narrativeDescription": "La deidad de los viajes sin rumbo otorga bendiciones a quienes pasan por aquí.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -47611,6 +47727,92 @@
       "isBarracks": false,
       "difficultyLevels": null,
       "difficultyLabel": null,
+      "guardsLabel": "¡Guardias",
+      "bankType": "Interact"
+    }
+  },
+  {
+    "id": "rage_dragon_bank",
+    "name": "Valle de la Ira",
+    "category": "Interact",
+    "icon": "objects/interactive/rage_dragon_bank",
+    "isOrphan": false,
+    "prefabPath": null,
+    "bankType": "Interact",
+    "hasGuards": true,
+    "rewardTypes": null,
+    "description": "Tras derrotar a sus guardianes, podrás reclutar un dragón gélido.\nCada semana podrás volver a enfrentarte a los guardianes, pero su número aumentará con cada enfrentamiento.",
+    "narrativeDescription": "Un rugido ensordecedor de ira retumba entre las rocas.",
+    "creatureBankInfo": {
+      "hasGuards": true,
+      "visitType": "",
+      "variants": [
+        {
+          "rollChance": 100,
+          "value": 0,
+          "customGuardValue": null,
+          "guards": [
+            {
+              "unitId": "rage_dragon",
+              "unitName": "Dragón gélido",
+              "amount": 2,
+              "icon": "icons/units/hex_portraits/rage_dragon",
+              "minAmount": 1,
+              "maxAmount": 4
+            }
+          ],
+          "rewards": {
+            "resources": [],
+            "artifactPools": [],
+            "spellPools": [],
+            "units": [],
+            "experience": null,
+            "cursePools": null
+          },
+          "rewardApplyType": null,
+          "rewardOptions": null
+        }
+      ],
+      "isBarracks": false,
+      "difficultyLevels": [
+        {
+          "name": "easy",
+          "power": 0.5,
+          "icon": "Assets/Texture2D/icon_difficulty_0.png",
+          "tooltip": "Fácil (50 %)"
+        },
+        {
+          "name": "normal",
+          "power": 0.75,
+          "icon": "Assets/Texture2D/icon_difficulty_1.png",
+          "tooltip": "Normal (75 %)"
+        },
+        {
+          "name": "hard",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_2.png",
+          "tooltip": "Difícil (100 %)"
+        },
+        {
+          "name": "impossible",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_3.png",
+          "tooltip": "Injusta (125 %)"
+        },
+        {
+          "name": "deadly",
+          "power": 1.25,
+          "icon": "Assets/Texture2D/icon_difficulty_4.png",
+          "tooltip": "Imposible (150 %)"
+        },
+        {
+          "name": "hell",
+          "power": 1.5,
+          "icon": "Assets/Texture2D/icon_difficulty_5.png",
+          "tooltip": "Apocalíptica (200 %)"
+        }
+      ],
+      "difficultyLabel": "Dificultad",
       "guardsLabel": "¡Guardias",
       "bankType": "Interact"
     }
@@ -50538,7 +50740,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -50644,12 +50846,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -50744,12 +50940,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -50801,7 +50991,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -50907,12 +51097,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -51007,12 +51191,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -51088,7 +51266,7 @@
     "bankType": "Resource",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga <resolved>2-4</resolved> cristales.",
+    "description": "Otorga <style=Positive_effect><resolved>2-4</resolved></style> cristales.",
     "narrativeDescription": "Algunos brillan de forma diferente al resto.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -51128,7 +51306,7 @@
     "bankType": "Resource",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga <resolved>8-12</resolved> de polvo alquímico.",
+    "description": "Otorga <style=Positive_effect><resolved>8-12</resolved></style> de polvo alquímico.",
     "narrativeDescription": "Esencial para mejorar artefactos y más cosas.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -51168,7 +51346,7 @@
     "bankType": "Resource",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga <resolved>2-4</resolved> gemas.",
+    "description": "Otorga <style=Positive_effect><resolved>2-4</resolved></style> gemas.",
     "narrativeDescription": "¿Cuántas vidas se han perdido por culpa de estas joyas?",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -51208,7 +51386,7 @@
     "bankType": "Resource",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga <resolved>400-800</resolved> de oro.",
+    "description": "Otorga <style=Positive_effect><resolved>400-800</resolved></style> de oro.",
     "narrativeDescription": "A todo el mundo le gusta el oro. Incluso a los demonios y espíritus.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -51248,7 +51426,7 @@
     "bankType": "Resource",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga <resolved>2-4</resolved> de mercurio.",
+    "description": "Otorga <style=Positive_effect><resolved>2-4</resolved></style> de mercurio.",
     "narrativeDescription": "El único metal que desafía las leyes de la razón. Perfecto para ritos esotéricos.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -51288,7 +51466,7 @@
     "bankType": "Resource",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga <resolved>4-6</resolved> de mineral.",
+    "description": "Otorga <style=Positive_effect><resolved>4-6</resolved></style> de mineral.",
     "narrativeDescription": "Tanto la roca en bruto como lo que puede extraerse de ella poseen valor.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -51328,7 +51506,7 @@
     "bankType": "Resource",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Otorga <resolved>4-6</resolved> de madera.",
+    "description": "Otorga <style=Positive_effect><resolved>4-6</resolved></style> de madera.",
     "narrativeDescription": "Troncos, tablones, vigas y astillas de madera.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -51967,7 +52145,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Restaura el <resolved>20</resolved> % de los puntos de movimiento máximos del héroe y otorga +<resolved>20</resolved> % hasta el final de la semana.",
+    "description": "Restaura el <style=Positive_effect><resolved>20</resolved> %</style> de los puntos de movimiento máximos del héroe y otorga <style=Positive_effect>+<resolved>20</resolved> %</style> hasta el final de la semana.",
     "narrativeDescription": "Los mozos de cuadra en esas posadas ganan una buena suma, especialmente en tiempos difíciles.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52007,7 +52185,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>1</resolved> de forma permanente el ataque de los héroes visitantes.",
+    "description": "Aumenta en <style=Positive_effect><resolved>1</resolved> [icon:ATK]</style> de forma permanente el ataque de los héroes visitantes.",
     "narrativeDescription": "¿Qué héroe de antaño la dejó atrás… y por qué?",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52049,7 +52227,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Una vez por semana, otorga <resolved>4-6</resolved> cristales al primer héroe visitante.",
+    "description": "Una vez por semana, otorga <style=Positive_effect><resolved>4-6</resolved></style> cristales al primer héroe visitante.",
     "narrativeDescription": "Cerca de este almacén, percibes un leve temblor y una extraña oleada de energía.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52141,7 +52319,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Una vez por semana, otorga <resolved>20-40</resolved> de polvo alquímico al primer héroe visitante.",
+    "description": "Una vez por semana, otorga <style=Positive_effect><resolved>20-40</resolved></style> de polvo alquímico al primer héroe visitante.",
     "narrativeDescription": "Aquí se almacena polvo alquímico, junto con hierbas y herramientas que no te sirven para nada.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52233,7 +52411,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Una vez por semana, otorga <resolved>4-6</resolved> gemas al primer héroe visitante.",
+    "description": "Una vez por semana, otorga <style=Positive_effect><resolved>4-6</resolved></style> gemas al primer héroe visitante.",
     "narrativeDescription": "¿Quién habrá dejado tantas gemas en pleno corazón de la naturaleza salvaje? No tiene pinta de que llegues a saberlo.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52325,7 +52503,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Una vez por semana, otorga <resolved>3000-4000</resolved> de oro al primer héroe visitante.",
+    "description": "Una vez por semana, otorga <style=Positive_effect><resolved>3000-4000</resolved></style> de oro al primer héroe visitante.",
     "narrativeDescription": "Sin duda lo necesitas más que quien lo dejara aquí.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52417,7 +52595,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Una vez por semana, otorga <resolved>4-6</resolved> de mercurio al primer héroe visitante.",
+    "description": "Una vez por semana, otorga <style=Positive_effect><resolved>4-6</resolved></style> de mercurio al primer héroe visitante.",
     "narrativeDescription": "Los vapores de mercurio que emanan de este lugar impregnan los alrededores y provocan insomnio y dolores de cabeza a los lugareños.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52509,7 +52687,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Una vez por semana, otorga <resolved>8-12</resolved> de mineral al primer héroe visitante.",
+    "description": "Una vez por semana, otorga <style=Positive_effect><resolved>8-12</resolved></style> de mineral al primer héroe visitante.",
     "narrativeDescription": "El almacén está repleto de mineral, pero no hay ni rastro de mineros o guardias.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52601,7 +52779,7 @@
     "rewardTypes": [
       "resource"
     ],
-    "description": "Una vez por semana, otorga <resolved>8-12</resolved> de madera al primer héroe visitante.",
+    "description": "Una vez por semana, otorga <style=Positive_effect><resolved>8-12</resolved></style> de madera al primer héroe visitante.",
     "narrativeDescription": "Una pila de madera abandonada. Si nadie la recoge pronto, la madera empezará a pudrirse.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -52850,7 +53028,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -52956,12 +53134,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -53056,12 +53228,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -53504,7 +53670,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -53610,12 +53776,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -53710,12 +53870,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -54883,7 +55037,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -54989,12 +55143,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -55089,12 +55237,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -56909,7 +57051,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -57015,12 +57157,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -57115,12 +57251,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",
@@ -57514,6 +57644,92 @@
     }
   },
   {
+    "id": "time_dragon_bank",
+    "name": "Grieta temporal",
+    "category": "Interact",
+    "icon": "objects/interactive/time_dragon_bank",
+    "isOrphan": false,
+    "prefabPath": null,
+    "bankType": "Interact",
+    "hasGuards": true,
+    "rewardTypes": null,
+    "description": "Tras derrotar a sus guardianes, podrás reclutar un dragón temporal.\nCada semana podrás volver a enfrentarte a los guardianes, pero su número aumentará con cada enfrentamiento.",
+    "narrativeDescription": "Fragmentos de tierra que levitan misteriosamente y parecen pertenecer a otra era.",
+    "creatureBankInfo": {
+      "hasGuards": true,
+      "visitType": "",
+      "variants": [
+        {
+          "rollChance": 100,
+          "value": 0,
+          "customGuardValue": null,
+          "guards": [
+            {
+              "unitId": "time_dragon",
+              "unitName": "Dragón temporal",
+              "amount": 2,
+              "icon": "icons/units/hex_portraits/time_dragon",
+              "minAmount": 1,
+              "maxAmount": 4
+            }
+          ],
+          "rewards": {
+            "resources": [],
+            "artifactPools": [],
+            "spellPools": [],
+            "units": [],
+            "experience": null,
+            "cursePools": null
+          },
+          "rewardApplyType": null,
+          "rewardOptions": null
+        }
+      ],
+      "isBarracks": false,
+      "difficultyLevels": [
+        {
+          "name": "easy",
+          "power": 0.5,
+          "icon": "Assets/Texture2D/icon_difficulty_0.png",
+          "tooltip": "Fácil (50 %)"
+        },
+        {
+          "name": "normal",
+          "power": 0.75,
+          "icon": "Assets/Texture2D/icon_difficulty_1.png",
+          "tooltip": "Normal (75 %)"
+        },
+        {
+          "name": "hard",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_2.png",
+          "tooltip": "Difícil (100 %)"
+        },
+        {
+          "name": "impossible",
+          "power": 1,
+          "icon": "Assets/Texture2D/icon_difficulty_3.png",
+          "tooltip": "Injusta (125 %)"
+        },
+        {
+          "name": "deadly",
+          "power": 1.25,
+          "icon": "Assets/Texture2D/icon_difficulty_4.png",
+          "tooltip": "Imposible (150 %)"
+        },
+        {
+          "name": "hell",
+          "power": 1.5,
+          "icon": "Assets/Texture2D/icon_difficulty_5.png",
+          "tooltip": "Apocalíptica (200 %)"
+        }
+      ],
+      "difficultyLabel": "Dificultad",
+      "guardsLabel": "¡Guardias",
+      "bankType": "Interact"
+    }
+  },
+  {
     "id": "town_gate",
     "name": "Portal de Ciudad",
     "category": "Interact",
@@ -57643,7 +57859,7 @@
     "bankType": "Interact",
     "hasGuards": false,
     "rewardTypes": null,
-    "description": "Aumenta en <resolved>4</resolved> de forma permanente el atributo que eligen los héroes visitantes.",
+    "description": "Aumenta en <style=Positive_effect><resolved>4</resolved></style> de forma permanente el atributo que eligen los héroes visitantes.",
     "narrativeDescription": "El \"peso\" de un corazón recae sobre la virtud de quien lo porta.",
     "creatureBankInfo": {
       "hasGuards": false,
@@ -60064,7 +60280,7 @@
                   {
                     "groupName": "Legendaria artefacto",
                     "rarity": "legendary",
-                    "count": 36,
+                    "count": 34,
                     "percentage": 100,
                     "artifacts": [
                       {
@@ -60170,12 +60386,6 @@
                         "icon": "icons/artifacts/catechism_of_spacetime_magic_artifact"
                       },
                       {
-                        "id": "demonic_heart_artifact",
-                        "name": "Corazón demoniaco",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/demonic_heart_artifact"
-                      },
-                      {
                         "id": "elixir_of_life_lifeblood_fairy_artifact",
                         "name": "Hada de sangre vital",
                         "rarity": "legendary",
@@ -60270,12 +60480,6 @@
                         "name": "Hechizos embotellados",
                         "rarity": "legendary",
                         "icon": "icons/artifacts/spells_in_a_bottle_artifact"
-                      },
-                      {
-                        "id": "two_faced_mask_artifact",
-                        "name": "Máscara de dos caras",
-                        "rarity": "legendary",
-                        "icon": "icons/artifacts/two_faced_mask_artifact"
                       },
                       {
                         "id": "warlord_boots_artifact",

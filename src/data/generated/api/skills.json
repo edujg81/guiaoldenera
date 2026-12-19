@@ -6,19 +6,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Ofensiva básica",
-      "description": "Los ataques básicos de las criaturas amistosas infligen +<resolved>10</resolved> % de daño.",
+      "description": "Los ataques básicos de las criaturas amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> de daño.",
       "icon": "icons/hero_skills/skill_assault",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Ofensiva avanzada",
-      "description": "Los ataques básicos de las criaturas amistosas infligen +<resolved>15</resolved> % de daño.",
+      "description": "Los ataques básicos de las criaturas amistosas infligen <style=Positive_effect>+<resolved>15</resolved> % [icon:PDMG]</style> de daño.",
       "icon": "icons/hero_skills/skill_assault_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_assault_2",
           "name": "Tiro con arco",
-          "description": "Los ataques a distancia y de largo alcance de las criaturas amistosas infligen +<resolved>15</resolved> % de daño.",
+          "description": "Los ataques a distancia y de largo alcance de las criaturas amistosas infligen <style=Positive_effect>+<resolved>15</resolved> % [icon:PDMG]</style> de daño.",
           "icon": "icons/hero_sub_skills/sub_skill_assault_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -26,7 +26,7 @@
         {
           "id": "sub_skill_assault_3",
           "name": "Marcha de batalla",
-          "description": "Las criaturas amistosas generan +<resolved>1</resolved> punto(s) de concentración por cada ataque. Esta bonificación se duplica si el héroe conoce \"Suerte\".",
+          "description": "Las criaturas amistosas generan <style=Positive_effect>+<resolved>1</resolved></style> punto(s) de concentración por cada ataque. Esta bonificación se duplica si el héroe conoce \"Suerte\".",
           "icon": "icons/hero_sub_skills/sub_skill_assault_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -34,7 +34,7 @@
         {
           "id": "sub_skill_assault_6",
           "name": "Frenesí de batalla",
-          "description": "Las criaturas amistosas obtienen +<resolved>1</resolved> de ataque por cada punto de moral.",
+          "description": "Las criaturas amistosas obtienen <style=Positive_effect>+<resolved>1</resolved> [icon:ATK]</style> de ataque por cada punto de moral.",
           "icon": "icons/hero_sub_skills/sub_skill_assault_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -43,13 +43,13 @@
     },
     "level3": {
       "levelName": "Ofensiva experta",
-      "description": "Los ataques básicos de las criaturas amistosas infligen +<resolved>20</resolved> % de daño.",
+      "description": "Los ataques básicos de las criaturas amistosas infligen <style=Positive_effect>+<resolved>20</resolved> % [icon:PDMG]</style> de daño.",
       "icon": "icons/hero_skills/skill_assault_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_assault_1",
           "name": "Filos sombríos",
-          "description": "Las criaturas amistosas infligen +<resolved>1</resolved> de daño.",
+          "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>1</resolved> [icon:PDMG]</style> de daño.",
           "icon": "icons/hero_sub_skills/sub_skill_assault_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -57,7 +57,7 @@
         {
           "id": "sub_skill_assault_4",
           "name": "Guardianes de la realidad",
-          "description": "-<resolved>10</resolved> % de poder de hechizo para el héroe enemigo. Esta bonificación se duplica si el héroe conoce \"Magia de nochesombra\".",
+          "description": "<style=Positive_effect>-<resolved>10</resolved> % [icon:SP]</style> de poder de hechizo para el héroe enemigo. Esta bonificación se duplica si el héroe conoce \"Magia de nochesombra\".",
           "icon": "icons/hero_sub_skills/sub_skill_summoner_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -65,7 +65,7 @@
         {
           "id": "sub_skill_assault_5",
           "name": "Fuerza imparable",
-          "description": "-<resolved>10</resolved> % de defensa a las criaturas enemigas.",
+          "description": "<style=Positive_effect>-<resolved>10</resolved> % [icon:DEF]</style> de defensa a las criaturas enemigas.",
           "icon": "icons/hero_sub_skills/sub_skill_assault_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -83,19 +83,19 @@
     "skillType": "Class",
     "level1": {
       "levelName": "Combate básico",
-      "description": "Golpe heroico inflige +<resolved>10</resolved> de daño básico.",
+      "description": "Golpe heroico inflige <style=Positive_effect>+<resolved>20</resolved> [icon:PDMG]</style> de daño básico.",
       "icon": "icons/hero_skills/skill_battle_artistry",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Combate avanzado",
-      "description": "Golpe heroico inflige +<resolved>15</resolved> de daño básico.",
+      "description": "Golpe heroico inflige <style=Positive_effect>+<resolved>25</resolved> [icon:PDMG]</style> de daño básico.",
       "icon": "icons/hero_skills/skill_battle_artistry_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_battle_artistry_3",
           "name": "Esgrima",
-          "description": "+<resolved>2</resolved> de ataque y defensa.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF].",
           "icon": "icons/hero_sub_skills/sub_skill_battle_artistry_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -109,10 +109,10 @@
           "grantedBattleAbility": null
         },
         {
-          "id": "sub_skill_battle_artistry_4",
-          "name": "Golpe poderoso",
-          "description": "El golpe heroico inflige +<resolved>10</resolved> % de daño (según el nivel del héroe).",
-          "icon": "icons/hero_sub_skills/sub_skill_battle_artistry_4_icon",
+          "id": "sub_skill_battle_artistry_6",
+          "name": "Golpe de confusión",
+          "description": "El golpe heroico reduce los contraataques del objetivo en <style=Positive_effect><resolved>1</resolved></style>.",
+          "icon": "icons/hero_sub_skills/sub_skill_battle_artistry_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
         }
@@ -120,13 +120,13 @@
     },
     "level3": {
       "levelName": "Combate experto",
-      "description": "Golpe heroico inflige +<resolved>20</resolved> de daño básico.",
+      "description": "Golpe heroico inflige <style=Positive_effect>+<resolved>30</resolved> [icon:PDMG]</style> de daño básico.",
       "icon": "icons/hero_skills/skill_battle_artistry_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_battle_artistry_1",
-          "name": "Golpe sin esfuerzo",
-          "description": "Golpe heroico cuesta -<resolved>1</resolved> carga(s) de concentración.",
+          "name": "Ejecución",
+          "description": "Si, después de un golpe heroico, el tamaño de la formación objetivo es inferior o igual a un <style=Positive_effect><resolved>15</resolved> %</style> de su tamaño original, se destruye de inmediato.",
           "icon": "icons/hero_sub_skills/sub_skill_battle_artistry_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -140,10 +140,10 @@
           "grantedBattleAbility": null
         },
         {
-          "id": "sub_skill_battle_artistry_6",
-          "name": "Golpe de confusión",
-          "description": "El golpe heroico reduce los contraataques del objetivo en <resolved>1</resolved>.",
-          "icon": "icons/hero_sub_skills/sub_skill_battle_artistry_6_icon",
+          "id": "sub_skill_battle_artistry_4",
+          "name": "Golpe poderoso",
+          "description": "El golpe heroico inflige <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> de daño (según el nivel del héroe).",
+          "icon": "icons/hero_sub_skills/sub_skill_battle_artistry_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
         }
@@ -160,19 +160,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Magia de batalla básica",
-      "description": "El ataque y la defensa de las criaturas amistosas aumentan un <resolved>20</resolved> % del poder de hechizo y el conocimiento del héroe respectivamente, pero reducen un <resolved>20</resolved> % del ataque y la defensa del héroe.",
+      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>20</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Positive_effect><resolved>20</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
       "icon": "icons/hero_skills/skill_battlemage",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Magia de batalla avanzada",
-      "description": "El ataque y la defensa de las criaturas amistosas aumentan un <resolved>30</resolved> % del poder de hechizo y el conocimiento del héroe respectivamente, pero reducen un <resolved>30</resolved> % del ataque y la defensa del héroe.",
+      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>30</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Positive_effect><resolved>30</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
       "icon": "icons/hero_skills/skill_battlemage_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_battlemage_1",
           "name": "Hechizos perforantes",
-          "description": "Los hechizos ofensivos ignoran el <resolved>25</resolved> % de la resistencia mágica del objetivo.",
+          "description": "Los hechizos ofensivos ignoran el <style=Positive_effect><resolved>25</resolved> %</style> de la resistencia mágica del objetivo.",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -180,7 +180,7 @@
         {
           "id": "sub_skill_battlemage_2",
           "name": "Retorno de maná",
-          "description": "Cada vez que el héroe usa un hechizo en batalla, gana<resolved>2</resolved> de maná temporal.",
+          "description": "Cada vez que el héroe usa un hechizo en batalla, gana<style=Positive_effect><resolved>2</resolved></style> de maná temporal.",
           "icon": "icons/hero_sub_skills/sub_skill_battlemage_2_new_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -188,7 +188,7 @@
         {
           "id": "sub_skill_battlemage_6",
           "name": "Tiempo mágico",
-          "description": "Las recargas de todos los hechizos de batalla del héroe se reducen en <resolved>1</resolved> ronda(s).",
+          "description": "Las recargas de todos los hechizos de batalla del héroe se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_battlemage_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -197,13 +197,13 @@
     },
     "level3": {
       "levelName": "Magia de batalla experta",
-      "description": "El ataque y la defensa de las criaturas amistosas aumentan un <resolved>40</resolved> % del poder de hechizo y el conocimiento del héroe respectivamente, pero reducen un <resolved>40</resolved> % del ataque y la defensa del héroe.",
+      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>40</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Positive_effect><resolved>40</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
       "icon": "icons/hero_skills/skill_battlemage_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_battlemage_4",
           "name": "Autoridad del mago de batalla",
-          "description": "El ataque de las criaturas amistosas aumenta un <resolved>10</resolved> % del poder de hechizo del héroe. Esta bonificación se duplica si el héroe conoce \"Hechicería\".",
+          "description": "El ataque de las criaturas amistosas aumenta un <style=Positive_effect><resolved>10</resolved> % [icon:SP]</style> del poder de hechizo del héroe. Esta bonificación se duplica si el héroe conoce \"Hechicería\".",
           "icon": "icons/hero_sub_skills/sub_skill_battlemage_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -211,7 +211,7 @@
         {
           "id": "sub_skill_battlemage_5",
           "name": "Autoridad del mago protector",
-          "description": "La defensa de las criaturas amistosas aumenta un <resolved>10</resolved> % del conocimiento del héroe. Esta bonificación se duplica si el héroe conoce \"Resistencia\".",
+          "description": "La defensa de las criaturas amistosas aumenta un <style=Positive_effect><resolved>10</resolved> % [icon:KNW]</style> del conocimiento del héroe. Esta bonificación se duplica si el héroe conoce \"Resistencia\".",
           "icon": "icons/hero_sub_skills/sub_skill_battlemage_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -219,7 +219,7 @@
         {
           "id": "sub_skill_battlemage_3",
           "name": "Aura de hechicería",
-          "description": "Cada vez que el héroe lanza un hechizo en combate, gana <resolved>1</resolved> de poder de hechizo y de conocimiento hasta el final de la batalla.",
+          "description": "Cada vez que el héroe lanza un hechizo en combate, gana <style=Positive_effect><resolved>1</resolved></style> de poder de hechizo [icon:SP] y de conocimiento [icon:KNW] hasta el final de la batalla.",
           "icon": "icons/hero_sub_skills/sub_skill_battlemage_3_new_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -243,13 +243,13 @@
     },
     "level2": {
       "levelName": "Diplomacia avanzada",
-      "description": "Otorga una probabilidad de que las formaciones neutrales se ofrezcan a unirse al ejército del héroe a cambio de oro en lugar de luchar contra él. +<resolved>25</resolved> % de poder de persuasión en Diplomacia.",
+      "description": "Otorga una probabilidad de que las formaciones neutrales se ofrezcan a unirse al ejército del héroe a cambio de oro en lugar de luchar contra él. <style=Positive_effect>+<resolved>25</resolved> %</style> de poder de persuasión en Diplomacia.",
       "icon": "icons/hero_skills/skill_diplomacy_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_diplomacy_1",
           "name": "Más grande que la vida",
-          "description": "Las formaciones neutrales ven el ejército del héroe un <resolved>25</resolved> % más poderoso de lo que es, lo que hace más probable que se unan o huyan. Esta bonificación se duplica si el héroe conoce \"Arte de batalla\".",
+          "description": "Las formaciones neutrales ven el ejército del héroe un <style=Positive_effect><resolved>25</resolved> %</style> más poderoso de lo que es, lo que hace más probable que se unan o huyan. Esta bonificación se duplica si el héroe conoce \"Arte de batalla\".",
           "icon": "icons/hero_sub_skills/sub_skill_diplomacy_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -257,7 +257,7 @@
         {
           "id": "sub_skill_diplomacy_2",
           "name": "Elocuencia",
-          "description": "-<resolved>75</resolved> % al coste de la rendición.",
+          "description": "<style=Positive_effect>-<resolved>75</resolved> %</style> al coste de la rendición.",
           "icon": "icons/hero_sub_skills/sub_skill_diplomacy_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -265,7 +265,7 @@
         {
           "id": "sub_skill_diplomacy_3",
           "name": "Héroe del pueblo",
-          "description": "+<resolved>50</resolved>% de poder de persuasión en Diplomacia con formaciones neutrales de la facción del héroe.",
+          "description": "<style=Positive_effect>+<resolved>50</resolved>%</style> de poder de persuasión en Diplomacia con formaciones neutrales de la facción del héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_diplomacy_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -274,13 +274,13 @@
     },
     "level3": {
       "levelName": "Diplomacia experta",
-      "description": "Otorga una probabilidad de que las formaciones neutrales se ofrezcan a unirse al ejército del héroe a cambio de oro en lugar de luchar contra él. +<resolved>50</resolved> % de poder de persuasión en Diplomacia.",
+      "description": "Otorga una probabilidad de que las formaciones neutrales se ofrezcan a unirse al ejército del héroe a cambio de oro en lugar de luchar contra él. <style=Positive_effect>+<resolved>50</resolved> %</style> de poder de persuasión en Diplomacia.",
       "icon": "icons/hero_skills/skill_diplomacy_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_diplomacy_4",
           "name": "Arte de negociar",
-          "description": "Las formaciones neutrales requieren -<resolved>15</resolved>% de oro para ser reclutadas. Esta bonificación se duplica si el héroe conoce \"Economía\".",
+          "description": "Las formaciones neutrales requieren <style=Positive_effect>-<resolved>15</resolved>%</style> de oro para ser reclutadas. Esta bonificación se duplica si el héroe conoce \"Economía\".",
           "icon": "icons/hero_sub_skills/sub_skill_diplomacy_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -288,7 +288,7 @@
         {
           "id": "sub_skill_diplomacy_5",
           "name": "Ejército errante",
-          "description": "Las criaturas amistosas con afinidad neutral aumentan su ataque y defensa un +<resolved>100</resolved> % adicional del ataque y la defensa del héroe.",
+          "description": "Las criaturas amistosas con afinidad neutral aumentan su ataque [icon:ATK] y defensa [icon:DEF] un <style=Positive_effect>+<resolved>40</resolved> %</style> adicional del ataque y la defensa del héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_diplomacy_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -296,7 +296,7 @@
         {
           "id": "sub_skill_diplomacy_6",
           "name": "Negociador",
-          "description": "+<resolved>20</resolved> % al número de unidades a partir de formaciones neutrales que se unen al ejército del héroe.",
+          "description": "<style=Positive_effect>+<resolved>20</resolved> %</style> al número de unidades a partir de formaciones neutrales que se unen al ejército del héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_diplomacy_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -314,19 +314,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Economía básica",
-      "description": "+<resolved>500</resolved> de oro al día.",
+      "description": "<style=Positive_effect>+<resolved>500</resolved></style> de oro al día.",
       "icon": "icons/hero_skills/skill_economy",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Economía avanzada",
-      "description": "+<resolved>750</resolved> de oro al día.",
+      "description": "<style=Positive_effect>+<resolved>750</resolved></style> de oro al día.",
       "icon": "icons/hero_skills/skill_economy_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_economy_1",
           "name": "Recaudador de impuestos",
-          "description": "+<resolved>250</resolved> de oro al día. Esta bonificación se duplica si el héroe conoce \"Logística\".",
+          "description": "<style=Positive_effect>+<resolved>250</resolved></style> de oro al día. Esta bonificación se duplica si el héroe conoce \"Logística\".",
           "icon": "icons/hero_sub_skills/sub_skill_economy_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -334,7 +334,7 @@
         {
           "id": "sub_skill_economy_2",
           "name": "Contrabandista",
-          "description": "+<resolved>1</resolved> de cristales, gemas o mercurio al día (en función de la facción del héroe).",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> de cristales, gemas o mercurio al día (en función de la facción del héroe).",
           "icon": "icons/hero_sub_skills/sub_skill_economy_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -342,7 +342,7 @@
         {
           "id": "sub_skill_economy_3",
           "name": "Maestro constructor",
-          "description": "+<resolved>1</resolved> de madera y mineral al día.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> de madera y mineral al día.",
           "icon": "icons/hero_sub_skills/sub_skill_economy_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -351,13 +351,13 @@
     },
     "level3": {
       "levelName": "Economía experta",
-      "description": "+<resolved>1000</resolved> de oro al día.",
+      "description": "<style=Positive_effect>+<resolved>1000</resolved></style> de oro al día.",
       "icon": "icons/hero_skills/skill_economy_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_economy_4",
           "name": "Experimentador",
-          "description": "+<resolved>5</resolved> de polvo alquímico al día. Esta bonificación se duplica si el héroe conoce \"Percepción\".",
+          "description": "<style=Positive_effect>+<resolved>5</resolved></style> de polvo alquímico al día. Esta bonificación se duplica si el héroe conoce \"Percepción\".",
           "icon": "icons/hero_sub_skills/sub_skill_economy_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -373,7 +373,7 @@
         {
           "id": "sub_skill_economy_6",
           "name": "Anticuario",
-          "description": "Este héroe vende artefactos por un <resolved>25</resolved> % más de oro y los compra por un <resolved>25</resolved> % menos.",
+          "description": "Este héroe vende artefactos por un <style=Positive_effect><resolved>25</resolved> %</style> más de oro y los compra por un <style=Positive_effect><resolved>25</resolved> %</style> menos.",
           "icon": "icons/hero_sub_skills/sub_skill_economy_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -391,19 +391,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Percepción básica",
-      "description": "El héroe obtiene +<resolved>20</resolved> % adicional de EXP.",
+      "description": "El héroe obtiene <style=Positive_effect>+<resolved>20</resolved> %</style> adicional de EXP.",
       "icon": "icons/hero_skills/skill_enlightenment",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Percepción avanzada",
-      "description": "El héroe obtiene +<resolved>30</resolved> % adicional de EXP.",
+      "description": "El héroe obtiene <style=Positive_effect>+<resolved>30</resolved> %</style> adicional de EXP.",
       "icon": "icons/hero_skills/skill_enlightenment_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_enlightenment_1_alt",
           "name": "Comprender lo efímero",
-          "description": "El héroe y las criaturas amistosas infligen +<resolved>50</resolved> % de daño a todas las criaturas invocadas.",
+          "description": "El héroe y las criaturas amistosas infligen <style=Positive_effect>+<resolved>50</resolved> % [icon:PDMG]</style> de daño a todas las criaturas invocadas.",
           "icon": "icons/hero_sub_skills/sub_skill_enlightenment_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -411,7 +411,7 @@
         {
           "id": "sub_skill_enlightenment_2",
           "name": "Innovación cívica",
-          "description": "El héroe obtiene +<resolved>30</resolved> % de puntos de ley. Esta bonificación se duplica si el héroe conoce \"Liderazgo\".",
+          "description": "El héroe obtiene <style=Positive_effect>+<resolved>30</resolved> %</style> de puntos de ley. Esta bonificación se duplica si el héroe conoce \"Liderazgo\".",
           "icon": "icons/hero_sub_skills/sub_skill_enlightenment_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -428,7 +428,7 @@
     },
     "level3": {
       "levelName": "Percepción experta",
-      "description": "El héroe obtiene +<resolved>40</resolved> % adicional de EXP.",
+      "description": "El héroe obtiene <style=Positive_effect>+<resolved>40</resolved> %</style> adicional de EXP.",
       "icon": "icons/hero_skills/skill_enlightenment_3",
       "subSkillChoices": [
         {
@@ -442,7 +442,7 @@
         {
           "id": "sub_skill_enlightenment_5",
           "name": "Carisma infinito",
-          "description": "+<resolved>1</resolved> de ataque, defensa, poder de hechizo y conocimiento. Esta bonificación se duplica si el héroe conoce \"Tácticas\".",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW]. Esta bonificación se duplica si el héroe conoce \"Tácticas\".",
           "icon": "icons/hero_sub_skills/sub_skill_enlightenment_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -468,19 +468,19 @@
     "skillType": "Faction",
     "level1": {
       "levelName": "Invocar enjambre básica",
-      "description": "Una vez por ronda, pone huevos. Al comenzar la siguiente ronda, generan una formación de larvas de fuego con el <resolved>8</resolved> % de los PV totales de los engendros de la Colmena del ejército. La fuerza de sus aptitudes aumenta con el nivel del héroe.",
+      "description": "Una vez por ronda, pone huevos. Al comenzar la siguiente ronda, generan una formación de larvas de fuego con el <style=Positive_effect><resolved>8</resolved> % [icon:HP]</style> de los PV totales de los engendros de la Colmena del ejército. La fuerza de sus aptitudes aumenta con el nivel del héroe.",
       "icon": "icons/hero_skills/skill_faction_demons",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Invocar enjambre avanzada",
-      "description": "Una vez por ronda, pone huevos. Al comenzar la siguiente ronda, generan una formación de larvas de fuego con el <resolved>12</resolved> % de los PV totales de los engendros de la Colmena del ejército. La fuerza de sus aptitudes aumenta con el nivel del héroe.",
+      "description": "Una vez por ronda, pone huevos. Al comenzar la siguiente ronda, generan una formación de larvas de fuego con el <style=Positive_effect><resolved>12</resolved> % [icon:HP]</style> de los PV totales de los engendros de la Colmena del ejército. La fuerza de sus aptitudes aumenta con el nivel del héroe.",
       "icon": "icons/hero_skills/skill_faction_demons_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_demons_1",
           "name": "Calor del nido",
-          "description": "Las criaturas de la Colmena amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño en terreno nativo.",
+          "description": "Las criaturas de la Colmena amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño en terreno nativo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_demons_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -488,7 +488,7 @@
         {
           "id": "sub_skill_faction_demons_2",
           "name": "Tu descendencia",
-          "description": "+<resolved>1</resolved> larvas de fuego por cada nivel de héroe.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> larvas de fuego por cada nivel de héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_demons_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -496,7 +496,7 @@
         {
           "id": "sub_skill_faction_demons_4",
           "name": "Poder de colmena",
-          "description": "Reduce en -<resolved>1</resolved> el coste de la aptitud \"Aparición prematura\".",
+          "description": "Reduce en <style=Positive_effect>-<resolved>1</resolved></style> el coste de la aptitud \"Aparición prematura\".",
           "icon": "icons/hero_sub_skills/sub_skill_faction_demons_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -505,13 +505,13 @@
     },
     "level3": {
       "levelName": "Invocar enjambre experta",
-      "description": "Una vez por ronda, pone huevos. Al comenzar la siguiente ronda, generan una formación de larvas de fuego con el <resolved>16</resolved> % de los PV totales de los engendros de la Colmena del ejército. La fuerza de sus aptitudes aumenta con el nivel del héroe.",
+      "description": "Una vez por ronda, pone huevos. Al comenzar la siguiente ronda, generan una formación de larvas de fuego con el <style=Positive_effect><resolved>16</resolved> % [icon:HP]</style> de los PV totales de los engendros de la Colmena del ejército. La fuerza de sus aptitudes aumenta con el nivel del héroe.",
       "icon": "icons/hero_skills/skill_faction_demons_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_demons_3",
           "name": "Asolar",
-          "description": "Las larvas de fuego infligen +<resolved>1</resolved> de daño.",
+          "description": "Las larvas de fuego infligen <style=Positive_effect>+<resolved>1</resolved> [icon:PDMG]</style> de daño.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_demons_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -519,7 +519,7 @@
         {
           "id": "sub_skill_faction_demons_5",
           "name": "Conchas endurecidas",
-          "description": "La nidada de huevos puede resistir +<resolved>1</resolved> golpe(s).",
+          "description": "La nidada de huevos puede resistir <style=Positive_effect>+<resolved>1</resolved></style> golpe(s).",
           "icon": "icons/hero_sub_skills/sub_skill_faction_demons_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -545,19 +545,19 @@
     "skillType": "Faction",
     "level1": {
       "levelName": "Fuerza del Triunvirato básica",
-      "description": "Una vez por ronda, el héroe puede activar una de las tres posturas en combate. La postura activa otorga al héroe +<resolved>2</resolved> al atributo correspondiente de la postura.",
+      "description": "Una vez por ronda, el héroe puede activar una de las tres posturas en combate. La postura activa otorga al héroe <style=Positive_effect>+<resolved>2</resolved></style> al atributo correspondiente de la postura.",
       "icon": "icons/hero_skills/skill_faction_dungeon",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Fuerza del Triunvirato avanzada",
-      "description": "Una vez por ronda, el héroe puede activar una de las tres posturas en combate. La postura activa otorga al héroe +<resolved>4</resolved> al atributo correspondiente de la postura.",
+      "description": "Una vez por ronda, el héroe puede activar una de las tres posturas en combate. La postura activa otorga al héroe <style=Positive_effect>+<resolved>4</resolved></style> al atributo correspondiente de la postura.",
       "icon": "icons/hero_skills/skill_faction_dungeon_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_dungeon_1",
           "name": "Pasajes subterráneos",
-          "description": "Las criaturas de Mazmorra amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño en terreno nativo.",
+          "description": "Las criaturas de Mazmorra amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño en terreno nativo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_dungeon_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -573,7 +573,7 @@
         {
           "id": "sub_skill_faction_dungeon_6",
           "name": "Reservas de maná subterráneas",
-          "description": "Al seleccionar una postura, el héroe obtiene <resolved>3</resolved> de maná temporal.",
+          "description": "Al seleccionar una postura, el héroe obtiene <style=Positive_effect><resolved>3</resolved></style> de maná temporal.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_dungeon_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -582,13 +582,13 @@
     },
     "level3": {
       "levelName": "Fuerza del Triunvirato experta",
-      "description": "Una vez por ronda, el héroe puede activar una de las tres posturas en combate. La postura activa otorga al héroe +<resolved>6</resolved> al atributo correspondiente de la postura.",
+      "description": "Una vez por ronda, el héroe puede activar una de las tres posturas en combate. La postura activa otorga al héroe <style=Positive_effect>+<resolved>6</resolved></style> al atributo correspondiente de la postura.",
       "icon": "icons/hero_skills/skill_faction_dungeon_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_dungeon_4",
           "name": "Maestro de todos los oficios",
-          "description": "Al seleccionar una postura, el atributo correspondiente del héroe aumenta un <resolved>5</resolved> % hasta el final de la batalla.",
+          "description": "Al seleccionar una postura, el atributo correspondiente del héroe aumenta un <style=Positive_effect><resolved>5</resolved> %</style> hasta el final de la batalla.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_dungeon_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -596,7 +596,7 @@
         {
           "id": "sub_skill_faction_dungeon_5",
           "name": "Fluir",
-          "description": "Genera <resolved>1</resolved> carga(s) de concentración cada vez que el héroe selecciona una postura.",
+          "description": "Genera <style=Positive_effect><resolved>1</resolved></style> carga(s) de concentración cada vez que el héroe selecciona una postura.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_dungeon_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -604,7 +604,7 @@
         {
           "id": "sub_skill_faction_dungeon_3",
           "name": "Oportunistas",
-          "description": "Las criaturas amistosas obtienen <resolved>1</resolved> de iniciativa.",
+          "description": "Las criaturas amistosas obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_dungeon_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -634,7 +634,7 @@
         {
           "id": "sub_skill_faction_humans_1",
           "name": "Campos de serenidad",
-          "description": "Las criaturas del Templo amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño en terreno nativo.",
+          "description": "Las criaturas del Templo amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño en terreno nativo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_humans_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -642,7 +642,7 @@
         {
           "id": "sub_skill_faction_humans_rework_2",
           "name": "Secreto del maná",
-          "description": "Tras activar cualquier plegaria, las criaturas amistosas que hayan recibido una gracia restauran +<resolved>1</resolved> de maná temporal al héroe al comienzo de su turno. El efecto dura hasta el final de la ronda.",
+          "description": "Tras activar cualquier plegaria, las criaturas amistosas que hayan recibido una gracia restauran <style=Positive_effect>+<resolved>1</resolved></style> de maná temporal al héroe al comienzo de su turno. El efecto dura hasta el final de la ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_humans_2_rework_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -650,7 +650,7 @@
         {
           "id": "sub_skill_faction_humans_rework_3",
           "name": "Piedad",
-          "description": "El héroe obtiene +<resolved>10</resolved> % más de EXP.",
+          "description": "El héroe obtiene <style=Positive_effect>+<resolved>10</resolved> %</style> más de EXP.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_humans_3_rework_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -665,7 +665,7 @@
         {
           "id": "sub_skill_faction_humans_rework_4",
           "name": "Réquiem",
-          "description": "Cada vez que una formación muere, el héroe obtiene +<resolved>1</resolved> en todos los atributos hasta el final de la ronda.",
+          "description": "Cada vez que una formación muere, el héroe obtiene <style=Positive_effect>+<resolved>1</resolved></style> en todos los atributos hasta el final de la ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_humans_4_rework_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -699,19 +699,19 @@
     "skillType": "Faction",
     "level1": {
       "levelName": "Murmullo básico",
-      "description": "Genera <resolved>1</resolved> carga(s) de concentración al inicio de cada batalla.",
+      "description": "Genera <style=Positive_effect><resolved>1</resolved></style> carga(s) de concentración al inicio de cada batalla.",
       "icon": "icons/hero_skills/skill_faction_nature",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Murmullo avanzado",
-      "description": "Genera <resolved>2</resolved> carga(s) de concentración al inicio de cada batalla.",
+      "description": "Genera <style=Positive_effect><resolved>2</resolved></style> carga(s) de concentración al inicio de cada batalla.",
       "icon": "icons/hero_skills/skill_faction_nature_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_nature_1",
           "name": "Suelo del Micelio",
-          "description": "Las criaturas de Foresta amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño en terreno nativo.",
+          "description": "Las criaturas de Foresta amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño en terreno nativo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_nature_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -719,7 +719,7 @@
         {
           "id": "sub_skill_faction_nature_2",
           "name": "Esencia de vida",
-          "description": "El límite de cargas de concentración aumenta en <resolved>1</resolved>.",
+          "description": "El límite de cargas de concentración aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_nature_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -727,7 +727,7 @@
         {
           "id": "sub_skill_faction_nature_3",
           "name": "Vástago del bosque",
-          "description": "+<resolved>20</resolved> de maná máximo.",
+          "description": "<style=Positive_effect>+<resolved>20</resolved></style> de maná máximo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_nature_3_alt_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -736,13 +736,13 @@
     },
     "level3": {
       "levelName": "Murmullo experto",
-      "description": "Genera <resolved>3</resolved> carga(s) de concentración al inicio de cada batalla.",
+      "description": "Genera <style=Positive_effect><resolved>3</resolved></style> carga(s) de concentración al inicio de cada batalla.",
       "icon": "icons/hero_skills/skill_faction_nature_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_nature_new_4",
           "name": "Solo una vez más",
-          "description": "Cada carga de concentración gastada por las criaturas amistosas o el héroe reduce las recargas de todos los hechizos del héroe en <resolved>1</resolved> ronda(s).",
+          "description": "Cada carga de concentración gastada por las criaturas amistosas o el héroe reduce las recargas de todos los hechizos del héroe en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_faction_nature_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -750,7 +750,7 @@
         {
           "id": "sub_skill_faction_nature_new_5",
           "name": "Explosión de energía",
-          "description": "Cada carga de concentración gastada por las criaturas amistosas o el héroe aumenta en un <resolved>10</resolved> % el daño infligido con el golpe heroico por cada nivel de héroe hasta el final de la ronda.",
+          "description": "Cada carga de concentración gastada por las criaturas amistosas o el héroe aumenta en un <style=Positive_effect><resolved>5</resolved> % [icon:PDMG]</style> el daño infligido con el golpe heroico por cada nivel de héroe hasta el final de la ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_nature_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -758,7 +758,7 @@
         {
           "id": "sub_skill_faction_nature_new_6",
           "name": "Conexión fuerte",
-          "description": "Cada carga de concentración gastada por las criaturas amistosas o el héroe aumenta todos los atributos del héroe en <resolved>2</resolved> hasta el final de la ronda.",
+          "description": "Cada carga de concentración gastada por las criaturas amistosas o el héroe aumenta todos los atributos del héroe en <style=Positive_effect><resolved>2</resolved></style> hasta el final de la ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_nature_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -776,19 +776,19 @@
     "skillType": "Faction",
     "level1": {
       "levelName": "Nigromancia básica",
-      "description": "Tras ganar una batalla, transforma el <resolved>10</resolved> % de la formación enemiga más fuerte en no muertos amistosos de ese rango. Requiere energía nigromántica, que se acumula hasta <resolved>3000</resolved> y se recarga cada semana.",
+      "description": "Tras ganar una batalla, transforma el <style=Positive_effect><resolved>10</resolved> %</style> de la formación enemiga más fuerte en no muertos amistosos de ese rango. Requiere energía nigromántica, que se acumula hasta <resolved>3000</resolved> y se recarga cada semana.",
       "icon": "icons/hero_skills/skill_faction_undead",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Nigromancia avanzada",
-      "description": "Tras ganar una batalla, transforma el <resolved>15</resolved> % de la formación enemiga más fuerte en no muertos amistosos de ese rango. Requiere energía nigromántica, que se acumula hasta <resolved>4000</resolved> y se recarga cada semana.",
+      "description": "Tras ganar una batalla, transforma el <style=Positive_effect><resolved>15</resolved> %</style> de la formación enemiga más fuerte en no muertos amistosos de ese rango. Requiere energía nigromántica, que se acumula hasta <resolved>4000</resolved> y se recarga cada semana.",
       "icon": "icons/hero_skills/skill_faction_undead_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_undead_1",
           "name": "Tierra de sepultura",
-          "description": "Las criaturas de Necrópolis amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño en terreno nativo.",
+          "description": "Las criaturas de Necrópolis amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño en terreno nativo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_undead_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -796,7 +796,7 @@
         {
           "id": "sub_skill_faction_undead_2",
           "name": "Cosecha de almas",
-          "description": "Restaura <resolved>4</resolved> de maná tras una victoria en combate.",
+          "description": "Restaura <style=Positive_effect><resolved>4</resolved></style> de maná tras una victoria en combate.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_undead_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -804,7 +804,7 @@
         {
           "id": "sub_skill_faction_undead_3",
           "name": "Heraldo de la muerte",
-          "description": "+<resolved>1000</resolved> al máximo de energía nigromántica del héroe.",
+          "description": "<style=Positive_effect>+<resolved>1000</resolved></style> al máximo de energía nigromántica del héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_undead_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -813,13 +813,13 @@
     },
     "level3": {
       "levelName": "Nigromancia experta",
-      "description": "Tras ganar una batalla, transforma el <resolved>20</resolved> % de la formación enemiga más fuerte en no muertos amistosos de ese rango. Requiere energía nigromántica, que se acumula hasta <resolved>5000</resolved> y se recarga cada semana.",
+      "description": "Tras ganar una batalla, transforma el <style=Positive_effect><resolved>20</resolved> %</style> de la formación enemiga más fuerte en no muertos amistosos de ese rango. Requiere energía nigromántica, que se acumula hasta <resolved>5000</resolved> y se recarga cada semana.",
       "icon": "icons/hero_skills/skill_faction_undead_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_undead_4",
           "name": "Segador de almas",
-          "description": "-<resolved>1</resolved> a la moral y suerte del enemigo.",
+          "description": "<style=Positive_effect>-<resolved>1</resolved></style> a la moral [icon:MOR] y suerte [icon:LUCK] del enemigo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_undead_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -834,13 +834,13 @@
             "id": "sub_skill_faction_undead_5_ability",
             "name": "Servicio eterno",
             "icon": "icons/hero_abilities/sub_skill_faction_undead_5_ability",
-            "description": "Restaura [ <resolved>50</resolved> + <resolved>20</resolved> % × (nivel del héroe - 1) ] PV de un no muerto amistoso objetivo. Puede revivir a las unidades caídas. Se puede usar tres veces por batalla."
+            "description": "Restaura <style=Positive_effect>[ <resolved>50</resolved> + <resolved>20</resolved> % × (nivel del héroe - 1) ] [icon:HP]</style> PV de un no muerto amistoso objetivo. Puede revivir a las unidades caídas. Se puede usar tres veces por batalla."
           }
         },
         {
           "id": "sub_skill_faction_undead_6",
           "name": "Campos de los muertos",
-          "description": "+<resolved>50</resolved> % de energía nigromántica.",
+          "description": "<style=Positive_effect>+<resolved>50</resolved> %</style> de energía nigromántica.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_undead_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -858,19 +858,19 @@
     "skillType": "Faction",
     "level1": {
       "levelName": "Comunión abisal básica",
-      "description": "Tras cada victoria, el héroe aumenta su nivel de comunión en 1 (hasta máx. <resolved>3</resolved>). Cada nivel aumenta un <resolved>2.5</resolved> % las unidades amistosas hasta el final de la batalla. Cada mañana, el nivel de comunión de todos los héroes se reduce a la mitad.",
+      "description": "Tras cada victoria, el héroe aumenta su nivel de comunión en <style=Positive_effect>1</style> (hasta máx. <resolved>3</resolved>). Cada nivel aumenta un <style=Positive_effect><resolved>2.5</resolved> %</style> las unidades amistosas hasta el final de la batalla. Cada mañana, el nivel de comunión de todos los héroes se reduce a la mitad.",
       "icon": "icons/hero_skills/skill_faction_unfrozen",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Comunión abisal avanzada",
-      "description": "Tras cada victoria, el héroe aumenta su nivel de comunión en 1 (hasta máx. <resolved>4</resolved>). Cada nivel aumenta un <resolved>2.5</resolved> % las unidades amistosas hasta el final de la batalla. Cada mañana, el nivel de comunión de todos los héroes se reduce a la mitad.",
+      "description": "Tras cada victoria, el héroe aumenta su nivel de comunión en <style=Positive_effect>1</style> (hasta máx. <resolved>4</resolved>). Cada nivel aumenta un <style=Positive_effect><resolved>2.5</resolved> %</style> las unidades amistosas hasta el final de la batalla. Cada mañana, el nivel de comunión de todos los héroes se reduce a la mitad.",
       "icon": "icons/hero_skills/skill_faction_unfrozen_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_unfrozen_1",
           "name": "Nuestro verdadero hogar",
-          "description": "Las criaturas del Cisma amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño en terreno nativo.",
+          "description": "Las criaturas del Cisma amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño en terreno nativo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_unfrozen_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -878,7 +878,7 @@
         {
           "id": "sub_skill_faction_unfrozen_2",
           "name": "Profundidades comprensibles",
-          "description": "El nivel de comunión máximo del héroe aumenta en <resolved>1</resolved>.",
+          "description": "El nivel de comunión máximo del héroe aumenta en <style=Positive_effect><resolved>1</resolved></style>.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_unfrozen_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -886,7 +886,7 @@
         {
           "id": "sub_skill_faction_unfrozen_3",
           "name": "Llamada del vacío",
-          "description": "Cada mañana, antes de que el nivel de comunión se reduzca a la mitad, restaura <resolved>2</resolved> de maná por cada nivel de comunión.",
+          "description": "Cada mañana, antes de que el nivel de comunión se reduzca a la mitad, restaura <style=Positive_effect><resolved>2</resolved></style> de maná por cada nivel de comunión.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_unfrozen_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -895,13 +895,13 @@
     },
     "level3": {
       "levelName": "Comunión abisal experta",
-      "description": "Tras cada victoria, el héroe aumenta su nivel de comunión en 1 (hasta máx. <resolved>5</resolved>). Cada nivel aumenta un <resolved>2.5</resolved> % las unidades amistosas hasta el final de la batalla. Cada mañana, el nivel de comunión de todos los héroes se reduce a la mitad.",
+      "description": "Tras cada victoria, el héroe aumenta su nivel de comunión en <style=Positive_effect>1</style> (hasta máx. <resolved>5</resolved>). Cada nivel aumenta un <style=Positive_effect><resolved>2.5</resolved> %</style> las unidades amistosas hasta el final de la batalla. Cada mañana, el nivel de comunión de todos los héroes se reduce a la mitad.",
       "icon": "icons/hero_skills/skill_faction_unfrozen_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_faction_unfrozen_4",
           "name": "Hielo negro",
-          "description": "Los hechizos enemigos cuestan +<resolved>1</resolved> por cada nivel de comunión activo.",
+          "description": "Los hechizos enemigos cuestan <style=Positive_effect>+<resolved>1</resolved></style> por cada nivel de comunión activo.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_unfrozen_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -909,7 +909,7 @@
         {
           "id": "sub_skill_faction_unfrozen_5",
           "name": "Abisopelágico",
-          "description": "Cada victoria en combate aumenta el nivel de comunión en <resolved>1</resolved> más.",
+          "description": "Cada victoria en combate aumenta el nivel de comunión en <style=Positive_effect><resolved>1</resolved></style> más.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_unfrozen_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -917,7 +917,7 @@
         {
           "id": "sub_skill_faction_unfrozen_6",
           "name": "Abismo celestial",
-          "description": "Aumenta un <resolved>0.5</resolved> % adicional la cantidad de unidades amistosas por cada nivel de comunión.",
+          "description": "Aumenta un <style=Positive_effect><resolved>0.5</resolved> %</style> adicional la cantidad de unidades amistosas por cada nivel de comunión.",
           "icon": "icons/hero_sub_skills/sub_skill_faction_unfrozen_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -935,19 +935,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Primeros auxilios básicos",
-      "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven un <resolved>20</resolved> % de las unidades perdidas durante esa batalla.",
+      "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven un <style=Positive_effect><resolved>20</resolved> %</style> de las unidades perdidas durante esa batalla.",
       "icon": "icons/hero_skills/skill_first_aid",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Primeros auxilios avanzados",
-      "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven un <resolved>30</resolved> % de las unidades perdidas durante esa batalla.",
+      "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven un <style=Positive_effect><resolved>30</resolved> %</style> de las unidades perdidas durante esa batalla.",
       "icon": "icons/hero_skills/skill_first_aid_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_first_aid_1",
           "name": "Regreso al servicio",
-          "description": "Revive un +<resolved>10</resolved> % adicional de las unidades perdidas durante la batalla. Esta bonificación se duplica si el héroe conoce \"Reclutamiento\".",
+          "description": "Revive un <style=Positive_effect>+<resolved>10</resolved> %</style> adicional de las unidades perdidas durante la batalla. Esta bonificación se duplica si el héroe conoce \"Reclutamiento\".",
           "icon": "icons/hero_sub_skills/sub_skill_first_aid_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -955,7 +955,7 @@
         {
           "id": "sub_skill_first_aid_5",
           "name": "Decocciones curativas",
-          "description": "Las criaturas amistosas ganan +<resolved>2</resolved> PV.",
+          "description": "Las criaturas amistosas ganan <style=Positive_effect>+<resolved>2</resolved> [icon:HP]</style> PV.",
           "icon": "icons/hero_sub_skills/sub_skill_first_aid_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -977,7 +977,7 @@
     },
     "level3": {
       "levelName": "Primeros auxilios expertos",
-      "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven un <resolved>40</resolved> % de las unidades perdidas durante esa batalla.",
+      "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven un <style=Positive_effect><resolved>40</resolved> %</style> de las unidades perdidas durante esa batalla.",
       "icon": "icons/hero_skills/skill_first_aid_3",
       "subSkillChoices": [
         {
@@ -991,7 +991,7 @@
         {
           "id": "sub_skill_first_aid_2",
           "name": "Adrenalina",
-          "description": "Cada vez que una formación amistosa recibe daño y sobrevive, obtiene un +<resolved>10</resolved> % de daño infligido y un −<resolved>10</resolved> % de daño recibido hasta el final de la siguiente ronda.",
+          "description": "Cada vez que una formación amistosa recibe daño y sobrevive, obtiene un <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> de daño infligido y un <style=Positive_effect>−<resolved>10</resolved> % [icon:PDMG]</style> de daño recibido hasta el final de la siguiente ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_first_aid_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1006,7 +1006,7 @@
             "id": "sub_skill_first_aid_6_ability",
             "name": "Amoníaco",
             "icon": "icons/hero_abilities/sub_skill_first_aid_6_ability",
-            "description": "Revive un cadáver amistoso objetivo y le restaura [ <resolved>50</resolved> + <resolved>20</resolved> % × (nivel del héroe - 1) ] PV. Se puede usar una vez por batalla."
+            "description": "Revive un cadáver amistoso objetivo y le restaura <style=Positive_effect>[ <resolved>50</resolved> + <resolved>20</resolved> % × (nivel del héroe - 1) ] [icon:HP]</style> PV. Se puede usar una vez por batalla."
           }
         }
       ]
@@ -1022,19 +1022,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Arte de batalla básico",
-      "description": "Cuando una criatura amistosa espera en su turno, obtiene +<resolved>10</resolved> % de ataque hasta el final de la ronda. Cuando se salta un turno, obtiene +<resolved>10</resolved> % de defensa hasta el final de la ronda.",
+      "description": "Cuando una criatura amistosa espera en su turno, obtiene <style=Positive_effect>+<resolved>10</resolved> % [icon:ATK]</style> de ataque hasta el final de la ronda. Cuando se salta un turno, obtiene <style=Positive_effect>+<resolved>10</resolved> % [icon:DEF]</style> de defensa hasta el final de la ronda.",
       "icon": "icons/hero_skills/skill_formation",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Arte de batalla avanzado",
-      "description": "Cuando una criatura amistosa espera en su turno, obtiene +<resolved>15</resolved> % de ataque hasta el final de la ronda. Cuando se salta un turno, obtiene +<resolved>15</resolved> % de defensa hasta el final de la ronda.",
+      "description": "Cuando una criatura amistosa espera en su turno, obtiene <style=Positive_effect>+<resolved>15</resolved> % [icon:ATK]</style> de ataque hasta el final de la ronda. Cuando se salta un turno, obtiene <style=Positive_effect>+<resolved>15</resolved> % [icon:DEF]</style> de defensa hasta el final de la ronda.",
       "icon": "icons/hero_skills/skill_formation_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_formation_6",
           "name": "Manamancia",
-          "description": "El maná máximo del héroe aumenta en <resolved>2</resolved> según su ataque y defensa. Esta bonificación se duplica si el héroe conoce \"Reclutamiento\".",
+          "description": "El maná máximo del héroe aumenta en <style=Positive_effect><resolved>2</resolved></style> por cada punto de ataque [icon:ATK] y defensa [icon:DEF]. Esta bonificación se duplica si el héroe conoce \"Reclutamiento\".",
           "icon": "icons/hero_sub_skills/sub_skill_formation_6_new_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1042,7 +1042,7 @@
         {
           "id": "sub_skill_formation_2",
           "name": "Fortificación",
-          "description": "Cuando una formación amistosa se salta su turno, obtiene +<resolved>20</resolved> de defensa hasta el final de la ronda.",
+          "description": "Cuando una formación amistosa se salta su turno, obtiene <style=Positive_effect>+<resolved>20</resolved> [icon:DEF]</style> de defensa hasta el final de la ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_formation_2_new_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1050,7 +1050,7 @@
         {
           "id": "sub_skill_formation_3",
           "name": "Vigilancia",
-          "description": "Las criaturas amistosas obtienen Vigilancia cuando esperan en combate. Mientras dura Vigilancia, golpean a un enemigo que se aleja caminando o volando de una casilla dentro de su alcance de combate cuerpo a cuerpo.",
+          "description": "Las criaturas amistosas obtienen Vigilancia al esperar en combate. Durante Vigilancia, golpean a un enemigo que se aleja caminando o volando de una casilla dentro de su alcance de combate cuerpo a cuerpo.",
           "icon": "icons/hero_sub_skills/sub_skill_formation_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1059,13 +1059,13 @@
     },
     "level3": {
       "levelName": "Arte de batalla experto",
-      "description": "Cuando una criatura amistosa espera en su turno, obtiene +<resolved>20</resolved> % de ataque hasta el final de la ronda. Cuando se salta un turno, obtiene +<resolved>20</resolved> % de defensa hasta el final de la ronda.",
+      "description": "Cuando una criatura amistosa espera en su turno, obtiene <style=Positive_effect>+<resolved>20</resolved> % [icon:ATK]</style> de ataque hasta el final de la ronda. Cuando se salta un turno, obtiene <style=Positive_effect>+<resolved>20</resolved> % [icon:DEF]</style> de defensa hasta el final de la ronda.",
       "icon": "icons/hero_skills/skill_formation_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_formation_4",
           "name": "Concentración en combate",
-          "description": "Genera +<resolved>1</resolved> carga(s) de concentración al comienzo de cada ronda, <b>excepto la primera</b>. Esta bonificación se duplica si el héroe conoce \"Magia de batalla\".",
+          "description": "Genera <style=Positive_effect>+<resolved>1</resolved></style> carga(s) de concentración al comienzo de cada ronda, <b>excepto la primera</b>. Esta bonificación se duplica si el héroe conoce \"Magia de batalla\".",
           "icon": "icons/hero_sub_skills/sub_skill_formation_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1081,7 +1081,7 @@
         {
           "id": "sub_skill_formation_1",
           "name": "Todo listo",
-          "description": "Cuando una formación amistosa espera en su turno, obtiene +<resolved>1</resolved> de velocidad hasta el final de la ronda.",
+          "description": "Cuando una formación amistosa espera en su turno, obtiene <style=Positive_effect>+<resolved>1</resolved> [icon:SPD]</style> de velocidad hasta el final de la ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_formation_1_new_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1099,19 +1099,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Liderazgo básico",
-      "description": "El héroe obtiene <resolved>1</resolved> de moral.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>1</resolved> [icon:MOR]</style> de moral.",
       "icon": "icons/hero_skills/skill_leadership",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Liderazgo avanzado",
-      "description": "El héroe obtiene <resolved>2</resolved> de moral.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>2</resolved> [icon:MOR]</style> de moral.",
       "icon": "icons/hero_skills/skill_leadership_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_leadership_1",
           "name": "Resolución",
-          "description": "Las criaturas amistosas tienen un <resolved>1</resolved> % más de probabilidad de obtener un turno adicional por cada punto de moral. Esta bonificación se duplica si el héroe conoce \"Arte de batalla\".",
+          "description": "Las criaturas amistosas tienen un <style=Positive_effect><resolved>1</resolved> %</style> más de probabilidad de obtener un turno adicional por cada punto de moral. Esta bonificación se duplica si el héroe conoce \"Arte de batalla\".",
           "icon": "icons/hero_sub_skills/sub_skill_leadership_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1119,7 +1119,7 @@
         {
           "id": "sub_skill_leadership_4",
           "name": "Donde nunca se pone el sol",
-          "description": "El ataque, la defensa, el poder de hechizo y el radio de visión aumentan en <resolved>2</resolved> cuando estás en una zona que <b>no</b> controlas. Esta bonificación se duplica si el héroe conoce \"Magia de luz solar\".",
+          "description": "El ataque [icon:ATK], la defensa [icon:DEF], el poder de hechizo [icon:SP] y el radio de visión aumentan en <style=Positive_effect><resolved>2</resolved></style> cuando estás en una zona que <b>no</b> controlas. Esta bonificación se duplica si el héroe conoce \"Magia de luz solar\".",
           "icon": "icons/hero_sub_skills/sub_skill_leadership_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1127,7 +1127,7 @@
         {
           "id": "sub_skill_leadership_2",
           "name": "Héroe de leyendas",
-          "description": "La moral del enemigo se reduce en <resolved>1</resolved> en combate.",
+          "description": "La moral del enemigo se reduce en <style=Positive_effect><resolved>1</resolved></style> en combate.",
           "icon": "icons/hero_sub_skills/sub_skill_leadership_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1136,13 +1136,13 @@
     },
     "level3": {
       "levelName": "Liderazgo experto",
-      "description": "El héroe obtiene <resolved>3</resolved> de moral.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>3</resolved> [icon:MOR]</style> de moral.",
       "icon": "icons/hero_skills/skill_leadership_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_leadership_6",
           "name": "Golpe inspirador",
-          "description": "El héroe obtiene una probabilidad de restablecer instantáneamente la recarga de Golpe heroico cada vez que lo usa: <resolved>5</resolved> % por cada punto de moral del héroe.",
+          "description": "El héroe obtiene una probabilidad de restablecer instantáneamente la recarga de Golpe heroico cada vez que lo usa: <style=Positive_effect><resolved>5</resolved> %</style> por cada punto de moral del héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_leadership_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1150,7 +1150,7 @@
         {
           "id": "sub_skill_leadership_5",
           "name": "¡Marchen!",
-          "description": "Las criaturas amistosas obtienen <resolved>1</resolved> de iniciativa.",
+          "description": "Las criaturas amistosas obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa.",
           "icon": "icons/hero_sub_skills/sub_skill_leadership_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1158,7 +1158,7 @@
         {
           "id": "sub_skill_leadership_3",
           "name": "Entusiasmo",
-          "description": "Cada vez que una criatura amistosa gane un turno gracias a un efecto de moral positivo, la moral de todas las criaturas amistosas aumenta en <resolved>1</resolved> hasta el final de la siguiente ronda.",
+          "description": "Cada vez que una criatura amistosa gane un turno gracias a un efecto de moral positivo, la moral de todas las criaturas amistosas aumenta en <style=Positive_effect><resolved>1</resolved> [icon:MOR]</style> hasta el final de la siguiente ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_leadership_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1176,19 +1176,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Logística básica",
-      "description": "+<resolved>10</resolved> % de puntos de movimiento en el mapa global.",
+      "description": "<style=Positive_effect>+<resolved>10</resolved> %</style> de puntos de movimiento en el mapa global.",
       "icon": "icons/hero_skills/skill_logistic",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Logística avanzada",
-      "description": "+<resolved>15</resolved> % de puntos de movimiento en el mapa global.",
+      "description": "<style=Positive_effect>+<resolved>15</resolved> %</style> de puntos de movimiento en el mapa global.",
       "icon": "icons/hero_skills/skill_logistic_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_logistic_2",
           "name": "Monturas fuertes",
-          "description": "+<resolved>5</resolved> % adicional de puntos de movimiento en el mapa global.",
+          "description": "<style=Positive_effect>+<resolved>5</resolved> %</style> adicional de puntos de movimiento en el mapa global.",
           "icon": "icons/hero_sub_skills/sub_skill_logistic_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1196,7 +1196,7 @@
         {
           "id": "sub_skill_logistic_4",
           "name": "Magia de rastreo",
-          "description": "Los hechizos neutrales del mapa global cuestan -<resolved>4</resolved> de maná. Esta bonificación se duplica si el héroe conoce \"Exploración\".",
+          "description": "Los hechizos neutrales del mapa global cuestan <style=Positive_effect>-<resolved>4</resolved></style> de maná. Esta bonificación se duplica si el héroe conoce \"Exploración\".",
           "icon": "icons/hero_sub_skills/sub_skill_logistic_4_alt_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1204,7 +1204,7 @@
         {
           "id": "sub_skill_logistic_3",
           "name": "Planificación cuidadosa",
-          "description": "Cada día, el héroe ahorra hasta <resolved>30</resolved> puntos de movimiento no utilizados para el día siguiente. Esta bonificación se duplica si el héroe conoce \"Magia arcana\".",
+          "description": "Cada día, el héroe ahorra hasta <style=Positive_effect><resolved>30</resolved></style> puntos de movimiento no utilizados para el día siguiente. Esta bonificación se duplica si el héroe conoce \"Magia arcana\".",
           "icon": "icons/hero_sub_skills/sub_skill_logistic_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1213,13 +1213,13 @@
     },
     "level3": {
       "levelName": "Logística experta",
-      "description": "+<resolved>20</resolved> % de puntos de movimiento en el mapa global.",
+      "description": "<style=Positive_effect>+<resolved>20</resolved> %</style> de puntos de movimiento en el mapa global.",
       "icon": "icons/hero_skills/skill_logistic_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_logistic_1",
           "name": "Pasajes secretos",
-          "description": "Las penalizaciones de terreno se reducen un <resolved>50</resolved> %.",
+          "description": "Las penalizaciones de terreno se reducen un <style=Positive_effect><resolved>50</resolved> %</style>.",
           "icon": "icons/hero_sub_skills/sub_skill_logistic_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1239,7 +1239,7 @@
         {
           "id": "sub_skill_logistic_6",
           "name": "Logística de combate",
-          "description": "Las criaturas amistosas obtienen +<resolved>1</resolved> de velocidad en terreno nativo.",
+          "description": "Las criaturas amistosas obtienen <style=Positive_effect>+<resolved>1</resolved> [icon:SPD]</style> de velocidad en terreno nativo.",
           "icon": "icons/hero_sub_skills/sub_skill_logistic_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1257,19 +1257,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Suerte básica",
-      "description": "El héroe obtiene <resolved>1</resolved> de suerte.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>1</resolved> [icon:LUCK]</style> de suerte.",
       "icon": "icons/hero_skills/skill_luck",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Suerte avanzada",
-      "description": "El héroe obtiene <resolved>2</resolved> de suerte.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>2</resolved> [icon:LUCK]</style> de suerte.",
       "icon": "icons/hero_skills/skill_luck_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_luck_1",
           "name": "Confianza bestial",
-          "description": "Las criaturas amistosas tienen un <resolved>1</resolved> % más de probabilidad de asestar un golpe de suerte por cada punto de suerte. Esta bonificación se duplica si el héroe conoce \"Magia primigenia\".",
+          "description": "Las criaturas amistosas tienen un <style=Positive_effect><resolved>1</resolved> %</style> más de probabilidad de asestar un golpe de suerte por cada punto de suerte. Esta bonificación se duplica si el héroe conoce \"Magia primigenia\".",
           "icon": "icons/hero_sub_skills/sub_skill_luck_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1277,7 +1277,7 @@
         {
           "id": "sub_skill_luck_2",
           "name": "Siempre sale cara",
-          "description": "El héroe obtiene +<resolved>10</resolved> % de oro y recursos de las pilas en el mapa global. Esta bonificación se duplica si el héroe conoce \"Economía\".",
+          "description": "El héroe obtiene <style=Positive_effect>+<resolved>10</resolved> %</style> de oro y recursos de las pilas en el mapa global. Esta bonificación se duplica si el héroe conoce \"Economía\".",
           "icon": "icons/hero_sub_skills/sub_skill_luck_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1285,7 +1285,7 @@
         {
           "id": "sub_skill_luck_3",
           "name": "Elegido de Mearea",
-          "description": "La suerte del enemigo se reduce en <resolved>1</resolved> en combate.",
+          "description": "La suerte del enemigo se reduce en <style=Positive_effect><resolved>1</resolved></style> en combate.",
           "icon": "icons/hero_sub_skills/sub_skill_luck_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1294,7 +1294,7 @@
     },
     "level3": {
       "levelName": "Suerte experta",
-      "description": "El héroe obtiene <resolved>3</resolved> de suerte.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>3</resolved> [icon:LUCK]</style> de suerte.",
       "icon": "icons/hero_skills/skill_luck_3",
       "subSkillChoices": [
         {
@@ -1308,7 +1308,7 @@
         {
           "id": "sub_skill_luck_5",
           "name": "El rayo golpea dos veces",
-          "description": "Los hechizos también pueden asestar un golpe de suerte, que inflige un <resolved>200</resolved> % de daño. La probabilidad aumenta un <resolved>5</resolved> % por cada punto de suerte.",
+          "description": "Los hechizos también pueden asestar un golpe de suerte, que inflige un <style=Positive_effect><resolved>200</resolved> % [icon:PDMG]</style> de daño. La probabilidad aumenta un <style=Positive_effect><resolved>5</resolved> %</style> por cada punto de suerte.",
           "icon": "icons/hero_sub_skills/sub_skill_luck_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1316,7 +1316,7 @@
         {
           "id": "sub_skill_luck_6",
           "name": "Día de suerte",
-          "description": "Cada vez que una criatura amistosa acierta un golpe de suerte, todas las criaturas amistosas obtienen +<resolved>1</resolved> de suerte hasta el final de la siguiente ronda.",
+          "description": "Cada vez que una criatura amistosa acierta un golpe de suerte, todas las criaturas amistosas obtienen <style=Positive_effect>+<resolved>1</resolved> [icon:LUCK]</style> de suerte hasta el final de la siguiente ronda.",
           "icon": "icons/hero_sub_skills/sub_skill_luck_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1340,13 +1340,13 @@
     },
     "level2": {
       "levelName": "Magia de luz solar avanzada",
-      "description": "El héroe puede aprender hechizos de luz solar de rango <resolved>5</resolved>. Los hechizos de luz solar obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos de luz solar hasta el rango <resolved>5</resolved>. Los hechizos de luz solar obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_day_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_day_6",
           "name": "Tiempo de luz solar",
-          "description": "Las recargas de todos los hechizos de luz solar del héroe se reducen en <resolved>1</resolved> ronda(s).",
+          "description": "Las recargas de todos los hechizos de luz solar del héroe se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_magic_day_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1354,7 +1354,7 @@
         {
           "id": "sub_skill_magic_day_2",
           "name": "Concentración luminosa",
-          "description": "Genera <resolved>1</resolved> carga(s) de concentración al inicio de cada batalla.",
+          "description": "Genera <style=Positive_effect><resolved>1</resolved></style> carga(s) de concentración al inicio de cada batalla.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_day_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1362,7 +1362,7 @@
         {
           "id": "sub_skill_magic_day_3",
           "name": "El sol más brillante",
-          "description": "-<resolved>1</resolved> nivel(es) a todos los hechizos de luz solar enemigos.",
+          "description": "<style=Positive_effect>-<resolved>1</resolved></style> nivel(es) a todos los hechizos de luz solar enemigos.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_day_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1371,13 +1371,13 @@
     },
     "level3": {
       "levelName": "Magia de luz solar experta",
-      "description": "El héroe puede aprender hechizos de luz solar de rango <resolved>5</resolved> sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos de luz solar obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos de luz solar hasta el rango <resolved>5</resolved> sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos de luz solar obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_day_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_day_4",
           "name": "Enseñanzas de luz solar",
-          "description": "+<resolved>1</resolved> nivel(es) a los hechizos de luz solar de este héroe.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> nivel(es) a los hechizos de luz solar de este héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_day_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1385,7 +1385,7 @@
         {
           "id": "sub_skill_magic_day_5",
           "name": "Velocidad de la luz",
-          "description": "+<resolved>10</resolved> puntos de movimiento. Esta bonificación se duplica si el héroe conoce \"Logística\".",
+          "description": "<style=Positive_effect>+<resolved>10</resolved></style> puntos de movimiento. Esta bonificación se duplica si el héroe conoce \"Logística\".",
           "icon": "icons/hero_sub_skills/sub_skill_magic_day_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1393,7 +1393,7 @@
         {
           "id": "sub_skill_magic_day_1",
           "name": "Sinergia académica: Arina",
-          "description": "+<resolved>6</resolved> de poder de hechizo al lanzar hechizos de luz solar. +<resolved>3</resolved> adicional por cada otra habilidad de escuela de magia conocida.",
+          "description": "<style=Positive_effect>+<resolved>6</resolved> [icon:SP]</style> de poder de hechizo al lanzar hechizos de luz solar. <style=Positive_effect>+<resolved>3</resolved></style> adicional por cada otra habilidad de escuela de magia conocida.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_day_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1417,13 +1417,13 @@
     },
     "level2": {
       "levelName": "Magia de nochesombra avanzada",
-      "description": "El héroe puede aprender hechizos de nochesombra de rango <resolved>5</resolved>. Los hechizos de nochesombra obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos de nochesombra hasta el rango <resolved>5</resolved>. Los hechizos de nochesombra obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_night_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_night_6",
           "name": "Tiempo de nochesombra",
-          "description": "Las recargas de todos los hechizos de nochesombra del héroe se reducen en <resolved>1</resolved> ronda(s).",
+          "description": "Las recargas de todos los hechizos de nochesombra del héroe se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_magic_night_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1431,7 +1431,7 @@
         {
           "id": "sub_skill_magic_night_2",
           "name": "Debilidad crónica",
-          "description": "Los PV máximos de las criaturas enemigas se reducen en <resolved>1</resolved>. Este efecto se duplica si el héroe conoce \"Resistencia\".",
+          "description": "Los PV máximos de las criaturas enemigas se reducen en <style=Positive_effect><resolved>1</resolved></style>. Este efecto se duplica si el héroe conoce \"Resistencia\".",
           "icon": "icons/hero_sub_skills/sub_skill_magic_space_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1439,7 +1439,7 @@
         {
           "id": "sub_skill_magic_night_3",
           "name": "La noche más oscura",
-          "description": "-<resolved>1</resolved> nivel(es) a todos los hechizos de nochesombra enemigos.",
+          "description": "<style=Positive_effect>-<resolved>1</resolved></style> nivel(es) a todos los hechizos de nochesombra enemigos.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_night_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1448,13 +1448,13 @@
     },
     "level3": {
       "levelName": "Magia de nochesombra experta",
-      "description": "El héroe puede aprender hechizos de nochesombra de rango <resolved>5</resolved>, sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos de nochesombra obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos de nochesombra hasta el rango <resolved>5</resolved>, sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos de nochesombra obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_night_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_night_4",
           "name": "Enseñanzas de nochesombra",
-          "description": "+<resolved>1</resolved> nivel(es) a los hechizos de nochesombra de este héroe.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> nivel(es) a los hechizos de nochesombra de este héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_night_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1462,7 +1462,7 @@
         {
           "id": "sub_skill_magic_night_5",
           "name": "Aura de impedimento",
-          "description": "El enemigo pierde <resolved>1</resolved> carga(s) de concentración al comienzo de cada ronda de batalla, <b>excepto la primera</b>.",
+          "description": "El enemigo pierde <style=Positive_effect><resolved>1</resolved></style> carga(s) de concentración al comienzo de cada ronda de batalla, <b>excepto la primera</b>.",
           "icon": "icons/hero_sub_skills/sub_skill_resistance_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1470,7 +1470,7 @@
         {
           "id": "sub_skill_magic_night_1",
           "name": "Sinergia académica: Naira",
-          "description": "+<resolved>6</resolved> de poder de hechizo al lanzar hechizos de nochesombra. +<resolved>3</resolved> adicional por cada otra habilidad de escuela de magia conocida.",
+          "description": "<style=Positive_effect>+<resolved>6</resolved> [icon:SP]</style> de poder de hechizo al lanzar hechizos de nochesombra. <style=Positive_effect>+<resolved>3</resolved></style> adicional por cada otra habilidad de escuela de magia conocida.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_night_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1494,13 +1494,13 @@
     },
     "level2": {
       "levelName": "Magia primigenia avanzada",
-      "description": "El héroe puede aprender hechizos primigenios hasta el rango <resolved>5</resolved>. Los hechizos primigenios obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos primigenios hasta el rango <resolved>5</resolved>. Los hechizos primigenios obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_primal_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_primal_6",
           "name": "Tiempo primigenio",
-          "description": "Las recargas de todos los hechizos primigenios del héroe se reducen en <resolved>1</resolved> ronda(s).",
+          "description": "Las recargas de todos los hechizos primigenios del héroe se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_magic_primal_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1508,7 +1508,7 @@
         {
           "id": "sub_skill_magic_primal_2",
           "name": "Fuerza primigenia",
-          "description": "Los efectos negativos y positivos utilizados por el héroe y las criaturas amistosas duran <resolved>1</resolved> ronda(s) adicional(es).",
+          "description": "Los efectos negativos y positivos utilizados por el héroe y las criaturas amistosas duran <style=Positive_effect><resolved>1</resolved></style> ronda(s) adicional(es).",
           "icon": "icons/hero_sub_skills/sub_skill_magic_primal_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1516,7 +1516,7 @@
         {
           "id": "sub_skill_magic_primal_3",
           "name": "Dientes afilados",
-          "description": "-<resolved>1</resolved> nivel(es) a todos los hechizos primigenios enemigos.",
+          "description": "<style=Positive_effect>-<resolved>1</resolved></style> nivel(es) a todos los hechizos primigenios enemigos.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_primal_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1525,13 +1525,13 @@
     },
     "level3": {
       "levelName": "Magia primigenia experta",
-      "description": "El héroe puede aprender hechizos primigenios de rango <resolved>5</resolved> sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos primigenios obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos primigenios hasta el rango <resolved>5</resolved> sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos primigenios obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_primal_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_primal_4",
           "name": "Enseñanzas primigenias",
-          "description": "+<resolved>1</resolved> nivel(es) a los hechizos primigenios de este héroe.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> nivel(es) a los hechizos primigenios de este héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_primal_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1539,7 +1539,7 @@
         {
           "id": "sub_skill_magic_primal_5",
           "name": "Reina el caos",
-          "description": "El héroe y las criaturas amistosas infligen un <resolved>50</resolved> % más de daño con golpes de suerte. Esta bonificación se duplica si el héroe conoce \"Magia de batalla\".",
+          "description": "El héroe y las criaturas amistosas infligen un <style=Positive_effect><resolved>50</resolved> % [icon:PDMG]</style> más de daño con golpes de suerte. Esta bonificación se duplica si el héroe conoce \"Magia de batalla\".",
           "icon": "icons/hero_sub_skills/sub_skill_magic_primal_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1547,7 +1547,7 @@
         {
           "id": "sub_skill_magic_primal_1",
           "name": "Sinergia académica: Hksmilla",
-          "description": "+<resolved>6</resolved> de poder de hechizo al lanzar hechizos primigenios. +<resolved>3</resolved> adicional por cada otra habilidad de escuela de magia conocida.",
+          "description": "<style=Positive_effect>+<resolved>6</resolved> [icon:SP]</style> de poder de hechizo al lanzar hechizos primigenios. <style=Positive_effect>+<resolved>3</resolved></style> adicional por cada otra habilidad de escuela de magia conocida.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_primal_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1571,13 +1571,13 @@
     },
     "level2": {
       "levelName": "Magia arcana avanzada",
-      "description": "El héroe puede aprender hechizos arcanos hasta el rango <resolved>5</resolved>. Los hechizos arcanos obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos arcanos hasta el rango <resolved>5</resolved>. Los hechizos arcanos obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_space_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_space_6",
           "name": "Tiempo arcano",
-          "description": "Las recargas de todos los hechizos arcanos del héroe se reducen en <resolved>1</resolved> ronda(s).",
+          "description": "Las recargas de todos los hechizos arcanos del héroe se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_magic_space_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1585,7 +1585,7 @@
         {
           "id": "sub_skill_magic_space_2",
           "name": "Toda vida es infinita",
-          "description": "+<resolved>30</resolved> % de curación y resucitación con aptitudes de criaturas amistosas y con hechizos de héroe en combate. Esta bonificación se duplica si el héroe conoce \"Invocar avatar\".",
+          "description": "<style=Positive_effect>+<resolved>30</resolved> % [icon:HP]</style> de curación y resucitación con aptitudes de criaturas amistosas y con hechizos de héroe en combate. Esta bonificación se duplica si el héroe conoce \"Invocar avatar\".",
           "icon": "icons/hero_sub_skills/sub_skill_magic_space_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1593,7 +1593,7 @@
         {
           "id": "sub_skill_magic_space_3",
           "name": "El pensamiento más puro",
-          "description": "-<resolved>1</resolved> nivel(es) a todos los hechizos arcanos enemigos.",
+          "description": "<style=Positive_effect>-<resolved>1</resolved></style> nivel(es) a todos los hechizos arcanos enemigos.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_space_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1602,13 +1602,13 @@
     },
     "level3": {
       "levelName": "Magia arcana experta",
-      "description": "El héroe puede aprender hechizos arcanos de rango <resolved>5</resolved> sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos arcanos obtienen +<resolved>1</resolved> nivel(es).",
+      "description": "El héroe puede aprender hechizos arcanos hasta el rango <resolved>5</resolved> sin tener que visitar una cofradía de magos, siempre y cuando se desbloqueen en el Observatorio. Los hechizos arcanos obtienen <style=Positive_effect>+<resolved>1</resolved></style> nivel(es).",
       "icon": "icons/hero_skills/skill_magic_space_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_magic_space_4",
           "name": "Enseñanzas arcanas",
-          "description": "+<resolved>1</resolved> nivel(es) a los hechizos arcanos de este héroe.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> nivel(es) a los hechizos arcanos de este héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_space_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1616,7 +1616,7 @@
         {
           "id": "sub_skill_magic_space_5",
           "name": "Exhibición de maná",
-          "description": "Los hechizos cuestan -<resolved>2</resolved> de maná.",
+          "description": "Los hechizos cuestan <style=Positive_effect>-<resolved>2</resolved></style> de maná.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_night_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1624,7 +1624,7 @@
         {
           "id": "sub_skill_magic_space_1",
           "name": "Sinergia académica: Doreath",
-          "description": "+<resolved>6</resolved> de poder de hechizo al lanzar hechizos arcanos. +<resolved>3</resolved> adicional por cada otra habilidad de escuela de magia conocida.",
+          "description": "<style=Positive_effect>+<resolved>6</resolved> [icon:SP]</style> de poder de hechizo al lanzar hechizos arcanos. <style=Positive_effect>+<resolved>3</resolved></style> adicional por cada otra habilidad de escuela de magia conocida.",
           "icon": "icons/hero_sub_skills/sub_skill_magic_space_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1689,7 +1689,7 @@
         {
           "id": "sub_skill_mastery_1",
           "name": "Cadencia rítmica",
-          "description": "+<resolved>40</resolved> % de maná máximo. Esta bonificación se duplica si el héroe conoce \"Hechicería\".",
+          "description": "<style=Positive_effect>+<resolved>40</resolved> %</style> de maná máximo. Esta bonificación se duplica si el héroe conoce \"Hechicería\".",
           "icon": "icons/hero_sub_skills/sub_skill_mastery_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1705,7 +1705,7 @@
         {
           "id": "sub_skill_mastery_6",
           "name": "Soñador",
-          "description": "+<resolved>500</resolved> puntos de astrología al día. Esta bonificación se duplica si el héroe conoce \"Exploración\".",
+          "description": "<style=Positive_effect>+<resolved>500</resolved></style> puntos de astrología al día. Esta bonificación se duplica si el héroe conoce \"Exploración\".",
           "icon": "icons/hero_sub_skills/sub_skill_mastery_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1723,19 +1723,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Defensa básica",
-      "description": "Las criaturas amistosas reciben -<resolved>10</resolved> % de daño de los ataques básicos.",
+      "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño de los ataques básicos.",
       "icon": "icons/hero_skills/skill_protection",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Defensa avanzada",
-      "description": "Las criaturas amistosas reciben -<resolved>15</resolved> % de daño de los ataques básicos.",
+      "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>15</resolved> % [icon:PDMG]</style> de daño de los ataques básicos.",
       "icon": "icons/hero_skills/skill_protection_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_protection_2",
           "name": "Cobertura",
-          "description": "Las criaturas amistosas reciben -<resolved>20</resolved> % de daño de ataques a distancia y de largo alcance.",
+          "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>20</resolved> % [icon:PDMG]</style> de daño de ataques a distancia y de largo alcance.",
           "icon": "icons/hero_sub_skills/sub_skill_protection_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1743,7 +1743,7 @@
         {
           "id": "sub_skill_protection_3",
           "name": "Himno a los mártires",
-          "description": "Las criaturas amistosas generan +<resolved>1</resolved> punto(s) de concentración cuando reciben daño. Esta bonificación se duplica si el héroe conoce \"Reclutamiento\".",
+          "description": "Las criaturas amistosas generan <style=Positive_effect>+<resolved>1</resolved></style> punto(s) de concentración cuando reciben daño. Esta bonificación se duplica si el héroe conoce \"Reclutamiento\".",
           "icon": "icons/hero_sub_skills/sub_skill_protection_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1751,7 +1751,7 @@
         {
           "id": "sub_skill_protection_6",
           "name": "Por voluntad de la suerte",
-          "description": "Las criaturas amistosas obtienen +<resolved>1</resolved> de defensa por cada punto de suerte.",
+          "description": "Las criaturas amistosas obtienen <style=Positive_effect>+<resolved>1</resolved> [icon:DEF]</style> de defensa por cada punto de suerte.",
           "icon": "icons/hero_sub_skills/sub_skill_protection_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1760,13 +1760,13 @@
     },
     "level3": {
       "levelName": "Defensa experta",
-      "description": "Las criaturas amistosas reciben -<resolved>20</resolved> % de daño de los ataques básicos.",
+      "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>20</resolved> % [icon:PDMG]</style> de daño de los ataques básicos.",
       "icon": "icons/hero_skills/skill_protection_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_protection_1",
           "name": "Escudos y conchas",
-          "description": "Las criaturas enemigas infligen -<resolved>1</resolved> de daño.",
+          "description": "Las criaturas enemigas infligen <style=Positive_effect>-<resolved>1</resolved> [icon:PDMG]</style> de daño.",
           "icon": "icons/hero_sub_skills/sub_skill_protection_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1774,7 +1774,7 @@
         {
           "id": "sub_skill_protection_4",
           "name": "Contrato de hechicero",
-          "description": "Las criaturas amistosas reciben -<resolved>10</resolved> % de daño mágico. Esta bonificación se duplica si el héroe conoce «Diplomacia».",
+          "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:MDMG]</style> de daño mágico. Esta bonificación se duplica si el héroe conoce «Diplomacia».",
           "icon": "icons/hero_sub_skills/sub_skill_protection_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1782,7 +1782,7 @@
         {
           "id": "sub_skill_protection_5",
           "name": "Firmeza",
-          "description": "-<resolved>10</resolved> % de ataque a las criaturas enemigas.",
+          "description": "<style=Positive_effect>-<resolved>10</resolved> % [icon:ATK]</style> de ataque a las criaturas enemigas.",
           "icon": "icons/hero_sub_skills/sub_skill_protection_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1794,25 +1794,229 @@
     }
   },
   {
+    "id": "skill_pseudo_1",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_10",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_11",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_12",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_2",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_3",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_4",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_5",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_6",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_7",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_8",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_pseudo_9",
+    "name": "Bonificación de atributo",
+    "icon": null,
+    "skillType": "Pseudo",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
     "id": "skill_resistance",
     "name": "Resistencia",
     "icon": "icons/hero_skills/skill_resistance",
     "skillType": "Common",
     "level1": {
       "levelName": "Resistencia básica",
-      "description": "Las criaturas amistosas reciben -<resolved>15</resolved> % adicional de daño mágico.",
+      "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>15</resolved> % [icon:MDMG]</style> de daño mágico.",
       "icon": "icons/hero_skills/skill_resistance",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Resistencia avanzada",
-      "description": "Las criaturas amistosas reciben -<resolved>25</resolved> % adicional de daño mágico.",
+      "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>25</resolved> % [icon:MDMG]</style> de daño mágico.",
       "icon": "icons/hero_skills/skill_resistance_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_resistance_1",
           "name": "Obstrucción",
-          "description": "Los hechizos enemigos cuestan un <resolved>20</resolved> % más de maná. Si el héroe conoce una habilidad de escuela de magia, el coste de los hechizos enemigos de esa escuela aumenta un <resolved>20</resolved> % adicional.",
+          "description": "Los hechizos enemigos cuestan un <style=Positive_effect><resolved>20</resolved> %</style> más de maná. Si el héroe conoce una habilidad de escuela de magia, el coste de los hechizos enemigos de esa escuela aumenta un <style=Positive_effect><resolved>20</resolved> %</style> adicional.",
           "icon": "icons/hero_sub_skills/sub_skill_resistance_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1820,7 +2024,7 @@
         {
           "id": "sub_skill_resistance_4",
           "name": "Hechicería protectora",
-          "description": "Reduce un <resolved>20</resolved> % el daño de golpe heroico que reciben las criaturas amistosas. Esta bonificación se duplica si el héroe conoce \"Primeros Auxilios\".",
+          "description": "Reduce un <style=Positive_effect><resolved>20</resolved> % [icon:PDMG]</style> el daño de golpe heroico que reciben las criaturas amistosas. Esta bonificación se duplica si el héroe conoce \"Primeros Auxilios\".",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_8_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1828,7 +2032,7 @@
         {
           "id": "sub_skill_resistance_7",
           "name": "Cambio temporal",
-          "description": "+<resolved>1</resolved> ronda(s) a la recarga de todos los hechizos enemigos.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> ronda(s) a la recarga de todos los hechizos enemigos.",
           "icon": "icons/hero_sub_skills/sub_skill_resistance_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1837,26 +2041,26 @@
     },
     "level3": {
       "levelName": "Resistencia experta",
-      "description": "Las criaturas amistosas reciben -<resolved>35</resolved> % adicional de daño mágico.",
+      "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>35</resolved> % [icon:MDMG]</style> de daño mágico.",
       "icon": "icons/hero_skills/skill_resistance_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_resistance_5",
           "name": "Supresión mágica",
-          "description": "Otorga una nueva aptitud. Inflige daño mágico considerable a la criatura invocada objetivo. El daño aumenta según el nivel del héroe.",
+          "description": "Otorga una nueva aptitud. Inflige daño mágico [icon:MDMG] considerable a la criatura invocada objetivo. El daño aumenta según el nivel del héroe.",
           "icon": "icons/hero_sub_skills/sub_skill_resistance_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": {
             "id": "sub_skill_resistance_5_ability_alt",
             "name": "Supresión mágica",
             "icon": "icons/hero_abilities/sub_skill_resistance_5_ability_alt",
-            "description": "Inflige [ <resolved>100</resolved> + <unresolved>&lt;hero_ability_damageMultiplerPerHeroLevelPerc_new&gt;</unresolved> % × (nivel del héroe - 1) ] de daño mágico a la invocación enemiga objetivo."
+            "description": "Inflige <style=Positive_effect>[ <resolved>300</resolved> + <unresolved>&lt;hero_ability_damageMultiplerPerHeroLevelPerc_new&gt;</unresolved> % × (nivel del héroe - 1) ] [icon:MDMG]</style> de daño mágico a la invocación enemiga objetivo."
           }
         },
         {
           "id": "sub_skill_resistance_3",
           "name": "Metabolismo rápido",
-          "description": "Todos los efectos negativos sobre criaturas amistosas duran <resolved>2</resolved> rondas menos (no menos de <resolved>1</resolved>).",
+          "description": "Todos los efectos negativos sobre criaturas amistosas duran <style=Positive_effect><resolved>2</resolved></style> rondas menos (no menos de <resolved>1</resolved>).",
           "icon": "icons/hero_sub_skills/sub_skill_resistance_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1864,7 +2068,7 @@
         {
           "id": "sub_skill_resistance_6",
           "name": "Drenaje",
-          "description": "El enemigo pierde <resolved>1</resolved> niveles en todos los hechizos de escuela de magia.",
+          "description": "El enemigo pierde <style=Positive_effect><resolved>1</resolved></style> niveles en todos los hechizos de escuela de magia.",
           "icon": "icons/hero_sub_skills/sub_skill_resistance_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1882,19 +2086,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Exploración básica",
-      "description": "El héroe obtiene <resolved>1</resolved> de radio de visión.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>1</resolved></style> de radio de visión.",
       "icon": "icons/hero_skills/skill_scouting",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Exploración avanzada",
-      "description": "El héroe obtiene <resolved>2</resolved> de radio de visión.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>2</resolved></style> de radio de visión.",
       "icon": "icons/hero_skills/skill_scouting_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_scouting_1",
           "name": "Vista a gran distancia",
-          "description": "El radio de visión aumenta en <resolved>1</resolved> más. Esta bonificación se duplica si el héroe conoce \"Suerte\".",
+          "description": "El radio de visión aumenta en <style=Positive_effect><resolved>1</resolved></style> más. Esta bonificación se duplica si el héroe conoce \"Suerte\".",
           "icon": "icons/hero_sub_skills/sub_skill_scouting_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1910,7 +2114,7 @@
         {
           "id": "sub_skill_scouting_3",
           "name": "Rastreo",
-          "description": "Las penalizaciones de terreno se reducen un <resolved>50</resolved> %.",
+          "description": "Las penalizaciones de terreno se reducen un <style=Positive_effect><resolved>50</resolved> %</style>.",
           "icon": "icons/hero_sub_skills/sub_skill_scouting_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1919,7 +2123,7 @@
     },
     "level3": {
       "levelName": "Exploración experta",
-      "description": "El héroe obtiene <resolved>3</resolved> de radio de visión.",
+      "description": "El héroe obtiene <style=Positive_effect><resolved>3</resolved></style> de radio de visión.",
       "icon": "icons/hero_skills/skill_scouting_3",
       "subSkillChoices": [
         {
@@ -1941,7 +2145,7 @@
         {
           "id": "sub_skill_scouting_2",
           "name": "Pasos agigantados",
-          "description": "El héroe recupera <resolved>5</resolved> punto(s) de movimiento después de cada victoria en combate.",
+          "description": "El héroe recupera <style=Positive_effect><resolved>5</resolved></style> punto(s) de movimiento después de cada victoria en combate.",
           "icon": "icons/hero_sub_skills/sub_skill_logistic_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1959,19 +2163,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Arte de asedio básico",
-      "description": "La catapulta inflige +<resolved>50</resolved> de daño.",
+      "description": "La catapulta inflige <style=Positive_effect>+<resolved>50</resolved> [icon:PDMG]</style> de daño.",
       "icon": "icons/hero_skills/skill_siege",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Arte de asedio avanzado",
-      "description": "La catapulta inflige +<resolved>100</resolved> de daño.",
+      "description": "La catapulta inflige <style=Positive_effect>+<resolved>100</resolved> [icon:PDMG]</style> de daño.",
       "icon": "icons/hero_skills/skill_siege_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_siege_1",
           "name": "Asalto implacable",
-          "description": "Durante el asedio a una ciudad, las criaturas amistosas obtienen +<resolved>1</resolved> de velocidad e iniciativa.",
+          "description": "Durante el asedio a una ciudad, las criaturas amistosas obtienen <style=Positive_effect>+<resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT].",
           "icon": "icons/hero_sub_skills/sub_skill_siege_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1979,7 +2183,7 @@
         {
           "id": "sub_skill_siege_2",
           "name": "Observadores avanzados",
-          "description": "Los muros no reducen el daño a distancia de las criaturas amistosas durante un asedio.",
+          "description": "Los muros no reducen el daño [icon:PDMG] a distancia de las criaturas amistosas durante un asedio.",
           "icon": "icons/hero_sub_skills/sub_skill_siege_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -1994,20 +2198,20 @@
             "id": "attack_sub_skill_siege_3_ability",
             "name": "Andanada",
             "icon": "icons/hero_abilities/attack_sub_skill_siege_3_ability",
-            "description": "Inflige [ <resolved>50</resolved> + <resolved>10</resolved> % × (nivel del héroe - 1) ] de daño al objetivo y a todas las criaturas adyacentes a este."
+            "description": "Inflige <style=Positive_effect>[ <resolved>50</resolved> + <resolved>10</resolved> % × (nivel del héroe - 1) ] [icon:PDMG]</style> de daño al objetivo y a todas las criaturas adyacentes a este."
           }
         }
       ]
     },
     "level3": {
       "levelName": "Arte de asedio experto",
-      "description": "La catapulta inflige +<resolved>150</resolved> de daño.",
+      "description": "La catapulta inflige <style=Positive_effect>+<resolved>150</resolved> [icon:PDMG]</style> de daño.",
       "icon": "icons/hero_skills/skill_siege_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_siege_4",
           "name": "Falange",
-          "description": "Durante el asedio a una ciudad, las criaturas amistosas reciben -<resolved>50</resolved> % de daño de las torres del defensor.",
+          "description": "Durante el asedio a una ciudad, las criaturas amistosas reciben <style=Positive_effect>-<resolved>50</resolved> % [icon:PDMG]</style> de daño de las torres del defensor.",
           "icon": "icons/hero_sub_skills/sub_skill_siege_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2046,19 +2250,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Hechicería básica",
-      "description": "+<resolved>20</resolved> % de daño mágico infligido.",
+      "description": "<style=Positive_effect>+<resolved>20</resolved> % [icon:MDMG]</style> de daño mágico infligido.",
       "icon": "icons/hero_skills/skill_sorcery",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Hechicería avanzada",
-      "description": "+<resolved>25</resolved> % de daño mágico infligido.",
+      "description": "<style=Positive_effect>+<resolved>25</resolved> % [icon:MDMG]</style> de daño mágico infligido.",
       "icon": "icons/hero_skills/skill_sorcery_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_sorcery_6",
           "name": "Influencia mágica",
-          "description": "Los hechizos enemigos cuestan +<resolved>4</resolved> de maná.",
+          "description": "Los hechizos enemigos cuestan <style=Positive_effect>+<resolved>4</resolved></style> de maná.",
           "icon": "icons/hero_sub_skills/sub_skill_wisdom_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2066,7 +2270,7 @@
         {
           "id": "sub_skill_sorcery_2",
           "name": "Flecha mágica",
-          "description": "Otorga un nuevo hechizo de batalla. Inflige daño mágico a un solo objetivo, no tiene recarga y no cuesta maná.",
+          "description": "Otorga un nuevo hechizo de batalla. Inflige daño mágico [icon:MDMG] a un solo objetivo, no tiene recarga y no cuesta maná.",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_4_icon",
           "grantedSpell": {
             "id": "bonus_magic_pure_bolt",
@@ -2078,7 +2282,7 @@
         {
           "id": "sub_skill_sorcery_3",
           "name": "Energía sin procesar",
-          "description": "+<resolved>10</resolved> % adicional de daño mágico infligido. Esta bonificación se duplica si el héroe conoce \"Ofensiva\".",
+          "description": "<style=Positive_effect>+<resolved>10</resolved> % [icon:MDMG]</style> adicional de daño mágico infligido. Esta bonificación se duplica si el héroe conoce \"Ofensiva\".",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2087,13 +2291,13 @@
     },
     "level3": {
       "levelName": "Hechicería experta",
-      "description": "+<resolved>30</resolved> % de daño mágico infligido.",
+      "description": "<style=Positive_effect>+<resolved>30</resolved> % [icon:MDMG]</style> de daño mágico infligido.",
       "icon": "icons/hero_skills/skill_sorcery_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_sorcery_7",
           "name": "Hechicería de invocación",
-          "description": "Todas las criaturas invocadas en combate obtienen +<resolved>25</resolved> % de salud e infligen +<resolved>25</resolved> % de daño.",
+          "description": "Todas las criaturas invocadas en combate obtienen <style=Positive_effect>+<resolved>25</resolved> % [icon:HP]</style> de salud e infligen <style=Positive_effect>+<resolved>25</resolved> % [icon:PDMG]</style> de daño.",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_7_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2101,7 +2305,7 @@
         {
           "id": "sub_skill_sorcery_5",
           "name": "Alto mago",
-          "description": "Todos tus hechizos de escuelas de magia obtienen <resolved>1</resolved> nivel(es).",
+          "description": "Todos los hechizos pertenecientes a las escuelas de magia que el héroe ha aprendido obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es).",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2109,7 +2313,7 @@
         {
           "id": "sub_skill_sorcery_1",
           "name": "Magia pegajosa",
-          "description": "Los efectos aplicados por el héroe duran +<resolved>2</resolved> ronda(s). Esta bonificación se duplica si el héroe conoce \"Sabiduría\".",
+          "description": "Los efectos aplicados por el héroe duran <style=Positive_effect>+<resolved>2</resolved></style> ronda(s). Esta bonificación se duplica si el héroe conoce \"Sabiduría\".",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2121,25 +2325,365 @@
     }
   },
   {
+    "id": "skill_sub_class_1",
+    "name": "Guerrero",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_10",
+    "name": "Sabio",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_11",
+    "name": "Soñador",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_12",
+    "name": "Favorecidos por la fortuna",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_13",
+    "name": "Gran Maestro",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_14",
+    "name": "Invocador",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_15",
+    "name": "Cazatesoros",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_16",
+    "name": "Dotado",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_17",
+    "name": "Héroe del pueblo",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_18",
+    "name": "Espía",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_19",
+    "name": "Conjurador",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_2",
+    "name": "Custodio",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_20",
+    "name": "Aprendiz de todo",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_3",
+    "name": "Hechicero",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_4",
+    "name": "Científico",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_5",
+    "name": "Maestro de espadas",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_6",
+    "name": "Pie Ligero",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_7",
+    "name": "Pionero",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_8",
+    "name": "Monje",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
+    "id": "skill_sub_class_9",
+    "name": "Mago de batalla",
+    "icon": null,
+    "skillType": "SubClass",
+    "level1": {
+      "levelName": "Basic",
+      "description": null,
+      "icon": null,
+      "subSkillChoices": []
+    },
+    "level2": null,
+    "level3": null,
+    "statLabels": {
+      "heroesStartingWithSkill": "Héroes que empiezan con esta Habilidad"
+    }
+  },
+  {
     "id": "skill_summoner",
     "name": "Invocar avatar",
     "icon": "icons/hero_skills/skill_summoner",
     "skillType": "Common",
     "level1": {
       "levelName": "Invocar avatar básica",
-      "description": "Otorga un nuevo hechizo de batalla. Invoca un avatar que se destruye al recibir <b>tres</b> golpes de cualquier fuente. Aunque <b>no</b> obtiene ninguna bonificación del ataque y la defensa del héroe, obtiene +<resolved>1</resolved> de ataque e inflige +<resolved>6</resolved> de daño por cada punto del poder de hechizo del héroe.",
+      "description": "Otorga un nuevo hechizo de batalla. Invoca un avatar que se destruye al recibir <b>tres</b> golpes de cualquier fuente. Aunque <b>no</b> obtiene ninguna bonificación del ataque y la defensa del héroe, obtiene <style=Positive_effect>+<resolved>1</resolved> [icon:ATK]</style> de ataque e inflige <style=Positive_effect>+<resolved>8</resolved> [icon:DMG]</style> de daño por cada punto del poder de hechizo [icon:SP] del héroe.",
       "icon": "icons/hero_skills/skill_summoner",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Invocar avatar avanzada",
-      "description": "Otorga un nuevo hechizo de batalla. Invoca un avatar que se destruye al recibir <b>tres</b> golpes de cualquier fuente. Aunque <b>no</b> obtiene ninguna bonificación del ataque y la defensa del héroe, obtiene +<resolved>1</resolved> de ataque e inflige +<resolved>8</resolved> de daño por cada punto del poder de hechizo del héroe.",
+      "description": "Otorga un nuevo hechizo de batalla. Invoca un avatar que se destruye al recibir <b>tres</b> golpes de cualquier fuente. Aunque <b>no</b> obtiene ninguna bonificación del ataque y la defensa del héroe, obtiene <style=Positive_effect>+<resolved>1</resolved> [icon:ATK]</style> de ataque e inflige <style=Positive_effect>+<resolved>10</resolved> [icon:DMG]</style> de daño por cada punto del poder de hechizo [icon:SP] del héroe.",
       "icon": "icons/hero_skills/skill_summoner_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_summoner_1",
           "name": "Avatar de furia",
-          "description": "El avatar inflige +<resolved>40</resolved> % de daño. Esta bonificación se duplica si el héroe conoce \"Liderazgo\".",
+          "description": "El avatar inflige <style=Positive_effect>+<resolved>40</resolved> % [icon:PDMG]</style> de daño. Esta bonificación se duplica si el héroe conoce \"Liderazgo\".",
           "icon": "icons/hero_sub_skills/sub_skill_summoner_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2155,7 +2699,7 @@
         {
           "id": "sub_skill_summoner_3",
           "name": "Avatar de celeridad",
-          "description": "La iniciativa y la velocidad del avatar aumentan en <resolved>2</resolved>. Esta bonificación se duplica si el héroe conoce \"Percepción\".",
+          "description": "La iniciativa [icon:INIT] y la velocidad [icon:SPD] del avatar aumentan en <style=Positive_effect><resolved>2</resolved></style>. Esta bonificación se duplica si el héroe conoce \"Percepción\".",
           "icon": "icons/hero_sub_skills/sub_skill_summoner_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2164,7 +2708,7 @@
     },
     "level3": {
       "levelName": "Invocar avatar experta",
-      "description": "Otorga un nuevo hechizo de batalla. Invoca un avatar que se destruye al recibir <b>tres</b> golpes de cualquier fuente. Aunque <b>no</b> obtiene ninguna bonificación del ataque y la defensa del héroe, obtiene +<resolved>1</resolved> de ataque e inflige +<resolved>10</resolved> de daño por cada punto del poder de hechizo del héroe.",
+      "description": "Otorga un nuevo hechizo de batalla. Invoca un avatar que se destruye al recibir <b>tres</b> golpes de cualquier fuente. Aunque <b>no</b> obtiene ninguna bonificación del ataque y la defensa del héroe, obtiene <style=Positive_effect>+<resolved>1</resolved> [icon:ATK]</style> de ataque e inflige <style=Positive_effect>+<resolved>12</resolved> [icon:DMG]</style> de daño por cada punto del poder de hechizo [icon:SP] del héroe.",
       "icon": "icons/hero_skills/skill_summoner_3",
       "subSkillChoices": [
         {
@@ -2178,7 +2722,7 @@
         {
           "id": "sub_skill_summoner_5",
           "name": "Son legión",
-          "description": "El héroe y las criaturas amistosas invocan +<resolved>30</resolved> % de unidades.",
+          "description": "El héroe y las criaturas amistosas invocan <style=Positive_effect>+<resolved>30</resolved> %</style> de unidades.",
           "icon": "icons/hero_sub_skills/sub_skill_summoner_5_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2186,7 +2730,7 @@
         {
           "id": "sub_skill_summoner_7",
           "name": "Invocación parasitaria",
-          "description": "Cada vez que el avatar invocado inflige o recibe daño, el héroe obtiene <resolved>3</resolved> de maná temporal.",
+          "description": "Cada vez que el avatar invocado inflige o recibe daño, el héroe obtiene <style=Positive_effect><resolved>3</resolved></style> de maná temporal.",
           "icon": "icons/hero_sub_skills/sub_skill_summoner_7_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2204,19 +2748,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Tácticas básicas",
-      "description": "En la fase táctica, las criaturas se pueden colocar dentro de un área de <resolved>3</resolved> línea(s). Si el enemigo también conoce \"Táctica\", su área de colocación se reduce en <resolved>1</resolved> línea(s).",
+      "description": "En la fase táctica, las criaturas se pueden colocar dentro de un área de <style=Positive_effect><resolved>3</resolved></style> línea(s). Si el enemigo también conoce \"Táctica\", su área de colocación se reduce en <style=Positive_effect><resolved>1</resolved></style> línea(s).",
       "icon": "icons/hero_skills/skill_tactics",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Tácticas avanzadas",
-      "description": "En la fase táctica, las criaturas se pueden colocar dentro de un área de <resolved>4</resolved> línea(s). Si el enemigo también conoce \"Táctica\", su área de colocación se reduce en <resolved>2</resolved> línea(s).",
+      "description": "En la fase táctica, las criaturas se pueden colocar dentro de un área de <style=Positive_effect><resolved>4</resolved></style> línea(s). Si el enemigo también conoce \"Táctica\", su área de colocación se reduce en <style=Positive_effect><resolved>2</resolved></style> línea(s).",
       "icon": "icons/hero_skills/skill_tactics_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_tactics_1",
           "name": "Uno para todos",
-          "description": "Las criaturas amistosas obtienen +<resolved>2</resolved> de ataque por cada enemigo adyacente. Esta bonificación se duplica si el héroe conoce \"Ofensiva\".",
+          "description": "Las criaturas amistosas obtienen <style=Positive_effect>+<resolved>1</resolved> [icon:ATK]</style> de ataque por cada enemigo adyacente. Esta bonificación se duplica si el héroe conoce \"Ofensiva\".",
           "icon": "icons/hero_sub_skills/sub_skill_tactics_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2224,7 +2768,7 @@
         {
           "id": "sub_skill_tactics_2",
           "name": "Presa fácil",
-          "description": "Una vez por ronda, cuando un enemigo espera, las criaturas amistosas obtienen +<resolved>2</resolved> de iniciativa hasta el final de la ronda. Este efecto <b>no</b> se acumula.",
+          "description": "Una vez por ronda, cuando un enemigo espera, las criaturas amistosas obtienen <style=Positive_effect>+<resolved>2</resolved> [icon:INIT]</style> de iniciativa hasta el final de la ronda. Este efecto <b>no</b> se acumula.",
           "icon": "icons/hero_sub_skills/sub_skill_tactics_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2232,7 +2776,7 @@
         {
           "id": "sub_skill_tactics_3",
           "name": "Maná energizante",
-          "description": "Genera +<resolved>1</resolved> carga(s) de concentración cada vez que tu enemigo usa un hechizo.",
+          "description": "Genera <style=Positive_effect>+<resolved>1</resolved></style> carga(s) de concentración cada vez que tu enemigo usa un hechizo.",
           "icon": "icons/hero_sub_skills/sub_skill_tactics_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2241,13 +2785,13 @@
     },
     "level3": {
       "levelName": "Tácticas expertas",
-      "description": "En la fase táctica, las criaturas se pueden colocar dentro de un área de <resolved>5</resolved> línea(s). Si el enemigo también conoce \"Táctica\", su área de colocación se reduce en <resolved>3</resolved> línea(s).",
+      "description": "En la fase táctica, las criaturas se pueden colocar dentro de un área de <style=Positive_effect><resolved>5</resolved></style> línea(s). Si el enemigo también conoce \"Táctica\", su área de colocación se reduce en <style=Positive_effect><resolved>3</resolved></style> línea(s).",
       "icon": "icons/hero_skills/skill_tactics_3",
       "subSkillChoices": [
         {
           "id": "sub_skill_tactics_4",
           "name": "Todos para uno",
-          "description": "Las criaturas amistosas obtienen +<resolved>2</resolved> de defensa por cada aliado adyacente. Esta bonificación se duplica si el héroe conoce \"Defensa\".",
+          "description": "Las criaturas amistosas obtienen <style=Positive_effect>+<resolved>1</resolved> [icon:DEF]</style> de defensa por cada aliado adyacente. Esta bonificación se duplica si el héroe conoce \"Defensa\".",
           "icon": "icons/hero_sub_skills/sub_skill_tactics_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2263,7 +2807,7 @@
         {
           "id": "sub_skill_tactics_6",
           "name": "Táctica de lanzahechizos",
-          "description": "Cada vez que las criaturas amistosas o el héroe gastan concentración, obtienen <resolved>4</resolved> de maná temporal.",
+          "description": "Cada vez que las criaturas amistosas o el héroe gastan concentración, obtienen <style=Positive_effect><resolved>4</resolved></style> de maná temporal.",
           "icon": "icons/hero_sub_skills/sub_skill_tactics_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2281,19 +2825,19 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Reclutamiento básico",
-      "description": "+<resolved>4</resolved> al crecimiento de criaturas de rango 1 en todas tus ciudades.",
+      "description": "<style=Positive_effect>+<resolved>4</resolved></style> al crecimiento de criaturas de rango 1 en todas tus ciudades.",
       "icon": "icons/hero_skills/skill_trainer",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Reclutamiento avanzado",
-      "description": "+<resolved>4</resolved> al crecimiento de criaturas de rango 1 y +<resolved>3</resolved> a las de rango 2 en todas tus ciudades.",
+      "description": "<style=Positive_effect>+<resolved>4</resolved></style> al crecimiento de criaturas de rango 1 y +<resolved>3</resolved> a las de rango 2 en todas tus ciudades.",
       "icon": "icons/hero_skills/skill_trainer_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_trainer_1",
           "name": "Supervisión directa",
-          "description": "Si el héroe está en una ciudad al inicio de una semana, el crecimiento de todas las criaturas en esa ciudad aumenta un <resolved>50</resolved> % adicional.",
+          "description": "Si el héroe está en una ciudad al inicio de una semana, el crecimiento de todas las criaturas en esa ciudad aumenta un <style=Positive_effect><resolved>50</resolved> %</style> adicional.",
           "icon": "icons/hero_sub_skills/sub_skill_trainer_1_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2301,7 +2845,7 @@
         {
           "id": "sub_skill_trainer_2",
           "name": "Entrenamiento extenuante",
-          "description": "Las recargas de todas las aptitudes de las criaturas amistosas se reducen en <resolved>1</resolved> ronda(s).",
+          "description": "Las recargas de todas las aptitudes de las criaturas amistosas se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_trainer_2_new_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2309,7 +2853,7 @@
         {
           "id": "sub_skill_trainer_3",
           "name": "Veteranos",
-          "description": "El crecimiento de criaturas de rango 4 en todas tus ciudades aumenta en <resolved>2</resolved>. Esta bonificación se duplica si el héroe conoce \"Diplomacia\".",
+          "description": "El crecimiento de criaturas de rango 4 en todas tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Esta bonificación se duplica si el héroe conoce \"Diplomacia\".",
           "icon": "icons/hero_sub_skills/sub_skill_trainer_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2318,7 +2862,7 @@
     },
     "level3": {
       "levelName": "Reclutamiento experto",
-      "description": "+<resolved>4</resolved> al crecimiento de criaturas de rango 1, +<resolved>3</resolved> a las de rango 2 y +<resolved>2</resolved> a las de rango 3 en todas tus ciudades.",
+      "description": "<style=Positive_effect>+<resolved>4</resolved></style> al crecimiento de criaturas de rango 1, +<resolved>3</resolved> a las de rango 2 y +<resolved>2</resolved> a las de rango 3 en todas tus ciudades.",
       "icon": "icons/hero_skills/skill_trainer_3",
       "subSkillChoices": [
         {
@@ -2336,7 +2880,7 @@
         {
           "id": "sub_skill_trainer_5",
           "name": "Milicia",
-          "description": "Al comienzo de la batalla, las formaciones amistosas de rango 1, rango 2 y rango 3 obtienen un <resolved>5</resolved> % de unidades temporales. Esta bonificación se duplica si el héroe conoce \"Táctica\".",
+          "description": "Al comienzo de la batalla, las formaciones amistosas de rango 1, rango 2 y rango 3 obtienen un <style=Positive_effect><resolved>5</resolved> %</style> de unidades temporales. Esta bonificación se duplica si el héroe conoce \"Táctica\".",
           "icon": "icons/hero_sub_skills/sub_skill_trainer_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2362,19 +2906,19 @@
     "skillType": "Class",
     "level1": {
       "levelName": "Taumaturgia básica",
-      "description": "El héroe puede usar el libro de hechizos una vez más por ronda de batalla, pero solo para lanzar un hechizo de una escuela de magia que no se haya usado en esa ronda. Los hechizos cuestan +<resolved>100</resolved> % de maná por cada uso después del primero.",
+      "description": "El héroe puede usar el libro de hechizos una vez más por ronda de batalla, pero solo para lanzar un hechizo de una escuela de magia que no se haya usado en esa ronda. Los hechizos cuestan <style=Negative_effect>+<resolved>100</resolved> %</style> de maná por cada uso después del primero.",
       "icon": "icons/hero_skills/skill_wisdom",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Taumaturgia avanzada",
-      "description": "El héroe puede usar el libro de hechizos una vez más por ronda de batalla, pero solo para lanzar un hechizo de una escuela de magia que no se haya usado en esa ronda. Los hechizos cuestan +<resolved>75</resolved> % de maná por cada uso después del primero.",
+      "description": "El héroe puede usar el libro de hechizos una vez más por ronda de batalla, pero solo para lanzar un hechizo de una escuela de magia que no se haya usado en esa ronda. Los hechizos cuestan <style=Negative_effect>+<resolved>75</resolved> %</style> de maná por cada uso después del primero.",
       "icon": "icons/hero_skills/skill_wisdom_2",
       "subSkillChoices": [
         {
           "id": "sub_skill_wisdom_1",
           "name": "Alma vasta",
-          "description": "Las recargas de todos los hechizos de batalla del héroe se reducen en <resolved>1</resolved> ronda(s).",
+          "description": "Las recargas de todos los hechizos de batalla del héroe se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s).",
           "icon": "icons/hero_sub_skills/sub_skill_sorcery_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2382,7 +2926,7 @@
         {
           "id": "sub_skill_wisdom_6",
           "name": "Brillo del taumaturgo",
-          "description": "+<resolved>2</resolved> de poder de hechizo y conocimiento.",
+          "description": "<style=Positive_effect>+<resolved>1</resolved></style> de poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
           "icon": "icons/hero_sub_skills/sub_skill_wisdom_6_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2390,7 +2934,7 @@
         {
           "id": "sub_skill_wisdom_4",
           "name": "Encantamientos prácticos",
-          "description": "Golpe heroico inflige +<resolved>10</resolved> de daño.",
+          "description": "Golpe heroico inflige <style=Positive_effect>+<resolved>10</resolved> [icon:PDMG]</style> de daño.",
           "icon": "icons/hero_sub_skills/sub_skill_wisdom_4_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2399,7 +2943,7 @@
     },
     "level3": {
       "levelName": "Taumaturgia experta",
-      "description": "El héroe puede usar el libro de hechizos una vez más por ronda de batalla, pero solo para lanzar un hechizo de una escuela de magia que no se haya usado en esa ronda. Los hechizos cuestan +<resolved>50</resolved> % de maná por cada uso después del primero.",
+      "description": "El héroe puede usar el libro de hechizos una vez más por ronda de batalla, pero solo para lanzar un hechizo de una escuela de magia que no se haya usado en esa ronda. Los hechizos cuestan <style=Negative_effect>+<resolved>50</resolved> %</style> de maná por cada uso después del primero.",
       "icon": "icons/hero_skills/skill_wisdom_3",
       "subSkillChoices": [
         {
@@ -2413,7 +2957,7 @@
         {
           "id": "sub_skill_wisdom_2",
           "name": "Campos de maná",
-          "description": "+<resolved>10</resolved> % de maná restaurado cada mañana.",
+          "description": "<style=Positive_effect>+<resolved>10</resolved> %</style> de maná restaurado cada mañana.",
           "icon": "icons/hero_sub_skills/sub_skill_wisdom_2_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null
@@ -2421,7 +2965,7 @@
         {
           "id": "sub_skill_wisdom_3",
           "name": "Archimago",
-          "description": "Todos los hechizos que el héroe ha aprendido pertenecientes a una de las escuelas de magia obtienen <resolved>1</resolved> nivel(es).",
+          "description": "Todos los hechizos que el héroe ha aprendido pertenecientes a una de las escuelas de magia obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es).",
           "icon": "icons/hero_sub_skills/sub_skill_wisdom_3_icon",
           "grantedSpell": null,
           "grantedBattleAbility": null

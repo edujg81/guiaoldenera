@@ -15,7 +15,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Tiradora",
-    "specializationDescription": "Las criaturas de su ejército infligen +<resolved>10</resolved> % de daño de ataque básico, más un <resolved>1</resolved> % adicional por cada <resolved>4</resolved> nivel(es) de héroe. Además, infligen +<resolved>1</resolved> % de daño a distancia y de largo alcance por cada <resolved>4</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Las criaturas de su ejército infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> de daño de ataque básico, más un <style=Positive_effect><resolved>1</resolved> % [icon:PDMG]</style> adicional por cada <resolved>4</resolved> nivel(es) de héroe. Además, infligen <style=Positive_effect>+<resolved>1</resolved> % [icon:PDMG]</style> de daño a distancia y de largo alcance por cada <resolved>4</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -82,7 +82,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Caminante",
-    "specializationDescription": "Tiene +<resolved>5</resolved> % de puntos de movimiento por cada <resolved>8</resolved> nivel(es) de héroe. Se mueve de forma mucho más eficiente en los caminos.",
+    "specializationDescription": "Tiene <style=Positive_effect>+<resolved>5</resolved> %</style> de puntos de movimiento por cada <resolved>8</resolved> nivel(es) de héroe. Se mueve de forma mucho más eficiente en los caminos.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -149,7 +149,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Resistente a los elementos",
-    "specializationDescription": "Es inmune a los efectos negativos en las batallas y en el mapa global. Sus criaturas reciben -<resolved>10</resolved> % de daño mágico y -<resolved>2</resolved> % adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Es inmune a los efectos negativos en las batallas y en el mapa global. Sus criaturas reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:MDMG]</style> de daño mágico y <style=Positive_effect>-<resolved>2</resolved> % [icon:MDMG]</style> adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -190,7 +190,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Una vez emergida Alvar, las excavaciones subterráneas requerían un permiso especial. Mardit desafió esta ley, deshonró a su clan y le costó los cuernos. Su hija menor desapareció y sus hijos reaccionaron de formas completamente distintas.\nEl menor, por aquel entonces conocido como Ramman, quedó devastado, desesperado por recuperar su orgullo. Para restaurarla, respondió a la llamada de Belcebú, se unió a la Colmena como Xirr y emprendió misiones peligrosas para compensar. Sin embargo, no comprende por qué la redención auténtica lo elude.",
+    "description": "Una vez emergida Alvar, las excavaciones subterráneas requerían un permiso especial. Mardit desafió esta ley, deshonró a su clan y le costó los cuernos. Su hija menor desapareció y sus hijos reaccionaron de formas completamente distintas.\nEl menor, por aquel entonces conocido como Ramman, quedó devastado, desesperado por recuperar su orgullo. Para restaurarlo, respondió a la llamada de Belcebú, se unió a la Colmena como Xirr y emprendió misiones peligrosas para compensar. Sin embargo, no comprende por qué la redención auténtica lo elude.",
     "motto": "Xirr fue despojado de su honor y de su cornamenta, y fue expulsado de los Alvar junto a su hermano. Belcebú le ofreció una familia que lo aceptara.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -216,7 +216,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Brillo encantador",
-    "specializationDescription": "Produce <resolved>1</resolved> cristal(es) al día, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <resolved>100</resolved> % la cantidad de cristales que se encuentran en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>1</resolved></style> cristal(es) al día, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>100</resolved> %</style> la cantidad de cristales que se encuentran en el mapa.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -283,7 +283,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Punzante",
-    "specializationDescription": "El crecimiento de avispones en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los avispones obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los avispones enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de avispones en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los avispones obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los avispones enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "wasp",
@@ -350,7 +350,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Hijo de todas las madres",
-    "specializationDescription": "El crecimiento de reinas de la Colmena en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las reinas de la Colmena obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las reinas de la Colmena enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de reinas de la Colmena en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las reinas de la Colmena obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las reinas de la Colmena enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -391,7 +391,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Gronk el Decimocuarto era el heredero mimado de un clan de enanos. Cuando el Coro resonó en la tierra, Gronk abrazó encantado la oportunidad de unirse a un poder que prometía victoria y riquezas.\nCon su encanto, buscó el afecto de las reinas de la Colmena. Si bien lo consiguió, lo subestimó y este lo cambió de manera inesperada. Un día, viendo que su cuerpo estaba cubierto de aceites, Groo perdió el cabello, su piel se desprendió y sus fuertes manos se debilitaron, convirtiéndolo poco a poco en una larva consciente.",
+    "description": "Gronk el Decimocuarto era el heredero mimado de un clan de enanos. Cuando el Coro resonó en la tierra, Gronk abrazó encantado la oportunidad de unirse a un poder que prometía victoria y riquezas.\nCon su encanto, buscó el afecto de las reinas de la Colmena. Si bien lo consiguió, subestimó su amor y este lo cambió de manera inesperada. Un día, viendo que su cuerpo estaba cubierto de aceites, Groo perdió el cabello, su piel se volvió flácida y sus fuertes manos se debilitaron, convirtiéndolo poco a poco en una larva consciente.",
     "motto": "Gronk anhelaba el amor y el cuidado de las reinas… y lo consiguió. Es una lástima que ya ni siquiera pueda pronunciar su nombre.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -417,7 +417,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Aleteo",
-    "specializationDescription": "Comienza con el hechizo \"Aceleración magistral\". Esta versión del hechizo afecta a todas las criaturas amistosas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Aceleración magistral\". Esta versión del hechizo afecta a todas las criaturas amistosas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -484,7 +484,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Aquí y allí",
-    "specializationDescription": "Comienza con el hechizo \"Traslación magistral\". Esta versión del hechizo puede seleccionar a criaturas enemigas.\nEl coste de este hechizo se reduce en <resolved>1</resolved> de maná por cada <resolved>3</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Traslación magistral\". Esta versión del hechizo puede seleccionar a criaturas enemigas.\nEl coste de este hechizo se reduce en <style=Positive_effect><resolved>1</resolved></style> de maná por cada <resolved>3</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -525,7 +525,7 @@
         "isMasterful": true
       }
     ],
-    "description": "Oriax es una poderosa aliada de la Colmena, pero no su sirviente. De hecho, Belcebú es de su sangre: demonios como se describen en las leyendas. Oriax, que domina la habilidad de moverse entre reinos, entró en este mundo a su manera y tergiversó un ritual de invocación realizado por un mago temerario.\nDesde entonces, ha tejido una compleja telaraña de subterfugios por todo Jadame y más allá con el fin de lograr los objetivos de la Colmena… para cumplir su misión, en caso de que Belcebú flaquee.",
+    "description": "Oriax es una poderosa aliada de la Colmena, pero no su sirviente. De hecho, Belcebú es de su sangre: demonios como se describen en las leyendas. Oriax, que domina la habilidad de moverse entre reinos, entró en este mundo a su manera y tergiversó un ritual de invocación realizado por un mago temerario.\nDesde entonces, ha tejido una compleja red de engaños por todo Jadame y más allá, impulsando los objetivos de la Colmena… o preparándose para hacerse cargo ella misma de su misión, en caso de que Belcebú flaquee.",
     "motto": "Un pacto con el diablo no es un pacto de siervos.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -551,7 +551,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Tejido primigenio",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos primigenios, y +<resolved>1</resolved> por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos primigenios no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos primigenios.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos primigenios, y <style=Positive_effect>+<resolved>1</resolved></style> por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos primigenios no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos primigenios.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -592,7 +592,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Khariseth nació de la primera traición del Bosque Murmullo, formada por insectos que se atiborraron de maná siguiendo la estela de Taviola.\nAtraídos por la llamada del rey Libélula, formaron un colectivo primitivo en el exilio. Para usar la magia robada necesitaban una identidad. Gracias al conocimiento robado del bosque, se denominaron \"Khariseth\". Contenidos ahora en una forma humanoide, su mente es solo una dentro de la Colmena, y usan y consumen energías robadas con un hambre insaciable.",
+    "description": "Khariseth nació de la primera traición del Bosque Murmullo, formado por insectos que se atiborraron de maná siguiendo la estela de Taviola.\nAtraídos por la llamada del rey Libélula, formaron un colectivo primitivo en el exilio. Para usar la magia robada necesitaban una identidad. Gracias al conocimiento robado del bosque, se denominaron \"Khariseth\". Contenidos ahora en una forma humanoide, su mente es solo una dentro de la Colmena, y usan y consumen energías robadas con un hambre insaciable.",
     "motto": "Ahora exiliados, estos insectos que traicionaron al Bosque Murmullo usan las energías robadas al servicio de la Colmena.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -618,7 +618,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Picaduras de pulgas",
-    "specializationDescription": "Las criaturas amistosas tienen +<resolved>1</resolved> de velocidad, y <resolved>1</resolved> más por cada <resolved>8</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Las criaturas amistosas tienen <style=Positive_effect>+<resolved>1</resolved> [icon:SPD]</style> de velocidad, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>8</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -678,7 +678,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Al asalto",
-    "specializationDescription": "El crecimiento de asoladores en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los asoladores obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los asoladores enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de asoladores en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los asoladores obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los asoladores enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -732,7 +732,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Deseo de aprender",
-    "specializationDescription": "Al subir de nivel, obtiene <resolved>1</resolved> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene +<resolved>5</resolved> % de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Al subir de nivel, obtiene <style=Positive_effect><resolved>1</resolved></style> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene <style=Positive_effect>+<resolved>5</resolved> %</style> de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -792,7 +792,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Vermificación",
-    "specializationDescription": "El crecimiento de vermes en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los vermes obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los vermes enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de vermes en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los vermes obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los vermes enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "olgoi",
@@ -814,7 +814,7 @@
       }
     ],
     "startingSpells": null,
-    "description": "Los vermes son los recolectores de la Colmena, que consumen los cuerpos y las almas de los enemigos para convertirlos en energía. Entre ellos, Zoran emergió tras consumir un alma apasionada que desencadenó su identidad. Se llamó a sí mismo \"el Autofundado\".\nViendo que otros vermes también podían desarrollar personalidades y comenzó a fomentar su fuerza e independencia dentro de la Colmena. Su liderazgo y enseñanzas han llamado la atención del Rey Libélula, que se lo consiente, por ahora.",
+    "description": "Los vermes son los recolectores de la Colmena, que consumen los cuerpos y las almas de los enemigos para convertirlos en energía. Entre ellos, Zoran emergió tras consumir un alma apasionada que desencadenó su identidad. Se llamó a sí mismo \"el Autofundado\".\nViendo que otros vermes también podían desarrollar personalidades, comenzó a fomentar su fuerza e independencia dentro de la Colmena. Su liderazgo y enseñanzas han llamado la atención del Rey Libélula, que se lo consiente, por ahora.",
     "motto": "Los vermes son criaturas complejas e inteligentes, pero pocos se rebajan a buscar una personalidad. Él lo hizo.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -840,7 +840,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Golpe intimidante",
-    "specializationDescription": "Su golpe heroico inflige +<resolved>10</resolved> de daño, más <resolved>5</resolved> por cada <resolved>6</resolved> nivel(es) de héroe. Además, reduce la iniciativa del objetivo en <resolved>1</resolved> hasta el final de la batalla. Este efecto se puede acumular.",
+    "specializationDescription": "Su golpe heroico inflige <style=Positive_effect>+<resolved>10</resolved> [icon:PDMG]</style> de daño, más <style=Positive_effect><resolved>5</resolved> [icon:PDMG]</style> por cada <resolved>6</resolved> nivel(es) de héroe. Además, reduce la iniciativa del objetivo en <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> hasta el final de la batalla. Este efecto se puede acumular.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -900,7 +900,7 @@
     "spellPower": "4",
     "knowledge": "2",
     "specializationName": "Proliferación",
-    "specializationDescription": "Las formaciones de larvas de fuego invocadas tiene +<resolved>4</resolved> % de salud, más otro <resolved>2</resolved> % por cada <resolved>3</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Las formaciones de larvas de fuego invocadas tienen <style=Positive_effect>+<resolved>4</resolved> % [icon:HP]</style> de salud, más otro <style=Positive_effect><resolved>2</resolved> %</style> por cada <resolved>3</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -962,7 +962,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Carroñera",
-    "specializationDescription": "El crecimiento de langostas en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las langostas obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las langostas enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de langostas en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las langostas obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las langostas enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "locust",
@@ -1022,7 +1022,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Presencia inspiradora",
-    "specializationDescription": "Las criaturas amistosas tienen +<resolved>1</resolved> de moral. También tienen una mayor probabilidad de activar el efecto de moral positivo: +<resolved>2</resolved> % de probabilidad por cada punto de moral. Por cada <resolved>6</resolved> niveles, se añade +<resolved>1</resolved> % a esta bonificación.",
+    "specializationDescription": "Las criaturas amistosas tienen <style=Positive_effect>+<resolved>1</resolved></style> de moral. También tienen una mayor probabilidad de activar el efecto de moral positivo: <style=Positive_effect>+<resolved>2</resolved> %</style> de probabilidad por cada punto de moral. Por cada <resolved>6</resolved> niveles, se añade <style=Positive_effect>+<resolved>1</resolved> %</style> a esta bonificación.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -1082,7 +1082,7 @@
     "spellPower": "2",
     "knowledge": "1",
     "specializationName": "Maestro de ajedrez",
-    "specializationDescription": "En la fase táctica, añade + <resolved>1</resolved> casilla(s) al alcance de colocación de criaturas y puede ver las posiciones de las formaciones neutrales. Las criaturas de su ejército obtienen <resolved>1</resolved> de iniciativa por cada <resolved>6</resolved> nivel(es) de héroe.",
+    "specializationDescription": "En la fase táctica, añade + <style=Positive_effect><resolved>1</resolved></style> casilla(s) al alcance de colocación de criaturas y puede ver las posiciones de las formaciones neutrales. Las criaturas de su ejército obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa por cada <resolved>6</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trick_demon",
@@ -1127,6 +1127,187 @@
     }
   },
   {
+    "id": "dead_city_hero_dungeon_deira",
+    "name": "Hermana Deira",
+    "faction": "dungeon",
+    "factionDisplay": "Mazmorra",
+    "classType": "magic",
+    "classDisplay": "Brujo",
+    "iconPath": "icons/hero_large_portraits/hero_dungeon_12_sister_deira_large",
+    "classIcon": "icons/hero_classes/magic_dungeon_icon",
+    "specializationIcon": "icons/hero_specializations/dungeon_hero_12_specialization_icon",
+    "factionIcon": "icons/fractions/dungeon_icon",
+    "attack": "12",
+    "defence": "16",
+    "spellPower": "24",
+    "knowledge": "26",
+    "specializationName": "Máscara del sol",
+    "specializationDescription": "Comienza con el hechizo \"Elegido de Arina magistral\". Esta versión del hechizo otorga al objetivo <style=Positive_effect>+<resolved>1</resolved></style> turno(s) extra(s).\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "startingArmy": [
+      {
+        "unitId": "blade_dancer_upg",
+        "unitName": "Bailarina de jaspe",
+        "countInterval": "96 - 96",
+        "icon": "icons/units/hex_portraits/blade_dancer_upg"
+      },
+      {
+        "unitId": "black_dragon_upg",
+        "unitName": "Dragón negro",
+        "countInterval": "8 - 8",
+        "icon": "icons/units/hex_portraits/black_dragon_upg"
+      },
+      {
+        "unitId": "hydra_upg",
+        "unitName": "Hidra ctónica",
+        "countInterval": "36 - 36",
+        "icon": "icons/units/hex_portraits/hydra_upg"
+      },
+      {
+        "unitId": "assassin_upg_alt",
+        "unitName": "Infiltrado lúgubre",
+        "countInterval": "202 - 202",
+        "icon": "icons/units/hex_portraits/assassin_upg_alt"
+      },
+      {
+        "unitId": "medusa",
+        "unitName": "Medusa",
+        "countInterval": "42 - 42",
+        "icon": "icons/units/hex_portraits/medusa"
+      },
+      {
+        "unitId": "blade_dancer_upg_alt",
+        "unitName": "Bailarina áurea",
+        "countInterval": "92 - 92",
+        "icon": "icons/units/hex_portraits/blade_dancer_upg_alt"
+      }
+    ],
+    "startingSkills": [
+      {
+        "skillId": "skill_faction_dungeon",
+        "skillName": "Fuerza del Triunvirato experta",
+        "icon": "icons/hero_skills/skill_faction_dungeon_3"
+      },
+      {
+        "skillId": "skill_wisdom",
+        "skillName": "Taumaturgia experta",
+        "icon": "icons/hero_skills/skill_wisdom_3"
+      },
+      {
+        "skillId": "skill_magic_night",
+        "skillName": "Magia de nochesombra experta",
+        "icon": "icons/hero_skills/skill_magic_night_3"
+      },
+      {
+        "skillId": "skill_summoner",
+        "skillName": "Invocar avatar experta",
+        "icon": "icons/hero_skills/skill_summoner_3"
+      },
+      {
+        "skillId": "skill_magic_space",
+        "skillName": "Magia arcana experta",
+        "icon": "icons/hero_skills/skill_magic_space_3"
+      },
+      {
+        "skillId": "skill_resistance",
+        "skillName": "Resistencia experta",
+        "icon": "icons/hero_skills/skill_resistance_3"
+      },
+      {
+        "skillId": "skill_sorcery",
+        "skillName": "Hechicería experta",
+        "icon": "icons/hero_skills/skill_sorcery_3"
+      },
+      {
+        "skillId": "skill_protection",
+        "skillName": "Defensa experta",
+        "icon": "icons/hero_skills/skill_protection_3"
+      }
+    ],
+    "startingSpells": [
+      {
+        "spellId": "day_16_magic_arinas_chosen_special",
+        "spellName": "Elegido de Arina magistral",
+        "icon": "icons/hero_magics/day_16_magic_arinas_chosen",
+        "isMasterful": true
+      },
+      {
+        "spellId": "night_1_magic_unnatural_calm",
+        "spellName": "Calma antinatural",
+        "icon": "icons/hero_magics/night_1_magic_unnatural_calm",
+        "isMasterful": false
+      },
+      {
+        "spellId": "night_2_magic_web",
+        "spellName": "Red",
+        "icon": "icons/hero_magics/night_2_magic_web",
+        "isMasterful": false
+      },
+      {
+        "spellId": "night_8_magic_sleep",
+        "spellName": "Dormir",
+        "icon": "icons/hero_magics/night_8_magic_sleep",
+        "isMasterful": false
+      },
+      {
+        "spellId": "night_10_magic_silence",
+        "spellName": "Silencio",
+        "icon": "icons/hero_magics/night_10_magic_silence",
+        "isMasterful": false
+      },
+      {
+        "spellId": "night_13_magic_berserker",
+        "spellName": "Enloquecer",
+        "icon": "icons/hero_magics/night_13_magic_berserker",
+        "isMasterful": false
+      },
+      {
+        "spellId": "night_14_magic_nairas_kiss",
+        "spellName": "Beso de Naira",
+        "icon": "icons/hero_magics/night_14_magic_nairas_kiss",
+        "isMasterful": false
+      },
+      {
+        "spellId": "night_15_magic_deaths_call",
+        "spellName": "Golpe de gracia",
+        "icon": "icons/hero_magics/night_15_magic_deaths_call",
+        "isMasterful": false
+      },
+      {
+        "spellId": "space_6_magic_blink",
+        "spellName": "Traslación",
+        "icon": "icons/hero_magics/space_6_magic_blink",
+        "isMasterful": false
+      },
+      {
+        "spellId": "space_7_magic_shackles",
+        "spellName": "Grilletes",
+        "icon": "icons/hero_magics/space_7_magic_shackles",
+        "isMasterful": false
+      },
+      {
+        "spellId": "space_12_magic_rewind",
+        "spellName": "Rebobinar vida",
+        "icon": "icons/hero_magics/space_12_magic_rewind",
+        "isMasterful": false
+      },
+      {
+        "spellId": "space_14_magic_doreaths_tide",
+        "spellName": "Marea de Doreath",
+        "icon": "icons/hero_magics/space_14_magic_doreaths_tide",
+        "isMasterful": false
+      }
+    ],
+    "description": null,
+    "motto": null,
+    "statLabels": {
+      "startingArmy": "Ejército inicial",
+      "startingSkills": "Habilidades iniciales",
+      "startingSpells": "Hechizos iniciales",
+      "biography": "Descripción",
+      "motto": "Lema"
+    }
+  },
+  {
     "id": "dungeon_hero_1",
     "name": "Enatee",
     "faction": "dungeon",
@@ -1142,7 +1323,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Amenaza serpenteante",
-    "specializationDescription": "El crecimiento de medusas en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las medusas obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las medusas enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de medusas en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las medusas obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las medusas enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1196,7 +1377,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Deseo de aprender",
-    "specializationDescription": "Al subir de nivel, obtiene <resolved>1</resolved> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene +<resolved>5</resolved> % de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Al subir de nivel, obtiene <style=Positive_effect><resolved>1</resolved></style> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene <style=Positive_effect>+<resolved>5</resolved> %</style> de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1237,7 +1418,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Kelarr, un joven minotauro, creció en un clan que valoraba la gloria en combate por encima de todo. Pero, a diferencia de sus parientes guerreros, él eligió perseguir el conocimiento y se convirtió en un erudito. A pesar de recibir cicatrices en batallas, su verdadero orgullo residía en sus descubrimientos. \nAhora se enfrenta a su mayor desafío: preservar la historia a través de la memoria y la escritura, pues cree esta tarea es tan crucial como vivir el momento presente.",
+    "description": "Kelarr, un joven minotauro, creció en un clan que valoraba la gloria en combate por encima de todo. Pero, a diferencia de sus parientes guerreros, él eligió perseguir el conocimiento y se convirtió en un erudito. A pesar de recibir cicatrices en batallas, su verdadero orgullo residía en sus descubrimientos. \nAhora se enfrenta a su mayor desafío: preservar la historia a través de la memoria y la escritura, pues cree que esta tarea es tan crucial como vivir el momento presente.",
     "motto": "La mayoría de los miembros del clan de Kelarr son guerreros orgullosos, pero él eligió el camino del erudito y busca preservar la historia.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -1263,7 +1444,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Tejehechizos",
-    "specializationDescription": "Inflige +<resolved>15</resolved> % de daño con hechizos, más un <resolved>5</resolved> % adicional por cada <resolved>3</resolved> nivel(es) de héroe. El daño de los hechizos del héroe enemigo se reduce en la misma cantidad.",
+    "specializationDescription": "Inflige <style=Positive_effect>+<resolved>15</resolved> % [icon:PDMG]</style> de daño con hechizos, más un <style=Positive_effect><resolved>5</resolved> % [icon:PDMG]</style> adicional por cada <resolved>3</resolved> nivel(es) de héroe. El daño [icon:PDMG] de los hechizos del héroe enemigo se reduce en la misma cantidad.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1330,7 +1511,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Máscara del sol",
-    "specializationDescription": "Comienza con el hechizo \"Elegido de Arina magistral\". Esta versión del hechizo otorga al objetivo +<resolved>1</resolved> turno(s) extra(s).\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Elegido de Arina magistral\". Esta versión del hechizo otorga al objetivo <style=Positive_effect>+<resolved>1</resolved></style> turno(s) extra(s).\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1371,7 +1552,7 @@
         "isMasterful": true
       }
     ],
-    "description": "Los habitantes de Alvar emergieron a la luz, pero la magia de luz solar seguía fuera de su alcance. Esto no las detuvo: formaron un culto dedicado a las Hermanas Mágicas; creían que su mensajera, Eridore, otorgaba poder divino con máscaras sagradas.\nEl Triunvirato prohibió el culto, pero las máscaras sobrevivieron. Deira descubrió que la suya iluminaba la oscuridad y debilitaba monstruos, lo que le valió la aceptación, pero su hermana Keiri rechazó ese camino a cambio de algo mucho más oscuro.",
+    "description": "Los habitantes de Alvar emergieron a la luz, pero la magia de luz solar seguía fuera de su alcance. Esto no los detuvo: formaron un culto dedicado a las Hermanas Mágicas; creían que su mensajera, Eridore, otorgaba poder divino con máscaras sagradas.\nEl Triunvirato prohibió el culto, pero las máscaras sobrevivieron. Deira descubrió que la suya iluminaba la oscuridad y debilitaba monstruos, lo que le valió la aceptación, pero su hermana Keiri rechazó ese camino a cambio de algo mucho más oscuro.",
     "motto": "Bendita sea Eridore, que lleva la luz de Arina y trae su brillo a las profundidades.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -1397,7 +1578,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Danza macabra",
-    "specializationDescription": "El crecimiento de bailarinas de ónice en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las bailarinas de ónice obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las bailarinas de ónice enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de bailarinas de ónice en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las bailarinas de ónice obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las bailarinas de ónice enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "blade_dancer",
@@ -1438,7 +1619,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Motley huyó al circo y no tardó en comprobar que las historias romantizadas de forajidos eran irreales. Como antigua aristócrata, era más lista que todos y vio los sorprendentes paralelismos entre la actuación y el combate.\nRevivió el antiguo arte de los guerreros danzantes y creó un instituto que enseñaba combate, retórica y humor, habilidades que se habían descartado y que ahora eran inestimables. El Triunvirato reconoció el poder de sus guerreros bailarines y elevó su arte a nuevas cotas.",
+    "description": "Motley huyó al circo y no tardó en comprobar que las historias romantizadas de marginados eran irreales. Como antigua aristócrata, era más lista que todos y vio los sorprendentes paralelismos entre la actuación y el combate.\nRevivió el antiguo arte de los guerreros danzantes y creó un instituto que enseñaba combate, retórica y humor, habilidades que se habían descartado y que ahora eran inestimables. El Triunvirato reconoció el poder de sus guerreros bailarines y elevó su arte a nuevas cotas.",
     "motto": "Huir de tu anterior vida con un circo te permite conocer el mundo. Volver a casa con nuevas habilidades te permite cambiarlo.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -1464,7 +1645,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Carisma",
-    "specializationDescription": "Mantiene su ejército al huir de la batalla con formaciones neutrales. +<resolved>10</resolved> % de poder de persuasión al usar Diplomacia, más un <resolved>1</resolved> % adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Mantiene su ejército al huir de la batalla con formaciones neutrales. <style=Positive_effect>+<resolved>10</resolved> %</style> de poder de persuasión al usar Diplomacia, más un <style=Positive_effect><resolved>1</resolved> %</style> adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1531,7 +1712,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Pudiente",
-    "specializationDescription": "Produce <resolved>500</resolved> de oro al día, y <resolved>100</resolved> más por cada <resolved>3</resolved> nivel(es) de héroe. Aumenta en <resolved>25</resolved> % la cantidad de oro que se encuentra en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día, y <style=Positive_effect><resolved>100</resolved></style> más por cada <resolved>3</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>25</resolved> %</style> la cantidad de oro que se encuentra en el mapa.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1598,7 +1779,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Hidra de Alvar",
-    "specializationDescription": "El crecimiento de hidras en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las hidras obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las hidras enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de hidras en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las hidras obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las hidras enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "hydra",
@@ -1623,7 +1804,7 @@
       }
     ],
     "description": "Algunos dicen que las medusas descienden de serpientes o creaciones de brujos, pero los mitos más oscuros hablan de seres ctónicos con innumerables extremidades que esperan en las profundidades. Typhona encarna esta leyenda. A diferencia de otras, no puede petrificar, pero su sangre humea y hierve cuando se derrama, y las hidras la obedecen, especialmente después de darse un festín de carne. Estos signos insinúan un destino poderoso, que algún día puede despertar y convocarla.",
-    "motto": "Serpientes e hidras la persiguen como perros callejeros, atraídos por el pulso de la sangre ctónica.",
+    "motto": "Serpientes e hidras la persiguen como perros callejeros, atraídas por el pulso de la sangre ctónica.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
       "startingSkills": "Habilidades iniciales",
@@ -1648,7 +1829,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Fuente de conocimiento",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos de luz solar, y +<resolved>1</resolved> por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos de luz solar no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de luz solar.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos de luz solar, y <style=Positive_effect>+<resolved>1</resolved></style> por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos de luz solar no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de luz solar.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1715,7 +1896,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Maestría de las sombras",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos de nochesombra, y +<resolved>1</resolved> por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos de nochesombra no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de nochesombra.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos de nochesombra, y <style=Positive_effect>+<resolved>1</resolved></style> por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos de nochesombra no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de nochesombra.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1782,7 +1963,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Con un ojo abierto",
-    "specializationDescription": "Comienza con el hechizo \"Inicio precoz magistral\". Esta versión del hechizo afecta a todas las criaturas amistosas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Inicio precoz magistral\". Esta versión del hechizo afecta a todas las criaturas amistosas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1849,7 +2030,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Golpe venenoso",
-    "specializationDescription": "Su golpe heroico inflige +<resolved>10</resolved> de daño, y <resolved>5</resolved> más por cada <resolved>6</resolved> nivel(es) de héroe. Además, envenena al objetivo hasta el final de la batalla, lo que le inflige [ <resolved>20</resolved> + <resolved>10</resolved> % × (nivel del héroe - 1) ] de daño mágico en cada ronda. Este efecto se puede acumular.",
+    "specializationDescription": "Su golpe heroico inflige <style=Positive_effect>+<resolved>10</resolved> [icon:PDMG]</style> de daño, y <style=Positive_effect><resolved>5</resolved> [icon:PDMG]</style> más por cada <resolved>6</resolved> nivel(es) de héroe. Además, envenena al objetivo hasta el final de la batalla, lo que le inflige <style=Positive_effect>[ <resolved>20</resolved> + <resolved>10</resolved> % × (nivel del héroe - 1) ] [icon:MDMG]</style> de daño mágico en cada ronda. Este efecto se puede acumular.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1909,7 +2090,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "El pueblo ciego",
-    "specializationDescription": "El crecimiento de trogloditas en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los trogloditas obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los trogloditas enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de trogloditas en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los trogloditas obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los trogloditas enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -1943,7 +2124,7 @@
       }
     ],
     "startingSpells": null,
-    "description": "Kieran, quien nació ciego en una sociedad que lo consideraba pecado, fue acusado falsamente de herejía por una disputa sobre ganado. En lugar de confesar, eligió someterse al castigo de un laberinto subterráneo, donde los trogloditas lo ayudaron a sobrevivir.\nSu regreso fue visto como un favor divino, pero, al sentirse traicionado por los humanos, los abandonó y se unión a los trogloditas.",
+    "description": "Kieran, quien nació ciego en una sociedad que lo consideraba pecado, fue acusado falsamente de herejía por una disputa sobre ganado. En lugar de confesar, eligió someterse al juicio de un laberinto subterráneo, donde los trogloditas lo ayudaron a sobrevivir.\nSu regreso fue visto como un favor divino, pero, al sentirse traicionado por los humanos, los abandonó y se unió a los trogloditas.",
     "motto": "Marcado como hereje por la Iglesia por su incapacidad de ver el Cáliz, encontró respeto mutuo entre quienes no tenían tales prejuicios.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -1969,7 +2150,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Espía",
-    "specializationDescription": "El crecimiento de infiltrados en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los infiltrados obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los infiltrados enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de infiltrados en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los infiltrados obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los infiltrados enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "assassin",
@@ -2029,7 +2210,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Guarida de Baltasar",
-    "specializationDescription": "El crecimiento de minotauros en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los minotauros obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los minotauros enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de minotauros en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los minotauros obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los minotauros enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -2063,7 +2244,7 @@
       }
     ],
     "startingSpells": null,
-    "description": "Devir, hijo de Devir, fue criado en la Guarida de Baltasar, donde los guerreros ganaban honor luchando. Desde que le enviaron a la capital en busca de más oportunidades, ha tenido dificultades con sus intrigas y añoraba la simplicidad de su tierra natal.\nAunque le molesta la decadencia de Alvar, sirve obedientemente, ganándose el respeto por su fuerza y experiencia mientras lucha por su lugar en este mundo caótico.",
+    "description": "Devir, hijo de Devir, fue criado en la Guarida de Baltasar, donde los guerreros ganaban honor luchando. Desde que le enviaron a la capital en busca de más oportunidades, ha tenido dificultades con sus intrigas y añora la simplicidad de su tierra natal.\nAunque le molesta la decadencia de Alvar, sirve obedientemente, ganándose el respeto por su fuerza y experiencia mientras lucha por su lugar en este mundo caótico.",
     "motto": "En la Guarida de Baltasar las cosas son más sencillas. Siempre sabes quiénes son tus enemigos. En Alvar, no todo está tan claro.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -2089,7 +2270,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Buscadora de gemas",
-    "specializationDescription": "Produce <resolved>1</resolved> gema al día, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <resolved>100</resolved> % la cantidad de gemas que se encuentran en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>1</resolved></style> gema al día, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>100</resolved> %</style> la cantidad de gemas que se encuentran en el mapa.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -2156,7 +2337,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Herradura de cuatro hojas",
-    "specializationDescription": "Tiene +<resolved>1</resolved> de suerte, y las criaturas bajo su mando tienen una mayor probabilidad de activar un golpe de suerte: +<resolved>3</resolved> % de probabilidad por cada punto de suerte. Por cada <resolved>4</resolved> niveles, se añade +<resolved>1</resolved> % a esta bonificación.",
+    "specializationDescription": "Tiene <style=Positive_effect>+<resolved>1</resolved> [icon:LUCK]</style> de suerte, y las criaturas bajo su mando tienen una mayor probabilidad de activar un golpe de suerte: <style=Positive_effect>+<resolved>3</resolved> %</style> de probabilidad por cada punto de suerte. Por cada <resolved>4</resolved> niveles, se añade <style=Positive_effect>+<resolved>1</resolved> %</style> a esta bonificación.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -2190,7 +2371,7 @@
       }
     ],
     "startingSpells": null,
-    "description": "El destino de Rhea nunca fue sobrevivir. Desde que era el huevo más pequeño y seco de la nidada y, contra todo pronóstico, logró escapar de los numerosos peligros de los túneles. Como creía que la propia Mearea la cuidaba, tuvo una idea extravagante: quizás fuera descendiente de la diosa. Por improbable que esto parezca, es difícil de negar la extraordinaria suerte de Rhea.",
+    "description": "El destino de Rhea nunca fue sobrevivir. De entre los huevos más pequeños y secos de la puesta, salió del cascarón contra todo pronóstico y logró esquivar los numerosos peligros de los túneles. Como creía que la propia Mearea la cuidaba, tuvo una idea extravagante: quizás fuera descendiente de la diosa. Por improbable que esto parezca, es difícil de negar la extraordinaria suerte de Rhea.",
     "motto": "¿La habrá elegido Mearea, la diosa de la suerte? Puede ser. ¿Por qué? ¡Por azar!",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -2216,7 +2397,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Dominio arcano",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos arcanos, y +<resolved>1</resolved> por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos arcanos no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos arcanos.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos arcanos, y <style=Positive_effect>+<resolved>1</resolved></style> por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos arcanos no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos arcanos.",
     "startingArmy": [
       {
         "unitId": "trogl",
@@ -2283,7 +2464,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Caminante",
-    "specializationDescription": "Tiene +<resolved>5</resolved> % de puntos de movimiento por cada <resolved>8</resolved> nivel(es) de héroe. Se mueve de forma mucho más eficiente en los caminos.",
+    "specializationDescription": "Tiene <style=Positive_effect>+<resolved>5</resolved> %</style> de puntos de movimiento por cada <resolved>8</resolved> nivel(es) de héroe. Se mueve de forma mucho más eficiente en los caminos.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2343,7 +2524,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Vigor espiritual",
-    "specializationDescription": "Puede usar cada hechizo del mapa global +<resolved>1</resolved> vez/veces al día. Además, su maná máximo aumenta un <resolved>20</resolved> %, más un <resolved>5</resolved> % adicional por cada <resolved>4</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Puede usar cada hechizo del mapa global <style=Positive_effect>+<resolved>1</resolved></style> vez/veces al día. Además, su maná máximo aumenta un <style=Positive_effect><resolved>20</resolved> %</style>, más un <style=Positive_effect><resolved>5</resolved> %</style> adicional por cada <resolved>4</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2410,7 +2591,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Deseo de aprender",
-    "specializationDescription": "Al subir de nivel, obtiene <resolved>1</resolved> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene +<resolved>5</resolved> % de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Al subir de nivel, obtiene <style=Positive_effect><resolved>1</resolved></style> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene <style=Positive_effect>+<resolved>5</resolved> %</style> de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2477,7 +2658,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Tejiendo la luz",
-    "specializationDescription": "El crecimiento de tejedoras de luz en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las tejedoras de luz obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las tejedoras de luz enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de tejedoras de luz en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las tejedoras de luz obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las tejedoras de luz enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2544,7 +2725,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Fuente de conocimiento",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos de luz solar, y +<resolved>1</resolved> más por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos de luz solar no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de luz solar.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos de luz solar, y <style=Positive_effect>+<resolved>1</resolved></style> más por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos de luz solar no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de luz solar.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2611,7 +2792,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Sanador compasivo",
-    "specializationDescription": "Comienza con el hechizo \"Agua curativa magistral\". Esta versión del hechizo disipa todos los efectos negativos de las criaturas amistosas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Agua curativa magistral\". Esta versión del hechizo disipa todos los efectos negativos de las criaturas amistosas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2678,7 +2859,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Bendición",
-    "specializationDescription": "Comienza con el hechizo \"Bendición magistral\". Esta versión del hechizo hace que el objetivo siempre inflija el daño máximo. \nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Bendición magistral\". Esta versión del hechizo hace que el objetivo siempre inflija el daño [icon:PDMG] máximo. \nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2745,7 +2926,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Himno a Arina",
-    "specializationDescription": "Comienza con el hechizo \"Toque de Arina magistral\". Esta versión del hechizo aumenta la velocidad del objetivo en <resolved>1</resolved>. \nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Toque de Arina magistral\". Esta versión del hechizo aumenta la velocidad del objetivo en <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style>. \nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2812,7 +2993,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Corazón de corazones",
-    "specializationDescription": "Comienza con el hechizo \"Vulnerabilidad magistral\". El efecto de esta versión del hechizo se puede acumular.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Vulnerabilidad magistral\". El efecto de esta versión del hechizo se puede acumular.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2879,7 +3060,7 @@
     "spellPower": "2",
     "knowledge": "3",
     "specializationName": "Pudiente",
-    "specializationDescription": "Produce <resolved>500</resolved> de oro al día, y <resolved>100</resolved> más por cada <resolved>3</resolved> nivel(es) de héroe. Aumenta en <resolved>25</resolved> % la cantidad de oro que se encuentra en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día, y <style=Positive_effect><resolved>100</resolved></style> más por cada <resolved>3</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>25</resolved> %</style> la cantidad de oro que se encuentra en el mapa.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -2946,7 +3127,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Explorador",
-    "specializationDescription": "No tiene penalizaciones por terreno. También tiene +<resolved>1</resolved> de radio de visión, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe.",
+    "specializationDescription": "No tiene penalizaciones por terreno. También tiene <style=Positive_effect>+<resolved>1</resolved></style> de radio de visión, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -3006,7 +3187,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Sal de la tierra",
-    "specializationDescription": "El crecimiento de espadachines en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los espadachines obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los espadachines enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de espadachines en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los espadachines obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los espadachines enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -3052,7 +3233,7 @@
   },
   {
     "id": "human_hero_4",
-    "name": "Kestrel",
+    "name": "Cernícalo",
     "faction": "human",
     "factionDisplay": "Templo",
     "classType": "might",
@@ -3066,7 +3247,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Jaeger",
-    "specializationDescription": "El crecimiento de saeteros en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los saeteros obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los saeteros enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de saeteros en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los saeteros obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los saeteros enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "crossbowman",
@@ -3100,8 +3281,8 @@
       }
     ],
     "startingSpells": null,
-    "description": "Ella fue una vez una bandida, cómplice de Leon.\nUn día, la pareja se detuvo en una aldea en el camino de Kel'Ghul. Los aldeanos estaban indefensos ante la inminente invasión, pues nunca habían aprendido a luchar. Así que Kestrel les enseñó.\nLeon lo vio como una traición a la libertad de ambos. Pero quizás la única forma de proteger la libertad sea renunciar a un poco de ella.",
-    "motto": "Si estás pensando en impresionarla, mejor ahorraos las molestias a los dos.",
+    "description": "Ella fue una vez una bandida, cómplice de Leon.\nUn día, la pareja se detuvo en una aldea en el camino de Kel'Ghul. Los aldeanos estaban indefensos ante la inminente invasión, pues nunca habían aprendido a luchar. Así que Cernícalo les enseñó.\nLeon lo vio como una traición a la libertad de ambos. Pero quizás la única forma de proteger la libertad sea renunciar a un poco de ella.",
+    "motto": "Si estás pensando en impresionarla, mejor ahórrate las molestias a los dos.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
       "startingSkills": "Habilidades iniciales",
@@ -3126,7 +3307,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Presencia inspiradora",
-    "specializationDescription": "Las criaturas amistosas tienen +<resolved>1</resolved> de moral. También tienen una mayor probabilidad de activar el efecto de moral positivo: +<resolved>2</resolved> % de probabilidad por cada punto de moral. Por cada <resolved>6</resolved> niveles, se añade +<resolved>1</resolved> % a esta bonificación.",
+    "specializationDescription": "Las criaturas amistosas tienen <style=Positive_effect>+<resolved>1</resolved></style> de moral. También tienen una mayor probabilidad de activar el efecto de moral positivo: <style=Positive_effect>+<resolved>2</resolved> %</style> de probabilidad por cada punto de moral. Por cada <resolved>6</resolved> niveles, se añade <style=Positive_effect>+<resolved>1</resolved> %</style> a esta bonificación.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -3186,7 +3367,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Buscador de gemas",
-    "specializationDescription": "Produce <resolved>1</resolved> gema(s) al día, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <resolved>100</resolved> % la cantidad de gemas que se encuentran en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>1</resolved></style> gema(s) al día, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>100</resolved> %</style> la cantidad de gemas que se encuentran en el mapa.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -3253,7 +3434,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Experta en justas",
-    "specializationDescription": "El crecimiento de caballerías en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las caballerías obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las caballerías enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de caballerías en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las caballerías obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las caballerías enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -3307,7 +3488,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Lord auténtico",
-    "specializationDescription": "Aumenta el ataque y la defensa de todas las criaturas amistosas un <resolved>10</resolved> % de su ataque y defensa, más un <resolved>5</resolved> % adicional por cada <resolved>6</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Aumenta el ataque [icon:ATK] y la defensa [icon:DEF] de todas las criaturas amistosas un <style=Positive_effect><resolved>10</resolved> %</style> de su ataque y defensa, más un <style=Positive_effect><resolved>5</resolved> %</style> adicional por cada <resolved>6</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -3367,7 +3548,7 @@
     "spellPower": "1",
     "knowledge": "1",
     "specializationName": "Aniquilación heroica",
-    "specializationDescription": "Su golpe heroico inflige +<resolved>10</resolved> de daño, y <resolved>5</resolved> más por cada <resolved>6</resolved> nivel(es) de héroe. Además, aumenta todo el daño recibido por el objetivo un <resolved>10</resolved> % hasta el final de la siguiente ronda. Este efecto se puede acumular.",
+    "specializationDescription": "Su golpe heroico inflige <style=Positive_effect>+<resolved>10</resolved> [icon:PDMG]</style> de daño, y <style=Positive_effect><resolved>5</resolved> [icon:PDMG]</style> más por cada <resolved>6</resolved> nivel(es) de héroe. Además, aumenta todo el daño recibido por el objetivo un <style=Positive_effect><resolved>10</resolved> %</style> hasta el final de la siguiente ronda. Este efecto se puede acumular.",
     "startingArmy": [
       {
         "unitId": "esquire",
@@ -3427,7 +3608,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Explorador",
-    "specializationDescription": "No tiene penalizaciones por terreno. También tiene +<resolved>1</resolved> de radio de visión, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe.",
+    "specializationDescription": "No tiene penalizaciones por terreno. También tiene <style=Positive_effect>+<resolved>1</resolved></style> de radio de visión, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3487,7 +3668,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Vigor espiritual",
-    "specializationDescription": "Puede usar cada hechizo del mapa global +<resolved>1</resolved> vez/veces al día. Además, su maná máximo aumenta un <resolved>20</resolved> %, más un <resolved>5</resolved> % adicional por cada <resolved>4</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Puede usar cada hechizo del mapa global <style=Positive_effect>+<resolved>1</resolved></style> vez/veces al día. Además, su maná máximo aumenta un <style=Positive_effect><resolved>20</resolved> %</style>, más un <style=Positive_effect><resolved>5</resolved> %</style> adicional por cada <resolved>4</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3528,7 +3709,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Vatawna creció cerca del Bosque Murmullo, atraída por su conocimiento serena. Tras la muerte de sus padres, se convirtió en aprendiz de un mago de Alvar y viajó en busca de conocimiento. Años después, regresó y vio el bosque de nuevo, rebosante de maná y secretos. Al unirse a un círculo druídico, abrazó su magia. Ahora, debe elegir: proteger el bosque que ama o buscar la verdad más allá de él.",
+    "description": "Vatawna creció cerca del Bosque Murmullo, atraída por su serena sabiduría. Tras la muerte de sus padres, se convirtió en aprendiz de un mago de Alvar y viajó en busca de conocimiento. Años después, regresó y vio el bosque de nuevo, rebosante de maná y secretos. Al unirse a un círculo druídico, abrazó su magia. Ahora, debe elegir: proteger el bosque que ama o buscar la verdad más allá de él.",
     "motto": "Arraigada en las maravillas, dividida entre la sabiduría y lo salvaje.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -3554,7 +3735,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "El árbol más antiguo",
-    "specializationDescription": "El crecimiento de herbomantes en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los herbomantes obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los herbomantes enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de herbomantes en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los herbomantes obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los herbomantes enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3589,7 +3770,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Tss'kish es un árbol antiguo que pasa por fases de crecimiento y renovación. Con cada ciclo, obtiene conocimiento y poder antes de fusionarse de nuevo con las raíces del bosque, desprenderse de sus recuerdos y dejar débiles ecos de la sabiduría adquirida.\nEs una fuente venerada de conocimiento instintivo, pues, tras cada renovación, remerge para volver a aprender sobre el mundo y servir como mensajero a la Foresta Fúngica, siempre seguido por druidas ansiosos por recolectar lo que queda de su conocimiento pasado.",
+    "description": "Tss'kish es un árbol antiguo que pasa por fases de crecimiento y renovación. Con cada ciclo, obtiene conocimiento y poder antes de fusionarse de nuevo con las raíces del bosque, desprenderse de sus recuerdos y dejar débiles ecos de la sabiduría adquirida.\nEs una fuente venerada de conocimiento instintivo, pues, tras cada renovación, resurge para volver a aprender sobre el mundo y servir como mensajero a la Foresta Fúngica, siempre seguido por druidas ansiosos por recolectar lo que queda de su conocimiento pasado.",
     "motto": "Un fragmento del sistema de raíces del Bosque Murmullo. Se desconectó para viajar, encontrar más conocimiento y traerlo de vuelta a las raíces.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -3615,7 +3796,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Ascuas templadas",
-    "specializationDescription": "Comienza con el hechizo \"Muro de fuego magistral\". Esta versión del hechizo permanece activa durante <resolved>2</resolved> ronda(s) más.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Muro de fuego magistral\". Esta versión del hechizo permanece activa durante <style=Positive_effect><resolved>2</resolved></style> ronda(s) más.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3682,7 +3863,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Descarga de hielo",
-    "specializationDescription": "Comienza con el hechizo \"Descarga de hielo magistral\". La penalización de iniciativa de esta versión se duplica.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Descarga de hielo magistral\". La penalización de iniciativa [icon:INIT] de esta versión se duplica.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3749,7 +3930,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Peñazo",
-    "specializationDescription": "Comienza con el hechizo \"Derrumbe magistral\". Los obstáculos creados con esta versión del hechizo deben dañarse <resolved>1</resolved> veces más para ser destruidos. \nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Derrumbe magistral\". Los obstáculos creados con esta versión del hechizo deben dañarse <style=Positive_effect><resolved>1</resolved></style> veces más para ser destruidos. \nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3816,7 +3997,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Truenos y relámpagos",
-    "specializationDescription": "Comienza con el hechizo \"Rayos en cadena magistral\". Esta versión del hechizo pierde la mitad del daño al saltar entre objetivos.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Rayos en cadena magistral\". Esta versión del hechizo pierde la mitad de daño [icon:PDMG] que la versión normal al saltar de un objetivo a otro.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3883,7 +4064,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Copia murmurante",
-    "specializationDescription": "Comienza con el hechizo \"Copia de espejo magistral\". Esta versión del hechizo puede seleccionar a criaturas enemigas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Copia de espejo magistral\". Esta versión del hechizo puede seleccionar a criaturas enemigas.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -3950,7 +4131,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Nativa del Bosque Murmullo",
-    "specializationDescription": "El avatar invocado es inmune al daño mágico.\nTiene +<resolved>1</resolved> de poder de hechizo por cada <resolved>2</resolved> nivel(es) de héroe con el propósito de invocar un avatar.",
+    "specializationDescription": "El avatar invocado es inmune al daño mágico [icon:MDMG].\nTiene <style=Positive_effect>+<resolved>1</resolved> [icon:SP]</style> de poder de hechizo por cada <resolved>2</resolved> nivel(es) de héroe con el propósito de invocar un avatar.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4017,7 +4198,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Músico errante",
-    "specializationDescription": "Al comienzo de cada ronda, <b>(excepto la primera)</b> genera +<resolved>2</resolved> punto(s) de concentración, y <resolved>1</resolved> más por cada <resolved>3</resolved> nivel(es) de héroe. El enemigo pierde la misma cantidad de puntos de concentración.",
+    "specializationDescription": "Al comienzo de cada ronda, <b>(excepto la primera)</b> genera <style=Positive_effect>+<resolved>2</resolved></style> punto(s) de concentración, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>3</resolved> nivel(es) de héroe. El enemigo pierde la misma cantidad de puntos de concentración.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4084,7 +4265,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Tirador",
-    "specializationDescription": "Las criaturas de su ejército infligen +<resolved>10</resolved> % de daño de ataque básico, más otro <resolved>1</resolved> % por cada <resolved>4</resolved> nivel(es) de héroe. Además, infligen +<resolved>1</resolved> % de daño a distancia y de largo alcance por cada <resolved>4</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Las criaturas de su ejército infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> de daño de ataque básico, más otro <style=Positive_effect><resolved>1</resolved> % [icon:PDMG]</style> por cada <resolved>4</resolved> nivel(es) de héroe. Además, infligen <style=Positive_effect>+<resolved>1</resolved> % [icon:PDMG]</style> de daño a distancia y de largo alcance por cada <resolved>4</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4119,7 +4300,7 @@
     ],
     "startingSpells": null,
     "description": "Nacido en una tribu pacífica de herbívoros, Gorel desafió su propia naturaleza y eligió el camino del guerrero.\nAunque el instinto lo impulsa a huir, deja el miedo de lado, confiando en que la fuerza reside en superar sus propios límites. Estudia la guerra, perfecciona su resiliencia y viste la piel del enemigo. Gorel es un símbolo de que la voluntad y la determinación pueden trascender el destino.",
-    "motto": "Un lobo con piel de codero puede hacer mucho daño, pero un alce con piel de lobo puede impartir grandes dosis de justicia. Los mansos se alzarán.",
+    "motto": "Un lobo con piel de cordero puede hacer mucho daño, pero un alce con piel de lobo puede impartir grandes dosis de justicia. Los mansos se alzarán.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
       "startingSkills": "Habilidades iniciales",
@@ -4144,7 +4325,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Canto de la fauna",
-    "specializationDescription": "El crecimiento de faunas en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las faunas obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las faunas enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de faunas en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las faunas obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las faunas enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4204,7 +4385,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Selección natural",
-    "specializationDescription": "Comienza con el hechizo \"Guillotina magistral\". El daño de esta versión del hechizo aumenta el doble de rápido al lanzarse sobre el mismo objetivo.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Guillotina magistral\". El daño [icon:PDMG] de esta versión del hechizo aumenta el doble de rápido al lanzarse sobre el mismo objetivo.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4271,7 +4452,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Herradura de cuatro hojas",
-    "specializationDescription": "Tiene +<resolved>1</resolved> de suerte, y las criaturas bajo su mando tienen una mayor probabilidad de activar un golpe de suerte: +<resolved>3</resolved> % de probabilidad por cada punto de suerte. Por cada <resolved>4</resolved> niveles, se añade +<resolved>1</resolved> % a esta bonificación.",
+    "specializationDescription": "Tiene <style=Positive_effect>+<resolved>1</resolved> [icon:LUCK]</style> de suerte, y las criaturas bajo su mando tienen una mayor probabilidad de activar un golpe de suerte: <style=Positive_effect>+<resolved>3</resolved> %</style> de probabilidad por cada punto de suerte. Por cada <resolved>4</resolved> niveles, se añade <style=Positive_effect>+<resolved>1</resolved> %</style> a esta bonificación.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4331,7 +4512,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Brillo encantador",
-    "specializationDescription": "Produce <resolved>1</resolved> cristal(es) al día, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <resolved>100</resolved> % la cantidad de cristales que se encuentran en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>1</resolved></style> cristal(es) al día, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>100</resolved> %</style> la cantidad de cristales que se encuentran en el mapa.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4398,7 +4579,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Huella de Hksmilla",
-    "specializationDescription": "Comienza con el hechizo \"Bola de fuego magistral\". Esta versión del hechizo golpea un área más grande.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Bola de fuego magistral\". Esta versión del hechizo golpea un área más grande.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4460,7 +4641,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Carisma",
-    "specializationDescription": "Mantiene su ejército al huir de la batalla contra formaciones neutrales. +<resolved>10</resolved> % de poder de persuasión al usar Diplomacia, más un <resolved>1</resolved> % adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Mantiene su ejército al huir de la batalla contra formaciones neutrales. <style=Positive_effect>+<resolved>10</resolved> %</style> de poder de persuasión al usar Diplomacia, más un <style=Positive_effect><resolved>1</resolved> %</style> adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4520,7 +4701,7 @@
     "spellPower": "2",
     "knowledge": "2",
     "specializationName": "Deseo de aprender",
-    "specializationDescription": "Al subir de nivel, obtiene <resolved>1</resolved> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene +<resolved>5</resolved> % de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Al subir de nivel, obtiene <style=Positive_effect><resolved>1</resolved></style> punto(s) de atributo adicionales por cada <resolved>2</resolved> nivel(es) de héroe. Obtiene <style=Positive_effect>+<resolved>5</resolved> %</style> de EXP por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "elf_tracker",
@@ -4580,7 +4761,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "De otra pasta",
-    "specializationDescription": "Las criaturas amistosas de su ejército reciben -<resolved>10</resolved> % de daño de ataque básico y un -<resolved>1</resolved> % adicional por cada <resolved>4</resolved> nivel(es) de héroe. Además, por cada <resolved>4</resolved> niveles de héroe, las criaturas del ejército reciben -<resolved>1</resolved> % de daño de ataques a distancia y de largo alcance.",
+    "specializationDescription": "Las criaturas amistosas de su ejército reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño de ataque básico y un <style=Positive_effect>-<resolved>1</resolved> % [icon:PDMG]</style> adicional por cada <resolved>4</resolved> nivel(es) de héroe. Además, por cada <resolved>4</resolved> niveles de héroe, las criaturas del ejército reciben <style=Positive_effect>-<resolved>1</resolved> % [icon:PDMG]</style> de daño de ataques a distancia y de largo alcance.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -4647,7 +4828,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Dominio arcano",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos arcanos, y +<resolved>1</resolved> por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos arcanos no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos arcanos.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos arcanos, y <style=Positive_effect>+<resolved>1</resolved></style> por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos arcanos no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos arcanos.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -4694,7 +4875,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Mag era un maestro de la magia arcana que ansiaba trascender los límites del espacio y del tiempo. Un ritual único le otorgó entendimiento, pero a un alto precio. Convertido en torrente de pensamiento similar a un fantasma, ha perdido gran parte de su poder, de su percepción de sí mismo e incluso de su cuerpo, que ahora vaga por el mundo por su cuenta.\nIncapaz de vivir entre los vivos, su dominio de la magia lo supera todo. La Cofradía de Nigromantes le ha ofrecido un lugar para seguir sus estudios.",
+    "description": "Mag era un maestro de la magia arcana que ansiaba trascender los límites del espacio y del tiempo. Un ritual único le otorgó entendimiento, pero a un alto precio. Convertido en torrente de pensamiento similar a un fantasma, ha perdido gran parte de su poder, de su percepción de sí mismo e incluso de su cuerpo, que ahora vaga por el mundo por su cuenta.\nIncapaz de vivir entre los vivos, su dominio de la magia lo supera todo. Qua la Cofradía de Nigromantes le haya ofrecido un lugar para seguir sus estudios no es más que una ventaja adicional.",
     "motto": "Para un auténtico estudioso de la magia, el cuerpo no es más que un peso muerto.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -4720,7 +4901,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Amnésico",
-    "specializationDescription": "El crecimiento de apariciones en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las apariciones obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las apariciones enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de apariciones en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las apariciones obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las apariciones enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "flicker",
@@ -4793,7 +4974,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Voluntad sepulcral",
-    "specializationDescription": "El crecimiento de liches en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los liches obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los liches enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de liches en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los liches obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los liches enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -4860,7 +5041,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Gremio de huesos",
-    "specializationDescription": "El crecimiento de ladrones de tumbas en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los ladrones de tumbas obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los ladrones de tumbas enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de ladrones de tumbas en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los ladrones de tumbas obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los ladrones de tumbas enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -4933,7 +5114,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Maestría de las sombras",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos de nochesombra, y +<resolved>1</resolved> por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos de nochesombra no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de nochesombra.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos de nochesombra, y <style=Positive_effect>+<resolved>1</resolved></style> por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos de nochesombra no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos de nochesombra.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5006,7 +5187,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Marchitamiento",
-    "specializationDescription": "Comienza con el hechizo \"Desesperación magistral\". Esta versión del hechizo afecta a todo tipo de enemigos.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Desesperación magistral\". Esta versión del hechizo afecta a todo tipo de enemigos.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5079,7 +5260,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Nostalgia melancólica",
-    "specializationDescription": "Comienza con el hechizo \"Rebobinar vida magistral\". Esta versión del hechizo puede revivir unidades por encima de su cantidad original.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Rebobinar vida magistral\". Esta versión del hechizo puede revivir unidades por encima de su cantidad original.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5152,7 +5333,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Legión de no muertos",
-    "specializationDescription": "Tiene +<resolved>5</resolved> % de poder de nigromancia, y un <resolved>2</resolved> % adicional por cada <resolved>5</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Tiene <style=Positive_effect>+<resolved>5</resolved> %</style> de poder de nigromancia, y un <style=Positive_effect><resolved>2</resolved> %</style> adicional por cada <resolved>5</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5225,7 +5406,7 @@
     "spellPower": "2",
     "knowledge": "4",
     "specializationName": "Pudiente",
-    "specializationDescription": "Produce <resolved>500</resolved> de oro al día, y <resolved>100</resolved> más por cada <resolved>3</resolved> nivel(es) de héroe. Aumenta en <resolved>25</resolved> % la cantidad de oro que se encuentra en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día, y <style=Positive_effect><resolved>100</resolved></style> más por cada <resolved>3</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>25</resolved> %</style> la cantidad de oro que se encuentra en el mapa.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5298,7 +5479,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Carisma",
-    "specializationDescription": "Mantiene su ejército al huir de la batalla contra formaciones neutrales. +<resolved>10</resolved> % de poder de persuasión al usar Diplomacia, más un <resolved>1</resolved> % adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Mantiene su ejército al huir de la batalla contra formaciones neutrales. <style=Positive_effect>+<resolved>10</resolved> %</style> de poder de persuasión al usar Diplomacia, más un <style=Positive_effect><resolved>1</resolved> %</style> adicional por cada <resolved>3</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5339,7 +5520,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Cuando la repetición de los rituales nigrománticos empezaron a dañar su mente, este liche fue adoptando una personalidad narcisista.\nHaciéndose llamar el Rey de Reyes, atrajo a seguidores que deseaban ser recordados, honrar a los muertos o aprender del pasado. Finalmente, su crecimiento desmedido captó la atención de la Cofradía de Nigromantes, que reconoció su potencial y lo convirtió en un agente.",
+    "description": "Cuando la repetición de los rituales nigrománticos empezó a dañar su mente, este liche fue adoptando una personalidad narcisista.\nHaciéndose llamar el Rey de Reyes, atrajo a seguidores que deseaban ser recordados, honrar a los muertos o aprender del pasado. Finalmente, su crecimiento desmedido captó la atención de la Cofradía de Nigromantes, que reconoció su potencial y lo convirtió en un agente.",
     "motto": "Una amalgama andante de innumerables recuerdos de no muertos, unidos en una forma única.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -5365,7 +5546,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Títeres perfectos",
-    "specializationDescription": "El crecimiento de esqueletos en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los esqueletos obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los esqueletos enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de esqueletos en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los esqueletos obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los esqueletos enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5432,7 +5613,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Guerra terrorífica",
-    "specializationDescription": "El crecimiento de caballeros del terror en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los caballeros del terror obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los caballeros del terror enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de caballeros del terror en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los caballeros del terror obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los caballeros del terror enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "avatar_of_war",
@@ -5487,7 +5668,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Parte de una manada",
-    "specializationDescription": "El crecimiento de mascotas no muertas en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, las mascotas no muertas obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y las mascotas no muertas enemigas pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de mascotas no muertas en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, las mascotas no muertas obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y las mascotas no muertas enemigas pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "pet",
@@ -5554,7 +5735,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Vuélvelos locos",
-    "specializationDescription": "Comienza con el hechizo \"Enloquecer magistral\". Esta versión del hechizo afecta a todas las criaturas adyacentes al objetivo.\nEl coste de este hechizo se reduce en <resolved>1</resolved> de maná por cada <resolved>3</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Enloquecer magistral\". Esta versión del hechizo afecta a todas las criaturas adyacentes al objetivo.\nEl coste de este hechizo se reduce en <style=Positive_effect><resolved>1</resolved></style> de maná por cada <resolved>3</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5627,7 +5808,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Suelo lánguido",
-    "specializationDescription": "Comienza con el hechizo \"Red magistral\". Esta versión del hechizo afecta a todos los enemigos.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Red magistral\". Esta versión del hechizo afecta a todos los enemigos.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5700,7 +5881,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Legión de no muertos",
-    "specializationDescription": "Tiene +<resolved>5</resolved> % de poder de nigromancia, y un <resolved>2</resolved> % adicional por cada <resolved>5</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Tiene <style=Positive_effect>+<resolved>5</resolved> %</style> de poder de nigromancia, y un <style=Positive_effect><resolved>2</resolved> %</style> adicional por cada <resolved>5</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5762,7 +5943,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Alquimista",
-    "specializationDescription": "Produce <resolved>1</resolved> de mercurio al día, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <resolved>100</resolved> % la cantidad de mercurio que se encuentra en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>1</resolved></style> de mercurio al día, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>100</resolved> %</style> la cantidad de mercurio que se encuentra en el mapa.",
     "startingArmy": [
       {
         "unitId": "skeleton",
@@ -5809,8 +5990,169 @@
         "isMasterful": false
       }
     ],
-    "description": "Zam era un alquimista solitario, entregado a su oficio. Ni siquiera el amor de una doncella vampira, que antaño anhelaba su amor, logró conmoverlo. La rechazó con indiferencia y volvió a sus experimentos.\nAhora, al servicio de la Cofradía de Nigromantes, Zam trabaja incansablemente en un laboratorio silencioso, sin distracciones ni necesidades mortales. Para él, la muerte viviente no es una maldición: es la soledad perfecta que siempre buscó, sellada en un mundo de pociones y silencio ininterrumpido.",
+    "description": "Zam era un alquimista solitario, entregado a su oficio. Ni siquiera el amor de una doncella vampira, que antaño anhelaba su corazón, logró conmoverlo. La rechazó con indiferencia y volvió a sus experimentos.\nAhora, al servicio de la Cofradía de Nigromantes, Zam trabaja incansablemente en un laboratorio silencioso, sin distracciones ni necesidades mortales. Para él, la muerte viviente no es una maldición: es la soledad perfecta que siempre buscó, sellada en un mundo de pociones y silencio ininterrumpido.",
     "motto": "Ante todo, alquimista. Vampiro… en un lejano segundo lugar.",
+    "statLabels": {
+      "startingArmy": "Ejército inicial",
+      "startingSkills": "Habilidades iniciales",
+      "startingSpells": "Hechizos iniciales",
+      "biography": "Descripción",
+      "motto": "Lema"
+    }
+  },
+  {
+    "id": "dead_city_hero_unfrozen_iron_master",
+    "name": "El Doncel de Hierro",
+    "faction": "unfrozen",
+    "factionDisplay": "Cisma",
+    "classType": "might",
+    "classDisplay": "Juramentado",
+    "iconPath": "icons/hero_large_portraits/hero_unfrozen_6_iron_master_large",
+    "classIcon": "icons/hero_classes/might_unfrozen_icon",
+    "specializationIcon": "icons/hero_specializations/unfrozen_hero_6_specialization_icon",
+    "factionIcon": "icons/fractions/unfrozen_icon",
+    "attack": "6",
+    "defence": "4",
+    "spellPower": "4",
+    "knowledge": "5",
+    "specializationName": "Atadura de cadenas",
+    "specializationDescription": "El crecimiento de cóncubos en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los cóncubos obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los cóncubos enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "startingArmy": [
+      {
+        "unitId": "succubus",
+        "unitName": "Cóncubo",
+        "countInterval": "4 - 4",
+        "icon": "icons/units/hex_portraits/succubus"
+      },
+      {
+        "unitId": "succubus_upg",
+        "unitName": "Señora de las cadenas",
+        "countInterval": "2 - 2",
+        "icon": "icons/units/hex_portraits/succubus_upg"
+      },
+      {
+        "unitId": "succubus_upg_alt",
+        "unitName": "Embrujadora",
+        "countInterval": "2 - 2",
+        "icon": "icons/units/hex_portraits/succubus_upg_alt"
+      }
+    ],
+    "startingSkills": [
+      {
+        "skillId": "skill_faction_unfrozen",
+        "skillName": "Comunión abisal básica",
+        "icon": "icons/hero_skills/skill_faction_unfrozen"
+      },
+      {
+        "skillId": "skill_mastery",
+        "skillName": "Sabiduría básica",
+        "icon": "icons/hero_skills/skill_mastery"
+      },
+      {
+        "skillId": "skill_assault",
+        "skillName": "Ofensiva básica",
+        "icon": "icons/hero_skills/skill_assault"
+      },
+      {
+        "skillId": "skill_assault",
+        "skillName": "Ofensiva básica",
+        "icon": "icons/hero_skills/skill_assault"
+      },
+      {
+        "skillId": "skill_magic_day",
+        "skillName": "Magia de luz solar básica",
+        "icon": "icons/hero_skills/skill_magic_day"
+      }
+    ],
+    "startingSpells": [
+      {
+        "spellId": "night_10_magic_silence",
+        "spellName": "Silencio",
+        "icon": "icons/hero_magics/night_10_magic_silence",
+        "isMasterful": false
+      },
+      {
+        "spellId": "neutral_magic_town_portal",
+        "spellName": "Portal de ciudad",
+        "icon": "icons/hero_magics/neutral_magic_town_portal",
+        "isMasterful": false
+      }
+    ],
+    "description": null,
+    "motto": null,
+    "statLabels": {
+      "startingArmy": "Ejército inicial",
+      "startingSkills": "Habilidades iniciales",
+      "startingSpells": "Hechizos iniciales",
+      "biography": "Descripción",
+      "motto": "Lema"
+    }
+  },
+  {
+    "id": "dead_city_hero_unfrozen_keiri",
+    "name": "Hermana Keiri",
+    "faction": "unfrozen",
+    "factionDisplay": "Cisma",
+    "classType": "magic",
+    "classDisplay": "Portavoz de la Grieta",
+    "iconPath": "icons/hero_large_portraits/hero_unfrozen_17_sister_keiri_large",
+    "classIcon": "icons/hero_classes/magic_unfrozen_icon",
+    "specializationIcon": "icons/hero_specializations/unfrozen_hero_17_specialization_icon",
+    "factionIcon": "icons/fractions/unfrozen_icon",
+    "attack": "3",
+    "defence": "3",
+    "spellPower": "5",
+    "knowledge": "4",
+    "specializationName": "Máscara de la luna",
+    "specializationDescription": "Comienza con el hechizo \"Agarre umbral magistral\". Esta versión del hechizo también afecta a las criaturas enemigas adyacentes al objetivo.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "startingArmy": [
+      {
+        "unitId": "lesser_eldritch",
+        "unitName": "Ra'shoth",
+        "countInterval": "30 - 35",
+        "icon": "icons/units/hex_portraits/lesser_eldritch"
+      },
+      {
+        "unitId": "unfrozen_cultist",
+        "unitName": "Cultor",
+        "countInterval": "16 - 19",
+        "icon": "icons/units/hex_portraits/unfrozen_cultist"
+      },
+      {
+        "unitId": "frostworm_rider",
+        "unitName": "Jinete de aga'shoth",
+        "countInterval": "5 - 7",
+        "icon": "icons/units/hex_portraits/frostworm_rider"
+      }
+    ],
+    "startingSkills": [
+      {
+        "skillId": "skill_faction_unfrozen",
+        "skillName": "Comunión abisal básica",
+        "icon": "icons/hero_skills/skill_faction_unfrozen"
+      },
+      {
+        "skillId": "skill_magic_night",
+        "skillName": "Magia de nochesombra básica",
+        "icon": "icons/hero_skills/skill_magic_night"
+      }
+    ],
+    "startingSpells": [
+      {
+        "spellId": "night_6_magic_deaths_grip_special",
+        "spellName": "Agarre umbral magistral",
+        "icon": "icons/hero_magics/night_6_magic_deaths_grip",
+        "isMasterful": true
+      },
+      {
+        "spellId": "neutral_magic_town_portal",
+        "spellName": "Portal de ciudad",
+        "icon": "icons/hero_magics/neutral_magic_town_portal",
+        "isMasterful": false
+      }
+    ],
+    "description": null,
+    "motto": null,
     "statLabels": {
       "startingArmy": "Ejército inicial",
       "startingSkills": "Habilidades iniciales",
@@ -5835,7 +6177,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Caminante",
-    "specializationDescription": "Tiene +<resolved>5</resolved> % de puntos de movimiento por cada <resolved>8</resolved> nivel(es) de héroe. Se mueve de forma mucho más eficiente en los caminos.",
+    "specializationDescription": "Tiene <style=Positive_effect>+<resolved>5</resolved> %</style> de puntos de movimiento por cada <resolved>8</resolved> nivel(es) de héroe. Se mueve de forma mucho más eficiente en los caminos.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -5902,7 +6244,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Combatiente",
-    "specializationDescription": "Las criaturas de su ejército infligen +<resolved>10</resolved> % de daño de ataque básico, más otro <resolved>1</resolved> % por cada <resolved>4</resolved> nivel(es) de héroe. Además, infligen +<resolved>1</resolved> % de daño cuerpo a cuerpo por cada <resolved>4</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Las criaturas de su ejército infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> de daño de ataque básico, más otro <style=Positive_effect><resolved>1</resolved> % [icon:PDMG]</style> por cada <resolved>4</resolved> nivel(es) de héroe. Además, infligen <style=Positive_effect>+<resolved>1</resolved> % [icon:PDMG]</style> de daño cuerpo a cuerpo por cada <resolved>4</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -5969,7 +6311,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Corazón de hielo",
-    "specializationDescription": "Las criaturas de su ejército reciben -<resolved>10</resolved> % de daño de ataque básico y un -<resolved>1</resolved> % adicional por cada <resolved>4</resolved> nivel(es) de héroe. Además, por cada <resolved>4</resolved> niveles de héroe, las criaturas del ejército reciben -<resolved>1</resolved> % de daño de ataques cuerpo a cuerpo.",
+    "specializationDescription": "Las criaturas de su ejército reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño de ataque básico y un <style=Positive_effect>-<resolved>1</resolved> % [icon:PDMG]</style> adicional por cada <resolved>4</resolved> nivel(es) de héroe. Además, por cada <resolved>4</resolved> niveles de héroe, las criaturas del ejército reciben <style=Positive_effect>-<resolved>1</resolved> % [icon:PDMG]</style> de daño de ataques cuerpo a cuerpo.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6036,7 +6378,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Invocación inferior",
-    "specializationDescription": "El crecimiento de ra'shoth en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los ra'shoth obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los ra'shoth enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de ra'shoth en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los ra'shoth obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los ra'shoth enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6103,7 +6445,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Enviado de la Grieta",
-    "specializationDescription": "El crecimiento de shoth majestuosos en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los shoth majestuosos obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los shoth majestuosos enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de shoth majestuosos en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los shoth majestuosos obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los shoth majestuosos enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6170,7 +6512,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Dilatación estelar",
-    "specializationDescription": "Su golpe heroico inflige +<resolved>10</resolved> de daño, y <resolved>5</resolved> más por cada <resolved>6</resolved> nivel(es) de héroe. Además, reduce la velocidad del objetivo en <resolved>1</resolved> hasta el final de la batalla. Este efecto se puede acumular.",
+    "specializationDescription": "Su golpe heroico inflige <style=Positive_effect>+<resolved>10</resolved> [icon:PDMG]</style> de daño, y <style=Positive_effect><resolved>5</resolved> [icon:PDMG]</style> más por cada <resolved>6</resolved> nivel(es) de héroe. Además, reduce la velocidad del objetivo en <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> hasta el final de la batalla. Este efecto se puede acumular.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6237,7 +6579,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Explorador",
-    "specializationDescription": "No tiene penalizaciones por terreno. También tiene +<resolved>1</resolved> de radio de visión, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe.",
+    "specializationDescription": "No tiene penalizaciones por terreno. También tiene <style=Positive_effect>+<resolved>1</resolved></style> de radio de visión, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6304,7 +6646,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Fortaleza mágica",
-    "specializationDescription": "Comienza con el hechizo \"Caparazón magistral\". Las criaturas con esta versión de Caparazón son inmunes a los efectos negativos y de disipación.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Caparazón magistral\". Las criaturas con esta versión de Caparazón son inmunes a los efectos negativos y de disipación.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6371,7 +6713,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Máscara de la luna",
-    "specializationDescription": "Comienza con el hechizo \"Agarre umbral magistral\". Esta versión del hechizo también afecta a las criaturas enemigas adyacentes al objetivo.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Comienza con el hechizo \"Agarre umbral magistral\". Esta versión del hechizo también afecta a las criaturas enemigas adyacentes al objetivo.\nAl lanzar este hechizo, el poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6438,7 +6780,7 @@
     "spellPower": "3",
     "knowledge": "2",
     "specializationName": "Verdadera creyente",
-    "specializationDescription": "Obtiene +<resolved>1</resolved> nivel(es) de comunión después de una victoria. +<resolved>1</resolved> nivel(es) de comunión máximo por cada <resolved>8</resolved> nivel(es) de héroe.",
+    "specializationDescription": "Obtiene <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) de comunión después de una victoria. <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) de comunión máximo por cada <resolved>8</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6500,7 +6842,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Tejedor de hechizos",
-    "specializationDescription": "Inflige +<resolved>15</resolved> % de daño con hechizos, más un <resolved>5</resolved> % adicional por cada <resolved>3</resolved> nivel(es) de héroe. El daño de los hechizos del héroe enemigo se reduce en la misma cantidad.",
+    "specializationDescription": "Inflige <style=Positive_effect>+<resolved>15</resolved> % [icon:PDMG]</style> de daño con hechizos, más un <style=Positive_effect><resolved>5</resolved> % [icon:PDMG]</style> adicional por cada <resolved>3</resolved> nivel(es) de héroe. El daño [icon:PDMG] de los hechizos del héroe enemigo se reduce en la misma cantidad.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6541,7 +6883,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Después de que los Alvar emergieran, las excavaciones subterráneas requerían un permiso especial. Mardit desafió esta ley, deshonró a su clan y todos se vieron obligados a pagarlo con sus cuernos. Su hermana menor desapareció, pero sus hijos reaccionaron de forma distinta.\nEl mayor, conocido por aquel entonces como Mardit, hijo de Mardit, renunció al nombre de su padre y a las tradiciones que lo vinculaban. Impulsado por la ira, dominó la magia del hielo, forjó unos cuernos de hielo negro y buscó la verdad tras la misión de su padre con un nuevo nombre: Cuerno Negro.",
+    "description": "Después de que los Alvar emergieran, las excavaciones subterráneas requerían un permiso especial. Mardit desafió esta ley, deshonró a su clan y todos se vieron obligados a pagarlo con sus cuernos. Su hija menor desapareció, pero sus hijos reaccionaron de forma distinta.\nEl mayor, conocido por aquel entonces como Mardit, hijo de Mardit, renunció al nombre de su padre y a las tradiciones que lo vinculaban. Impulsado por la ira, dominó la magia del hielo, forjó unos cuernos de hielo negro y buscó la verdad tras la misión de su padre con un nuevo nombre: Cuerno Negro.",
     "motto": "Con cuernos helados y una ira ardiente, se adentra donde otros temen pisar.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -6567,7 +6909,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Maestra de ajedrez",
-    "specializationDescription": "En la fase táctica, añade +<resolved>1</resolved> casilla(s) al alcance de colocación de criaturas y puede ver las posiciones de las formaciones neutrales. Las criaturas de su ejército obtienen <resolved>1</resolved> de iniciativa por cada <resolved>6</resolved> nivel(es) de héroe.",
+    "specializationDescription": "En la fase táctica, añade <style=Positive_effect>+<resolved>1</resolved></style> casilla(s) al alcance de colocación de criaturas y puede ver las posiciones de las formaciones neutrales. Las criaturas de su ejército obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa por cada <resolved>6</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6609,7 +6951,7 @@
       }
     ],
     "description": "Matastala no acepta por completo el Abismo; en cambio, busca el equilibrio; se alía con el Cisma no por su fe, sino para convertirse en una voz firme entre ellos.\nReconocida por su lógica e intelecto, sirve como consejera y mantiene una partida perpetua de ajedrez con Gleard, una rivalidad que agudiza ambas mentes. En medio del caos del Cisma, Matastala siempre encuentra una forma de divertirse.",
-    "motto": "La política no es más que una larga partida de ajedrez. Al menos, Gleard es un oponente convincente.",
+    "motto": "La política no es más que una larga partida de ajedrez. Al menos, Gleard es un oponente digno.",
     "statLabels": {
       "startingArmy": "Ejército inicial",
       "startingSkills": "Habilidades iniciales",
@@ -6634,7 +6976,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Canalla",
-    "specializationDescription": "El crecimiento de cultores en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los cultores obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los cultores enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de cultores en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los cultores obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los cultores enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "unfrozen_cultist",
@@ -6701,7 +7043,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Hermanos a sangre fría",
-    "specializationDescription": "El crecimiento de jinetes de aga'shoth en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los jinetes de aga'shoth obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los jinetes de aga'shoth enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de jinetes de aga'shoth en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los jinetes de aga'shoth obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los jinetes de aga'shoth enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "frostworm_rider",
@@ -6763,7 +7105,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Atadura de cadenas",
-    "specializationDescription": "El crecimiento de cóncubos en tus ciudades aumenta en <resolved>1</resolved>.\nBajo su mando, los cóncubos obtienen <resolved>1</resolved> de velocidad, <resolved>1</resolved> de iniciativa y un <resolved>20</resolved> % de PV. Su ataque y defensa aumentan en <resolved>1</resolved> por cada <resolved>5</resolved> niveles de héroe, y los cóncubos enemigos pierden una cantidad equivalente de ataque y defensa.",
+    "specializationDescription": "El crecimiento de cóncubos en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>.\nBajo su mando, los cóncubos obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad, <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y un <style=Positive_effect><resolved>20</resolved> % [icon:HP]</style> de PV. Su ataque [icon:ATK] y defensa [icon:DEF] aumentan en <style=Positive_effect><resolved>1</resolved></style> por cada <resolved>5</resolved> niveles de héroe, y los cóncubos enemigos pierden una cantidad equivalente de ataque y defensa.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6824,7 +7166,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Tejido primigenio",
-    "specializationDescription": "Recibe +<resolved>1</resolved> nivel(es) en todos los hechizos primigenios, y +<resolved>1</resolved> por cada <resolved>10</resolved> niveles de héroe. Lanzar hechizos primigenios no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos primigenios.",
+    "specializationDescription": "Recibe <style=Positive_effect>+<resolved>1</resolved></style> nivel(es) en todos los hechizos primigenios, y <style=Positive_effect>+<resolved>1</resolved></style> por cada <resolved>8</resolved> niveles de héroe. Lanzar hechizos primigenios no le impide utilizar otros hechizos de la misma escuela de magia. El héroe enemigo no puede lanzar hechizos primigenios.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6865,7 +7207,7 @@
         "isMasterful": false
       }
     ],
-    "description": "Wal'kha, antaño obsesionada con el Abismo, Wal'kha llegó al límite mediante rituales prohibidos hasta que los cambios casi la consumieron. Obligada a parar en este punto, se concentró en Hel'Ghat, la enigmática hechicera que partió del Mundo Subterráneo para forjar una fortaleza en los páramos helados.\nPara los demás, Hel'Ghat tan solo tolera a Wal'kha, pero su amistad es más profunda: cada una ve en la otra una fuerza incontrolable. Hel'Ghat es un muro inquebrantable y Wal'kha, implacable como siempre, se niega a ceder.",
+    "description": "Wal'kha, antaño obsesionada con el Abismo, llegó al límite mediante rituales prohibidos hasta que los cambios casi la consumieron. Obligada a parar en este punto, se concentró en Hel'Ghat, la enigmática hechicera que partió del Mundo Subterráneo para forjar una fortaleza en los páramos helados.\nPara los demás, Hel'Ghat tan solo tolera a Wal'kha, pero su amistad es más profunda: cada una ve en la otra una fuerza incontrolable. Hel'Ghat es un muro inquebrantable y Wal'kha, implacable como siempre, se niega a ceder.",
     "motto": "\"Hemos abierto la Grieta para divertirnos, ¿no es cierto?\".",
     "statLabels": {
       "startingArmy": "Ejército inicial",
@@ -6891,7 +7233,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Esencia siempre cambiante",
-    "specializationDescription": "El avatar invocado obtiene una barrera al comienzo de su turno que bloquea una instancia de daño.\nAl lanzar Invocar avatar, su poder de hechizo efectivo aumenta en <resolved>1</resolved> por cada <resolved>2</resolved> nivel(es) de héroe.",
+    "specializationDescription": "El avatar invocado obtiene una barrera al comienzo de su turno que bloquea una instancia de daño.\nAl lanzar Invocar avatar, su poder de hechizo efectivo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:SP]</style> por cada <resolved>2</resolved> nivel(es) de héroe.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",
@@ -6958,7 +7300,7 @@
     "spellPower": "1",
     "knowledge": "2",
     "specializationName": "Alquimista",
-    "specializationDescription": "Produce <resolved>1</resolved> de mercurio al día, y <resolved>1</resolved> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <resolved>100</resolved> % la cantidad de mercurio que se encuentra en el mapa.",
+    "specializationDescription": "Produce <style=Positive_effect><resolved>1</resolved></style> de mercurio al día, y <style=Positive_effect><resolved>1</resolved></style> más por cada <resolved>5</resolved> nivel(es) de héroe. Aumenta en <style=Positive_effect><resolved>100</resolved> %</style> la cantidad de mercurio que se encuentra en el mapa.",
     "startingArmy": [
       {
         "unitId": "lesser_eldritch",

@@ -11,17 +11,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>250</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>250</resolved></style> de oro al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>500</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Produce <resolved>750</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>750</resolved></style> de oro al día."
       }
     ],
     "statLabels": {
@@ -287,12 +287,12 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Los requisitos para desbloquear leyes de nivel superior se reducen en <resolved>2</resolved>."
+        "description": "Los requisitos para desbloquear leyes de nivel superior se reducen en <style=Positive_effect><resolved>2</resolved></style>."
       },
       {
         "level": 2,
         "cost": 1,
-        "description": "Los requisitos para desbloquear leyes de nivel superior se reducen en <resolved>4</resolved>."
+        "description": "Los requisitos para desbloquear leyes de nivel superior se reducen en <style=Positive_effect><resolved>4</resolved></style>."
       }
     ],
     "statLabels": {
@@ -558,7 +558,7 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Proporciona una asignación única de <resolved>2500</resolved> de oro, <resolved>5</resolved> de madera y <resolved>5</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>2500</resolved></style> de oro, <style=Positive_effect><resolved>5</resolved></style> de madera y <style=Positive_effect><resolved>5</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -824,12 +824,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Las criaturas amistosas de la Colmena obtienen <resolved>1</resolved> de ataque."
+        "description": "Las criaturas amistosas de la Colmena obtienen <style=Positive_effect><resolved>1</resolved> [icon:ATK]</style> de ataque."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Las criaturas amistosas de la Colmena obtienen <resolved>2</resolved> de ataque."
+        "description": "Las criaturas amistosas de la Colmena obtienen <style=Positive_effect><resolved>2</resolved> [icon:ATK]</style> de ataque."
       }
     ],
     "statLabels": {
@@ -1095,12 +1095,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Las criaturas amistosas de la Colmena obtienen <resolved>1</resolved> de defensa."
+        "description": "Las criaturas amistosas de la Colmena obtienen <style=Positive_effect><resolved>1</resolved> [icon:DEF]</style> de defensa."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Las criaturas amistosas de la Colmena obtienen <resolved>2</resolved> de defensa."
+        "description": "Las criaturas amistosas de la Colmena obtienen <style=Positive_effect><resolved>2</resolved> [icon:DEF]</style> de defensa."
       }
     ],
     "statLabels": {
@@ -1366,7 +1366,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Las larvas de fuego invocadas infligen +<resolved>50</resolved> % de daño al morir."
+        "description": "Las larvas de fuego invocadas infligen <style=Positive_effect>+<resolved>50</resolved> % [icon:PDMG]</style> de daño al morir."
       }
     ],
     "statLabels": {
@@ -1632,7 +1632,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Comienza cada batalla con +<resolved>1</resolved> carga(s) de concentración."
+        "description": "Comienza cada batalla con <style=Positive_effect>+<resolved>1</resolved></style> carga(s) de concentración."
       }
     ],
     "statLabels": {
@@ -2164,17 +2164,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Los hechizos de tus héroes de la Colmena cuestan -<resolved>1</resolved> de maná."
+        "description": "Los hechizos de tus héroes de la Colmena cuestan <style=Positive_effect>-<resolved>1</resolved></style> de maná."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Los hechizos de tus héroes de la Colmena cuestan -<resolved>2</resolved> de maná."
+        "description": "Los hechizos de tus héroes de la Colmena cuestan <style=Positive_effect>-<resolved>2</resolved></style> de maná."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Los hechizos de tus héroes de la Colmena cuestan -<resolved>3</resolved> de maná."
+        "description": "Los hechizos de tus héroes de la Colmena cuestan <style=Positive_effect>-<resolved>3</resolved></style> de maná."
       }
     ],
     "statLabels": {
@@ -2440,12 +2440,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de parásitos en tus ciudades aumenta en <resolved>4</resolved>. Su daño máximo aumenta en <resolved>1</resolved>."
+        "description": "El crecimiento de parásitos en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Su daño máximo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:DMG]</style>."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de parásitos en tus ciudades aumenta en <resolved>4</resolved>. Su daño máximo aumenta en <resolved>2</resolved>."
+        "description": "El crecimiento de parásitos en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Su daño máximo aumenta en <style=Positive_effect><resolved>2</resolved> [icon:DMG]</style>."
       }
     ],
     "statLabels": {
@@ -2711,12 +2711,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de langostas en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>1</resolved> de velocidad."
+        "description": "El crecimiento de langostas en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de langostas en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>2</resolved> de velocidad."
+        "description": "El crecimiento de langostas en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:SPD]</style> de velocidad."
       }
     ],
     "statLabels": {
@@ -2982,12 +2982,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de avispones en tus ciudades aumenta en <resolved>2</resolved>. Su daño mínimo aumenta en <resolved>2</resolved>."
+        "description": "El crecimiento de avispones en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Su daño mínimo aumenta en <style=Positive_effect><resolved>2</resolved> [icon:DMG]</style>."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de avispones en tus ciudades aumenta en <resolved>2</resolved>. Su daño mínimo aumenta en <resolved>4</resolved>."
+        "description": "El crecimiento de avispones en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Su daño mínimo aumenta en <style=Positive_effect><resolved>4</resolved> [icon:DMG]</style>."
       }
     ],
     "statLabels": {
@@ -3253,12 +3253,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>1</resolved> cristal(es) al día."
+        "description": "Produce <style=Positive_effect><resolved>1</resolved></style> cristal(es) al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>2</resolved> cristal(es) al día."
+        "description": "Produce <style=Positive_effect><resolved>2</resolved></style> cristal(es) al día."
       }
     ],
     "statLabels": {
@@ -3524,7 +3524,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Los hechizos primigenios de tus héroes obtienen <resolved>1</resolved> nivel(es)."
+        "description": "Los hechizos primigenios de tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es)."
       }
     ],
     "statLabels": {
@@ -3790,7 +3790,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Proporciona una asignación única de <resolved>5000</resolved> de oro, <resolved>10</resolved> de madera y <resolved>10</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>5000</resolved></style> de oro, <style=Positive_effect><resolved>10</resolved></style> de madera y <style=Positive_effect><resolved>10</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -4056,12 +4056,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de escorpiones en tus ciudades aumenta en <resolved>2</resolved>. La recarga de sus aptitudes se reduce en <resolved>1</resolved> ronda(s)."
+        "description": "El crecimiento de escorpiones en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. La recarga de sus aptitudes se reduce en <style=Positive_effect><resolved>1</resolved></style> ronda(s)."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de escorpiones en tus ciudades aumenta en <resolved>2</resolved>. La recarga de sus aptitudes se reduce en <resolved>2</resolved> ronda(s)."
+        "description": "El crecimiento de escorpiones en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. La recarga de sus aptitudes se reduce en <style=Positive_effect><resolved>2</resolved></style> ronda(s)."
       }
     ],
     "statLabels": {
@@ -4327,12 +4327,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de asoladores en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>1</resolved> de moral y <resolved>1</resolved> de suerte."
+        "description": "El crecimiento de asoladores en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:MOR]</style> de moral y <style=Positive_effect><resolved>1</resolved> [icon:LUCK]</style> de suerte."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de asoladores en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>2</resolved> de moral y <resolved>2</resolved> de suerte."
+        "description": "El crecimiento de asoladores en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:MOR]</style> de moral y <style=Positive_effect><resolved>2</resolved> [icon:LUCK]</style> de suerte."
       }
     ],
     "statLabels": {
@@ -4598,12 +4598,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de vermes en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>1</resolved> de iniciativa."
+        "description": "El crecimiento de vermes en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de vermes en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>2</resolved> de iniciativa."
+        "description": "El crecimiento de vermes en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:INIT]</style> de iniciativa."
       }
     ],
     "statLabels": {
@@ -5135,12 +5135,12 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Mejorar tus criaturas de la Colmena cuesta -<resolved>10</resolved>% de oro. Se descuenta la misma cantidad para reclutar criaturas mejoradas."
+        "description": "Mejorar tus criaturas de la Colmena cuesta <style=Positive_effect>-<resolved>10</resolved>%</style> de oro. Se descuenta la misma cantidad para reclutar criaturas mejoradas."
       },
       {
         "level": 2,
         "cost": 5,
-        "description": "Mejorar tus criaturas de la Colmena cuesta -<resolved>20</resolved>% de oro. Se descuenta la misma cantidad para reclutar criaturas mejoradas."
+        "description": "Mejorar tus criaturas de la Colmena cuesta <style=Positive_effect>-<resolved>20</resolved>%</style> de oro. Se descuenta la misma cantidad para reclutar criaturas mejoradas."
       }
     ],
     "statLabels": {
@@ -5672,17 +5672,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes de la Colmena infligen +<resolved>10</resolved>% de daño mágico."
+        "description": "Tus héroes de la Colmena infligen <style=Positive_effect>+<resolved>10</resolved>% [icon:MDMG]</style> de daño mágico."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus héroes de la Colmena infligen +<resolved>20</resolved>% de daño mágico."
+        "description": "Tus héroes de la Colmena infligen <style=Positive_effect>+<resolved>20</resolved>% [icon:MDMG]</style> de daño mágico."
       },
       {
         "level": 3,
         "cost": 3,
-        "description": "Tus héroes de la Colmena infligen +<resolved>30</resolved>% de daño mágico."
+        "description": "Tus héroes de la Colmena infligen <style=Positive_effect>+<resolved>30</resolved>% [icon:MDMG]</style> de daño mágico."
       }
     ],
     "statLabels": {
@@ -5948,12 +5948,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de reinas de la Colmena en tus ciudades aumenta en <resolved>1</resolved>. Infligen +<resolved>3</resolved> de daño, obtienen <resolved>3</resolved> de ataque y defensa y <resolved>1</resolved> de velocidad e iniciativa."
+        "description": "El crecimiento de reinas de la Colmena en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Infligen <style=Positive_effect>+<resolved>3</resolved> [icon:PDMG]</style> de daño, obtienen <style=Positive_effect><resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de reinas de la Colmena en tus ciudades aumenta en <resolved>1</resolved>. Infligen +<resolved>6</resolved> de daño, obtienen <resolved>6</resolved> de ataque y defensa y <resolved>1</resolved> de velocidad e iniciativa."
+        "description": "El crecimiento de reinas de la Colmena en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Infligen <style=Positive_effect>+<resolved>6</resolved> [icon:PDMG]</style> de daño, obtienen <style=Positive_effect><resolved>6</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       }
     ],
     "statLabels": {
@@ -6219,17 +6219,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Cuando luchas en una zona que <b>no</b> controlas, las criaturas amistosas obtienen <resolved>1</resolved> de ataque y defensa."
+        "description": "Cuando luchas en una zona que <b>no</b> controlas, las criaturas amistosas obtienen <style=Positive_effect><resolved>1</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Cuando luchas en una zona que <b>no</b> controlas, las criaturas amistosas obtienen <resolved>2</resolved> de ataque y defensa."
+        "description": "Cuando luchas en una zona que <b>no</b> controlas, las criaturas amistosas obtienen <style=Positive_effect><resolved>2</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Cuando luchas en una zona que <b>no</b> controlas, las criaturas amistosas obtienen <resolved>3</resolved> de ataque y defensa."
+        "description": "Cuando luchas en una zona que <b>no</b> controlas, las criaturas amistosas obtienen <style=Positive_effect><resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       }
     ],
     "statLabels": {
@@ -6761,12 +6761,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Las viviendas externas aumentan el crecimiento de las respectivas criaturas en las ciudades un <resolved>50</resolved> %."
+        "description": "Las viviendas externas aumentan el crecimiento de las respectivas criaturas en las ciudades un <style=Positive_effect><resolved>50</resolved> %</style>."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Las viviendas externas aumentan el crecimiento de las respectivas criaturas en las ciudades un <resolved>100</resolved> %."
+        "description": "Las viviendas externas aumentan el crecimiento de las respectivas criaturas en las ciudades un <style=Positive_effect><resolved>100</resolved> %</style>."
       }
     ],
     "statLabels": {
@@ -7032,7 +7032,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Proporciona una asignación única de <resolved>7500</resolved> de oro, <resolved>15</resolved> de madera y <resolved>15</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>7500</resolved></style> de oro, <style=Positive_effect><resolved>15</resolved></style> de madera y <style=Positive_effect><resolved>15</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -7298,12 +7298,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Las criaturas amistosas infligen +<resolved>1</resolved> de daño."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>1</resolved> [icon:PDMG]</style> de daño."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Las criaturas amistosas infligen +<resolved>2</resolved> de daño."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>2</resolved> [icon:PDMG]</style> de daño."
       }
     ],
     "statLabels": {
@@ -7569,17 +7569,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas amistosas aumenta un <resolved>1</resolved> % por cada punto de su moral o suerte, respectivamente."
+        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas amistosas aumenta un <style=Positive_effect><resolved>1</resolved> %</style> por cada punto de su moral [icon:MOR] o suerte [icon:LUCK], respectivamente."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas amistosas aumenta un <resolved>2</resolved> % por cada punto de su moral o suerte, respectivamente."
+        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas amistosas aumenta un <style=Positive_effect><resolved>2</resolved> %</style> por cada punto de su moral [icon:MOR] o suerte [icon:LUCK], respectivamente."
       },
       {
         "level": 3,
         "cost": 3,
-        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas amistosas aumenta un <resolved>3</resolved> % por cada punto de su moral o suerte, respectivamente."
+        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas amistosas aumenta un <style=Positive_effect><resolved>3</resolved> %</style> por cada punto de su moral [icon:MOR] o suerte [icon:LUCK], respectivamente."
       }
     ],
     "statLabels": {
@@ -8111,12 +8111,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>250</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>250</resolved></style> de oro al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>500</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día."
       }
     ],
     "statLabels": {
@@ -8406,12 +8406,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes generan +<resolved>10</resolved> % puntos de ley."
+        "description": "Tus héroes generan <style=Positive_effect>+<resolved>10</resolved> %</style> puntos de ley."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus héroes generan +<resolved>20</resolved> % puntos de ley."
+        "description": "Tus héroes generan <style=Positive_effect>+<resolved>20</resolved> %</style> puntos de ley."
       }
     ],
     "statLabels": {
@@ -8701,7 +8701,7 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Proporciona una asignación única de <resolved>2500</resolved> de oro, <resolved>5</resolved> de madera y <resolved>5</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>2500</resolved></style> de oro, <style=Positive_effect><resolved>5</resolved></style> de madera y <style=Positive_effect><resolved>5</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -8991,12 +8991,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus trogloditas infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Su daño mínimo aumenta en <resolved>1</resolved>."
+        "description": "Tus trogloditas infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Su daño mínimo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:DMG]</style>."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus trogloditas infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Su daño mínimo aumenta en <resolved>2</resolved>."
+        "description": "Tus trogloditas infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Su daño mínimo aumenta en <style=Positive_effect><resolved>2</resolved> [icon:DMG]</style>."
       }
     ],
     "statLabels": {
@@ -9286,17 +9286,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas reciben -<resolved>5</resolved>% de daño mágico."
+        "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>5</resolved>% [icon:MDMG]</style> de daño mágico."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Las criaturas amistosas reciben -<resolved>10</resolved>% de daño mágico."
+        "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>10</resolved>% [icon:MDMG]</style> de daño mágico."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Las criaturas amistosas reciben -<resolved>15</resolved>% de daño mágico."
+        "description": "Las criaturas amistosas reciben <style=Positive_effect>-<resolved>15</resolved>% [icon:MDMG]</style> de daño mágico."
       }
     ],
     "statLabels": {
@@ -9586,7 +9586,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "El crecimiento de criaturas de rango 1 en tus ciudades aumenta en <resolved>4</resolved>."
+        "description": "El crecimiento de criaturas de rango 1 en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>."
       }
     ],
     "statLabels": {
@@ -9876,12 +9876,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "La construcción de tus edificios cuesta -<resolved>20</resolved> % de mineral."
+        "description": "La construcción de tus edificios cuesta <style=Positive_effect>-<resolved>20</resolved> %</style> de mineral."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "La construcción de tus edificios cuesta -<resolved>40</resolved> % de mineral."
+        "description": "La construcción de tus edificios cuesta <style=Positive_effect>-<resolved>40</resolved> %</style> de mineral."
       }
     ],
     "statLabels": {
@@ -10171,12 +10171,12 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Tus héroes obtienen <resolved>10</resolved> puntos de movimiento."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>10</resolved></style> puntos de movimiento."
       },
       {
         "level": 2,
         "cost": 5,
-        "description": "Tus héroes obtienen <resolved>20</resolved> puntos de movimiento."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>20</resolved></style> puntos de movimiento."
       }
     ],
     "statLabels": {
@@ -10466,7 +10466,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Proporciona una asignación única de <resolved>75</resolved> de polvo alquímico cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>75</resolved></style> de polvo alquímico cuando se promulga."
       }
     ],
     "statLabels": {
@@ -10756,12 +10756,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus infiltrados infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Su daño máximo aumenta en <resolved>1</resolved>."
+        "description": "Tus infiltrados infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Su daño máximo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:DMG]</style>."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus infiltrados infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Su daño máximo aumenta en <resolved>2</resolved>."
+        "description": "Tus infiltrados infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Su daño máximo aumenta en <style=Positive_effect><resolved>2</resolved> [icon:DMG]</style>."
       }
     ],
     "statLabels": {
@@ -11051,12 +11051,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus bailarinas de ónice infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>1</resolved> de suerte y moral."
+        "description": "Tus bailarinas de ónice infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>1</resolved></style> de suerte [icon:LUCK] y moral [icon:MOR]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus bailarinas de ónice infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>2</resolved> de suerte y moral."
+        "description": "Tus bailarinas de ónice infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>2</resolved></style> de suerte [icon:LUCK] y moral [icon:MOR]."
       }
     ],
     "statLabels": {
@@ -11346,7 +11346,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "El crecimiento de criaturas de rango 2 en tus ciudades aumenta en <resolved>4</resolved>."
+        "description": "El crecimiento de criaturas de rango 2 en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>."
       }
     ],
     "statLabels": {
@@ -11636,7 +11636,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "El crecimiento de criaturas de rango 3 en tus ciudades aumenta en <resolved>2</resolved>."
+        "description": "El crecimiento de criaturas de rango 3 en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>."
       }
     ],
     "statLabels": {
@@ -11926,12 +11926,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>1</resolved> gema(s) al día."
+        "description": "Produce <style=Positive_effect><resolved>1</resolved></style> gema(s) al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>2</resolved> gema(s) al día."
+        "description": "Produce <style=Positive_effect><resolved>2</resolved></style> gema(s) al día."
       }
     ],
     "statLabels": {
@@ -12221,17 +12221,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Todos los edificios y estructuras externos bajo tu control obtienen +<resolved>2</resolved> de radio de visión."
+        "description": "Todos los edificios y estructuras externos bajo tu control obtienen <style=Positive_effect>+<resolved>2</resolved></style> de radio de visión."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Todos los edificios y estructuras externos bajo tu control obtienen +<resolved>4</resolved> de radio de visión."
+        "description": "Todos los edificios y estructuras externos bajo tu control obtienen <style=Positive_effect>+<resolved>4</resolved></style> de radio de visión."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Todos los edificios y estructuras externos bajo tu control obtienen +<resolved>6</resolved> de radio de visión."
+        "description": "Todos los edificios y estructuras externos bajo tu control obtienen <style=Positive_effect>+<resolved>6</resolved></style> de radio de visión."
       }
     ],
     "statLabels": {
@@ -12521,12 +12521,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El poder de persuasión de tus héroes en Diplomacia aumenta un <resolved>10</resolved> %."
+        "description": "El poder de persuasión de tus héroes en Diplomacia aumenta un <style=Positive_effect><resolved>10</resolved> %</style>."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "El poder de persuasión de tus héroes en Diplomacia aumenta un <resolved>20</resolved> %."
+        "description": "El poder de persuasión de tus héroes en Diplomacia aumenta un <style=Positive_effect><resolved>20</resolved> %</style>."
       }
     ],
     "statLabels": {
@@ -12816,7 +12816,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Proporciona una asignación única de <resolved>5000</resolved> de oro, <resolved>10</resolved> de madera y <resolved>10</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>5000</resolved></style> de oro, <style=Positive_effect><resolved>10</resolved></style> de madera y <style=Positive_effect><resolved>10</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -13106,12 +13106,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus minotauros infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>2</resolved> de ataque y defensa y <resolved>1</resolved> de velocidad e iniciativa."
+        "description": "Tus minotauros infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>2</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus minotauros infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>4</resolved> de ataque y defensa y <resolved>1</resolved> de velocidad e iniciativa."
+        "description": "Tus minotauros infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>4</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       }
     ],
     "statLabels": {
@@ -13401,12 +13401,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus medusas infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>1</resolved> de iniciativa y <resolved>4</resolved> de ataque."
+        "description": "Tus medusas infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>4</resolved> [icon:ATK]</style> de ataque."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus medusas infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>2</resolved> de iniciativa y <resolved>8</resolved> de ataque."
+        "description": "Tus medusas infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:INIT]</style> de iniciativa y <style=Positive_effect><resolved>8</resolved> [icon:ATK]</style> de ataque."
       }
     ],
     "statLabels": {
@@ -13696,7 +13696,7 @@
       {
         "level": 1,
         "cost": 6,
-        "description": "Todas las criaturas enemigas pierden <resolved>1</resolved> de iniciativa."
+        "description": "Todas las criaturas enemigas pierden <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa."
       }
     ],
     "statLabels": {
@@ -13986,7 +13986,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "El crecimiento de criaturas de rango 4 en tus ciudades aumenta en <resolved>2</resolved>."
+        "description": "El crecimiento de criaturas de rango 4 en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>."
       }
     ],
     "statLabels": {
@@ -14276,12 +14276,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Tus héroes obtienen <resolved>1</resolved> de ataque, defensa y poder de hechizo."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> de ataque [icon:ATK], defensa [icon:DEF] y poder de hechizo [icon:SP]."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de ataque, defensa y poder de hechizo."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved></style> de ataque [icon:ATK], defensa [icon:DEF] y poder de hechizo [icon:SP]."
       }
     ],
     "statLabels": {
@@ -14861,7 +14861,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Proporciona una asignación única de <resolved>150</resolved> de polvo alquímico cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>150</resolved></style> de polvo alquímico cuando se promulga."
       }
     ],
     "statLabels": {
@@ -15151,12 +15151,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus hidras infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>1</resolved> de velocidad y <resolved>4</resolved> de defensa."
+        "description": "Tus hidras infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad y <style=Positive_effect><resolved>4</resolved> [icon:DEF]</style> de defensa."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus hidras infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>2</resolved> de velocidad y <resolved>8</resolved> de defensa."
+        "description": "Tus hidras infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:SPD]</style> de velocidad y <style=Positive_effect><resolved>8</resolved> [icon:DEF]</style> de defensa."
       }
     ],
     "statLabels": {
@@ -15446,7 +15446,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "El crecimiento de criaturas de rango 5 en tus ciudades aumenta en <resolved>1</resolved>."
+        "description": "El crecimiento de criaturas de rango 5 en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>."
       }
     ],
     "statLabels": {
@@ -15736,7 +15736,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "El crecimiento de criaturas de rango 6 en tus ciudades aumenta en <resolved>1</resolved>."
+        "description": "El crecimiento de criaturas de rango 6 en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>."
       }
     ],
     "statLabels": {
@@ -16026,12 +16026,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Los hechizos de tus héroes obtienen <resolved>1</resolved> nivel(es)."
+        "description": "Los hechizos de tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es)."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Los hechizos de tus héroes obtienen <resolved>2</resolved> nivel(es)."
+        "description": "Los hechizos de tus héroes obtienen <style=Positive_effect><resolved>2</resolved></style> nivel(es)."
       }
     ],
     "statLabels": {
@@ -16321,7 +16321,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tu límite de cargas de concentración aumenta en <resolved>1</resolved>."
+        "description": "Tu límite de cargas de concentración aumenta en <style=Positive_effect><resolved>1</resolved></style>."
       }
     ],
     "statLabels": {
@@ -16611,7 +16611,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Proporciona una asignación única de <resolved>7500</resolved> de oro, <resolved>15</resolved> de madera y <resolved>15</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>7500</resolved></style> de oro, <style=Positive_effect><resolved>15</resolved></style> de madera y <style=Positive_effect><resolved>15</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -16901,12 +16901,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus dragones de cueva infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>4</resolved> de ataque y defensa y <resolved>1</resolved> de velocidad e iniciativa."
+        "description": "Tus dragones de cueva infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>4</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus dragones de cueva infligen <resolved>1.5</resolved> veces más daño al usar su estilo de lucha. Obtienen <resolved>8</resolved> de ataque y defensa y <resolved>2</resolved> de velocidad e iniciativa."
+        "description": "Tus dragones de cueva infligen <style=Positive_effect><resolved>1.5</resolved></style> veces más daño [icon:PDMG] al usar su estilo de lucha. Obtienen <style=Positive_effect><resolved>8</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>2</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       }
     ],
     "statLabels": {
@@ -17196,7 +17196,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "El crecimiento de criaturas de rango 7 en tus ciudades aumenta en <resolved>1</resolved>."
+        "description": "El crecimiento de criaturas de rango 7 en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>."
       }
     ],
     "statLabels": {
@@ -17486,7 +17486,7 @@
       {
         "level": 1,
         "cost": 6,
-        "description": "Produce <resolved>500</resolved> puntos de astrología al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología al día."
       }
     ],
     "statLabels": {
@@ -17776,7 +17776,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus héroes obtienen +<resolved>15</resolved> de maná máximo."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>15</resolved></style> de maná máximo."
       }
     ],
     "statLabels": {
@@ -18066,12 +18066,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Produce <resolved>500</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Produce <resolved>1000</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día."
       }
     ],
     "statLabels": {
@@ -18343,7 +18343,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus héroes obtienen <resolved>1</resolved> de radio de visión."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> de radio de visión."
       }
     ],
     "statLabels": {
@@ -18615,7 +18615,7 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Proporciona una asignación única de <resolved>2500</resolved> de oro, <resolved>5</resolved> de madera y <resolved>5</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>2500</resolved></style> de oro, <style=Positive_effect><resolved>5</resolved></style> de madera y <style=Positive_effect><resolved>5</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -18887,12 +18887,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de espadachines en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>2</resolved> de defensa."
+        "description": "El crecimiento de espadachines en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:DEF]</style> de defensa."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de espadachines en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>4</resolved> de defensa."
+        "description": "El crecimiento de espadachines en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>4</resolved> [icon:DEF]</style> de defensa."
       }
     ],
     "statLabels": {
@@ -19164,12 +19164,12 @@
       {
         "level": 1,
         "cost": 0,
-        "description": "Todos los efectos positivos de las criaturas amistosas duran <resolved>1</resolved> ronda(s) adicional(es)."
+        "description": "Todos los efectos positivos de las criaturas amistosas duran <style=Positive_effect><resolved>1</resolved></style> ronda(s) adicional(es)."
       },
       {
         "level": 2,
         "cost": 0,
-        "description": "Todos los efectos positivos de las criaturas amistosas duran <resolved>2</resolved> ronda(s) adicional(es)."
+        "description": "Todos los efectos positivos de las criaturas amistosas duran <style=Positive_effect><resolved>2</resolved></style> ronda(s) adicional(es)."
       }
     ],
     "statLabels": {
@@ -19441,12 +19441,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de ataque."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved> [icon:ATK]</style> de ataque."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>4</resolved> de ataque."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>4</resolved> [icon:ATK]</style> de ataque."
       }
     ],
     "statLabels": {
@@ -19718,12 +19718,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de defensa."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved> [icon:DEF]</style> de defensa."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>4</resolved> de defensa."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>4</resolved> [icon:DEF]</style> de defensa."
       }
     ],
     "statLabels": {
@@ -19995,12 +19995,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de poder de hechizo."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved> [icon:SP]</style> de poder de hechizo."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>4</resolved> de poder de hechizo."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>4</resolved> [icon:SP]</style> de poder de hechizo."
       }
     ],
     "statLabels": {
@@ -20272,12 +20272,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de conocimiento."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved> [icon:KNW]</style> de conocimiento."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>4</resolved> de conocimiento."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>4</resolved> [icon:KNW]</style> de conocimiento."
       }
     ],
     "statLabels": {
@@ -20549,12 +20549,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de saeteros en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>3</resolved> de ataque."
+        "description": "El crecimiento de saeteros en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>3</resolved> [icon:ATK]</style> de ataque."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de saeteros en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>6</resolved> de ataque."
+        "description": "El crecimiento de saeteros en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>6</resolved> [icon:ATK]</style> de ataque."
       }
     ],
     "statLabels": {
@@ -20826,12 +20826,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de grifos en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>3</resolved> PV."
+        "description": "El crecimiento de grifos en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de grifos en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>6</resolved> PV."
+        "description": "El crecimiento de grifos en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>6</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       }
     ],
     "statLabels": {
@@ -21103,7 +21103,7 @@
       {
         "level": 1,
         "cost": 6,
-        "description": "Las criaturas amistosas obtienen <resolved>1</resolved> de iniciativa."
+        "description": "Las criaturas amistosas obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa."
       }
     ],
     "statLabels": {
@@ -21375,12 +21375,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Los contraataques de las criaturas amistosas infligen +<resolved>50</resolved> % de daño."
+        "description": "Los contraataques de las criaturas amistosas infligen <style=Positive_effect>+<resolved>50</resolved> % [icon:PDMG]</style> de daño."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Los contraataques de las criaturas amistosas infligen +<resolved>100</resolved> % de daño."
+        "description": "Los contraataques de las criaturas amistosas infligen <style=Positive_effect>+<resolved>100</resolved> % [icon:PDMG]</style> de daño."
       }
     ],
     "statLabels": {
@@ -21652,12 +21652,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>1</resolved> gema(s) al día."
+        "description": "Produce <style=Positive_effect><resolved>1</resolved></style> gema(s) al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>2</resolved> gema(s) al día."
+        "description": "Produce <style=Positive_effect><resolved>2</resolved></style> gema(s) al día."
       }
     ],
     "statLabels": {
@@ -21929,7 +21929,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Los hechizos de luz solar de tus héroes obtienen <resolved>1</resolved> nivel(es)."
+        "description": "Los hechizos de luz solar de tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es)."
       }
     ],
     "statLabels": {
@@ -22201,7 +22201,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Proporciona una asignación única de <resolved>5000</resolved> de oro, <resolved>10</resolved> de madera y <resolved>10</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>5000</resolved></style> de oro, <style=Positive_effect><resolved>10</resolved></style> de madera y <style=Positive_effect><resolved>10</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -22473,12 +22473,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de tejedoras de luz en tus ciudades aumenta en <resolved>2</resolved>. Infligen +<resolved>2</resolved> de daño."
+        "description": "El crecimiento de tejedoras de luz en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Infligen <style=Positive_effect>+<resolved>2</resolved> [icon:PDMG]</style> de daño."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de tejedoras de luz en tus ciudades aumenta en <resolved>2</resolved>. Infligen +<resolved>4</resolved> de daño."
+        "description": "El crecimiento de tejedoras de luz en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Infligen <style=Positive_effect>+<resolved>4</resolved> [icon:PDMG]</style> de daño."
       }
     ],
     "statLabels": {
@@ -22750,12 +22750,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Las criaturas amistosas infligen +<resolved>5</resolved> % y reciben -<resolved>5</resolved> % de daño cuerpo a cuerpo. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>5</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>5</resolved> % [icon:PDMG]</style> de daño cuerpo a cuerpo. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Las criaturas amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño cuerpo a cuerpo. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño cuerpo a cuerpo. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
       }
     ],
     "statLabels": {
@@ -23027,12 +23027,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Las criaturas amistosas infligen +<resolved>5</resolved> % y reciben -<resolved>5</resolved> % de daño de largo alcance y a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>5</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>5</resolved> % [icon:PDMG]</style> de daño de largo alcance y a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Las criaturas amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño de largo alcance y a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño de largo alcance y a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
       }
     ],
     "statLabels": {
@@ -23304,12 +23304,12 @@
       {
         "level": 1,
         "cost": 0,
-        "description": "Las criaturas amistosas infligen +<resolved>5</resolved> % y reciben -<resolved>5</resolved> % de daño a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>5</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>5</resolved> % [icon:PDMG]</style> de daño a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
       },
       {
         "level": 2,
         "cost": 0,
-        "description": "Las criaturas amistosas infligen +<resolved>10</resolved> % y reciben -<resolved>10</resolved> % de daño a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>10</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>-<resolved>10</resolved> % [icon:PDMG]</style> de daño a distancia. Las criaturas amistosas que no sean del Templo obtienen el doble de este efecto."
       }
     ],
     "statLabels": {
@@ -23581,17 +23581,17 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Tus fuentes de oro producen +<resolved>10</resolved> % de oro."
+        "description": "Tus fuentes de oro producen <style=Positive_effect>+<resolved>10</resolved> %</style> de oro."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus fuentes de oro producen +<resolved>15</resolved> % de oro."
+        "description": "Tus fuentes de oro producen <style=Positive_effect>+<resolved>15</resolved> %</style> de oro."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Tus fuentes de oro producen +<resolved>20</resolved> % de oro."
+        "description": "Tus fuentes de oro producen <style=Positive_effect>+<resolved>20</resolved> %</style> de oro."
       }
     ],
     "statLabels": {
@@ -23863,7 +23863,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>1</resolved> de moral."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>1</resolved> [icon:MOR]</style> de moral."
       }
     ],
     "statLabels": {
@@ -24135,12 +24135,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de caballerías en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>3</resolved> de ataque y defensa y <resolved>1</resolved> de velocidad."
+        "description": "El crecimiento de caballerías en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de caballerías en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>6</resolved> de ataque y defensa y <resolved>1</resolved> de velocidad."
+        "description": "El crecimiento de caballerías en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>6</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] y <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       }
     ],
     "statLabels": {
@@ -24412,12 +24412,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de inquisidores en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>15</resolved> PV y <resolved>1</resolved> de velocidad."
+        "description": "El crecimiento de inquisidores en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>15</resolved> [icon:HP]</style> PV y <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de inquisidores en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>30</resolved> PV y <resolved>1</resolved> de velocidad."
+        "description": "El crecimiento de inquisidores en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>30</resolved> [icon:HP]</style> PV y <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       }
     ],
     "statLabels": {
@@ -24689,12 +24689,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "La probabilidad de que la moral se active para las criaturas amistosas aumenta un <resolved>1</resolved> % por cada punto de su moral."
+        "description": "La probabilidad de que la moral se active para las criaturas amistosas aumenta un <style=Positive_effect><resolved>1</resolved> %</style> por cada punto de su moral."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "La probabilidad de que la moral se active para las criaturas amistosas aumenta un <resolved>2</resolved> % por cada punto de su moral."
+        "description": "La probabilidad de que la moral se active para las criaturas amistosas aumenta un <style=Positive_effect><resolved>2</resolved> %</style> por cada punto de su moral."
       }
     ],
     "statLabels": {
@@ -24966,17 +24966,17 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Las criaturas amistosas obtienen el <resolved>10</resolved> % del poder de hechizo y conocimiento de su héroe como ataque y defensa respectivamente."
+        "description": "Las criaturas amistosas obtienen el <style=Positive_effect><resolved>10</resolved> %</style> del poder de hechizo [icon:SP] y conocimiento [icon:KNW] de su héroe como ataque [icon:ATK] y defensa [icon:DEF] respectivamente."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Las criaturas amistosas obtienen el <resolved>15</resolved> % del poder de hechizo y conocimiento de su héroe como ataque y defensa respectivamente."
+        "description": "Las criaturas amistosas obtienen el <style=Positive_effect><resolved>15</resolved> %</style> del poder de hechizo [icon:SP] y conocimiento [icon:KNW] de su héroe como ataque [icon:ATK] y defensa [icon:DEF] respectivamente."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Las criaturas amistosas obtienen el <resolved>20</resolved> % del poder de hechizo y conocimiento de su héroe como ataque y defensa respectivamente."
+        "description": "Las criaturas amistosas obtienen el <style=Positive_effect><resolved>20</resolved> %</style> del poder de hechizo [icon:SP] y conocimiento [icon:KNW] de su héroe como ataque [icon:ATK] y defensa [icon:DEF] respectivamente."
       }
     ],
     "statLabels": {
@@ -25520,7 +25520,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Puedes construir +<resolved>1</resolved> edificio(s) al día."
+        "description": "Puedes construir <style=Positive_effect>+<resolved>1</resolved></style> edificio(s) al día."
       }
     ],
     "statLabels": {
@@ -25792,7 +25792,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Proporciona una asignación única de <resolved>7500</resolved> de oro, <resolved>15</resolved> de madera y <resolved>15</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>7500</resolved></style> de oro, <style=Positive_effect><resolved>15</resolved></style> de madera y <style=Positive_effect><resolved>15</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -26064,12 +26064,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de ángeles en tus ciudades aumenta en <resolved>1</resolved>. Ignoran un <resolved>10</resolved> % de la defensa del objetivo al atacar y un <resolved>10</resolved> % del ataque del enemigo al recibir un golpe."
+        "description": "El crecimiento de ángeles en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Ignoran un <style=Positive_effect><resolved>10</resolved> % [icon:DEF]</style> de la defensa del objetivo al atacar y un <style=Positive_effect><resolved>10</resolved> % [icon:ATK]</style> del ataque del enemigo al recibir un golpe."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de ángeles en tus ciudades aumenta en <resolved>1</resolved>. Ignoran un <resolved>20</resolved> % de la defensa del objetivo al atacar y un <resolved>20</resolved> % del ataque del enemigo al recibir un golpe."
+        "description": "El crecimiento de ángeles en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Ignoran un <style=Positive_effect><resolved>20</resolved> % [icon:DEF]</style> de la defensa del objetivo al atacar y un <style=Positive_effect><resolved>20</resolved> % [icon:ATK]</style> del ataque del enemigo al recibir un golpe."
       }
     ],
     "statLabels": {
@@ -26341,7 +26341,7 @@
       {
         "level": 1,
         "cost": 0,
-        "description": "Tus criaturas del Templo generan <resolved>1</resolved> punto(s) de concentración al comienzo de su turno."
+        "description": "Tus criaturas del Templo generan <style=Positive_effect><resolved>1</resolved></style> punto(s) de concentración al comienzo de su turno."
       }
     ],
     "statLabels": {
@@ -26885,12 +26885,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas infligen +<resolved>20</resolved> % de daño a las criaturas enemigas invocadas."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>20</resolved> % [icon:PDMG]</style> de daño a las criaturas enemigas invocadas."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Las criaturas amistosas infligen +<resolved>40</resolved> % de daño a las criaturas enemigas invocadas."
+        "description": "Las criaturas amistosas infligen <style=Positive_effect>+<resolved>40</resolved> % [icon:PDMG]</style> de daño a las criaturas enemigas invocadas."
       }
     ],
     "statLabels": {
@@ -27162,7 +27162,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>250</resolved> puntos de astrología al día."
+        "description": "Produce <style=Positive_effect><resolved>250</resolved></style> puntos de astrología al día."
       }
     ],
     "statLabels": {
@@ -27434,7 +27434,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Produce <resolved>500</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día."
       }
     ],
     "statLabels": {
@@ -27706,17 +27706,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus héroes obtienen <resolved>1</resolved> de conocimiento."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>1</resolved> [icon:KNW]</style> de conocimiento."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de conocimiento."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved> [icon:KNW]</style> de conocimiento."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Tus héroes obtienen <resolved>3</resolved> de conocimiento."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>3</resolved> [icon:KNW]</style> de conocimiento."
       }
     ],
     "statLabels": {
@@ -27988,7 +27988,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Tus héroes cuestan -<resolved>40</resolved>% de oro."
+        "description": "Tus héroes cuestan <style=Positive_effect>-<resolved>40</resolved>%</style> de oro."
       }
     ],
     "statLabels": {
@@ -28260,7 +28260,7 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Proporciona una asignación única de <resolved>2500</resolved> de oro, <resolved>5</resolved> de madera y <resolved>5</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>2500</resolved></style> de oro, <style=Positive_effect><resolved>5</resolved></style> de madera y <style=Positive_effect><resolved>5</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -28532,17 +28532,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de faunas en tus ciudades aumenta en <resolved>2</resolved>. Contraatacan dos veces: una antes del ataque enemigo y otra después."
+        "description": "El crecimiento de faunas en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Contraatacan dos veces: una antes del ataque enemigo y otra después."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de faunas en tus ciudades aumenta en <resolved>4</resolved>. Contraatacan dos veces: una antes del ataque enemigo y otra después."
+        "description": "El crecimiento de faunas en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Contraatacan dos veces: una antes del ataque enemigo y otra después."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "El crecimiento de faunas en tus ciudades aumenta en <resolved>6</resolved>. Contraatacan dos veces: una antes del ataque enemigo y otra después."
+        "description": "El crecimiento de faunas en tus ciudades aumenta en <style=Positive_effect><resolved>6</resolved></style>. Contraatacan dos veces: una antes del ataque enemigo y otra después."
       }
     ],
     "statLabels": {
@@ -28814,17 +28814,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de lupuciérnagas en tus ciudades aumenta en <resolved>2</resolved>. Siempre infligen el daño máximo."
+        "description": "El crecimiento de lupuciérnagas en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Siempre infligen el daño [icon:PDMG] máximo."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de lupuciérnagas en tus ciudades aumenta en <resolved>4</resolved>. Siempre infligen el daño máximo."
+        "description": "El crecimiento de lupuciérnagas en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Siempre infligen el daño [icon:PDMG] máximo."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "El crecimiento de lupuciérnagas en tus ciudades aumenta en <resolved>6</resolved>. Siempre infligen el daño máximo."
+        "description": "El crecimiento de lupuciérnagas en tus ciudades aumenta en <style=Positive_effect><resolved>6</resolved></style>. Siempre infligen el daño [icon:PDMG] máximo."
       }
     ],
     "statLabels": {
@@ -29096,12 +29096,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus héroes de Foresta obtienen <resolved>2</resolved> de radio de visión y <resolved>15</resolved> puntos de movimiento."
+        "description": "Tus héroes de Foresta obtienen <style=Positive_effect><resolved>2</resolved></style> de radio de visión y <style=Positive_effect><resolved>15</resolved></style> puntos de movimiento."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus héroes de Foresta obtienen <resolved>4</resolved> de radio de visión y <resolved>30</resolved> puntos de movimiento."
+        "description": "Tus héroes de Foresta obtienen <style=Positive_effect><resolved>4</resolved></style> de radio de visión y <style=Positive_effect><resolved>30</resolved></style> puntos de movimiento."
       }
     ],
     "statLabels": {
@@ -29373,12 +29373,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "La construcción de tus edificios cuesta -<resolved>20</resolved> % de madera."
+        "description": "La construcción de tus edificios cuesta <style=Positive_effect>-<resolved>20</resolved> %</style> de madera."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "La construcción de tus edificios cuesta -<resolved>40</resolved> % de madera."
+        "description": "La construcción de tus edificios cuesta <style=Positive_effect>-<resolved>40</resolved> %</style> de madera."
       }
     ],
     "statLabels": {
@@ -29922,17 +29922,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de íriyad de enredadera en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>5</resolved> PV."
+        "description": "El crecimiento de íriyad de enredadera en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>5</resolved> [icon:HP]</style> PV."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de íriyad de enredadera en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>10</resolved> PV."
+        "description": "El crecimiento de íriyad de enredadera en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>10</resolved> [icon:HP]</style> PV."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "El crecimiento de íriyad de enredadera en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>15</resolved> PV."
+        "description": "El crecimiento de íriyad de enredadera en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>15</resolved> [icon:HP]</style> PV."
       }
     ],
     "statLabels": {
@@ -30204,12 +30204,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas infligen un <resolved>25</resolved> % más de daño con los golpes de suerte."
+        "description": "Las criaturas amistosas infligen un <style=Positive_effect><resolved>25</resolved> % [icon:PDMG]</style> más de daño con los golpes de suerte."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Las criaturas amistosas infligen un <resolved>50</resolved> % más de daño con los golpes de suerte."
+        "description": "Las criaturas amistosas infligen un <style=Positive_effect><resolved>50</resolved> % [icon:PDMG]</style> más de daño con los golpes de suerte."
       }
     ],
     "statLabels": {
@@ -30481,7 +30481,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Todos los efectos negativos sobre criaturas amistosas duran <resolved>1</resolved> ronda(s) menos."
+        "description": "Todos los efectos negativos sobre criaturas amistosas duran <style=Positive_effect><resolved>1</resolved></style> ronda(s) menos."
       }
     ],
     "statLabels": {
@@ -30753,12 +30753,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>1</resolved> cristal(es) al día."
+        "description": "Produce <style=Positive_effect><resolved>1</resolved></style> cristal(es) al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>2</resolved> cristal(es) al día."
+        "description": "Produce <style=Positive_effect><resolved>2</resolved></style> cristal(es) al día."
       }
     ],
     "statLabels": {
@@ -31030,12 +31030,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Cada vez que mejoras una cofradía de magos en tus ciudades de Foresta, se desbloquean +<resolved>1</resolved> hechizo(s) en el Observatorio."
+        "description": "Cada vez que mejoras una cofradía de magos en tus ciudades de Foresta, se desbloquean <style=Positive_effect>+<resolved>1</resolved></style> hechizo(s) en el Observatorio."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Cada vez que mejoras una cofradía de magos en tus ciudades de Foresta, se desbloquean +<resolved>2</resolved> hechizo(s) en el Observatorio."
+        "description": "Cada vez que mejoras una cofradía de magos en tus ciudades de Foresta, se desbloquean <style=Positive_effect>+<resolved>2</resolved></style> hechizo(s) en el Observatorio."
       }
     ],
     "statLabels": {
@@ -31307,7 +31307,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Proporciona una asignación única de <resolved>5000</resolved> de oro, <resolved>10</resolved> de madera y <resolved>10</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>5000</resolved></style> de oro, <style=Positive_effect><resolved>10</resolved></style> de madera y <style=Positive_effect><resolved>10</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -31579,17 +31579,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de náyades en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>1</resolved> de velocidad e iniciativa."
+        "description": "El crecimiento de náyades en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de náyades en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>2</resolved> de velocidad e iniciativa."
+        "description": "El crecimiento de náyades en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "El crecimiento de náyades en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>3</resolved> de velocidad e iniciativa."
+        "description": "El crecimiento de náyades en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>3</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       }
     ],
     "statLabels": {
@@ -31861,17 +31861,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Cuando luchas en una zona que controlas, las criaturas amistosas obtienen <resolved>1</resolved> de ataque y defensa."
+        "description": "Cuando luchas en una zona que controlas, las criaturas amistosas obtienen <style=Positive_effect><resolved>1</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Cuando luchas en una zona que controlas, las criaturas amistosas obtienen <resolved>2</resolved> de ataque y defensa."
+        "description": "Cuando luchas en una zona que controlas, las criaturas amistosas obtienen <style=Positive_effect><resolved>2</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Cuando luchas en una zona que controlas, las criaturas amistosas obtienen <resolved>3</resolved> de ataque y defensa."
+        "description": "Cuando luchas en una zona que controlas, las criaturas amistosas obtienen <style=Positive_effect><resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       }
     ],
     "statLabels": {
@@ -32143,17 +32143,17 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Todos los hechizos temporales (pergaminos, artefactos, etc.) disponibles para tus héroes obtienen <resolved>1</resolved> nivel(es)."
+        "description": "Todos los hechizos temporales (pergaminos, artefactos, etc.) disponibles para tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es)."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Todos los hechizos temporales (pergaminos, artefactos, etc.) disponibles para tus héroes obtienen <resolved>2</resolved> nivel(es)."
+        "description": "Todos los hechizos temporales (pergaminos, artefactos, etc.) disponibles para tus héroes obtienen <style=Positive_effect><resolved>2</resolved></style> nivel(es)."
       },
       {
         "level": 3,
         "cost": 4,
-        "description": "Todos los hechizos temporales (pergaminos, artefactos, etc.) disponibles para tus héroes obtienen <resolved>3</resolved> nivel(es)."
+        "description": "Todos los hechizos temporales (pergaminos, artefactos, etc.) disponibles para tus héroes obtienen <style=Positive_effect><resolved>3</resolved></style> nivel(es)."
       }
     ],
     "statLabels": {
@@ -32425,7 +32425,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "En cada ronda de la batalla, genera <resolved>1</resolved> carga(s) de concentración."
+        "description": "En cada ronda de la batalla, genera <style=Positive_effect><resolved>1</resolved></style> carga(s) de concentración."
       }
     ],
     "statLabels": {
@@ -32697,12 +32697,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "El crecimiento de las criaturas de tus viviendas externas aumenta un +<resolved>100</resolved> %."
+        "description": "El crecimiento de las criaturas de tus viviendas externas aumenta un <style=Positive_effect>+<resolved>100</resolved> %</style>."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "El crecimiento de las criaturas de tus viviendas externas aumenta un +<resolved>200</resolved> %."
+        "description": "El crecimiento de las criaturas de tus viviendas externas aumenta un <style=Positive_effect>+<resolved>200</resolved> %</style>."
       }
     ],
     "statLabels": {
@@ -33246,17 +33246,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de herbomantes en tus ciudades aumenta en <resolved>1</resolved>. Usar sus aptitudes no hace que termine su turno."
+        "description": "El crecimiento de herbomantes en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Usar sus aptitudes no hace que termine su turno."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de herbomantes en tus ciudades aumenta en <resolved>2</resolved>. Usar sus aptitudes no hace que termine su turno."
+        "description": "El crecimiento de herbomantes en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Usar sus aptitudes no hace que termine su turno."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "El crecimiento de herbomantes en tus ciudades aumenta en <resolved>3</resolved>. Usar sus aptitudes no hace que termine su turno."
+        "description": "El crecimiento de herbomantes en tus ciudades aumenta en <style=Positive_effect><resolved>3</resolved></style>. Usar sus aptitudes no hace que termine su turno."
       }
     ],
     "statLabels": {
@@ -33528,17 +33528,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de qilin en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>3</resolved> de ataque y defensa."
+        "description": "El crecimiento de qilin en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de qilin en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>6</resolved> de ataque y defensa."
+        "description": "El crecimiento de qilin en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>6</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "El crecimiento de qilin en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>9</resolved> de ataque y defensa."
+        "description": "El crecimiento de qilin en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>9</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       }
     ],
     "statLabels": {
@@ -33810,17 +33810,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Ahora, las criaturas amistosas tienen +<resolved>1</resolved> % de probabilidad de asestar un golpe de suerte por cada punto de suerte."
+        "description": "Ahora, las criaturas amistosas tienen <style=Positive_effect>+<resolved>1</resolved> %</style> de probabilidad de asestar un golpe de suerte por cada punto de suerte."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Ahora, las criaturas amistosas tienen +<resolved>2</resolved> % de probabilidad de asestar un golpe de suerte por cada punto de suerte."
+        "description": "Ahora, las criaturas amistosas tienen <style=Positive_effect>+<resolved>2</resolved> %</style> de probabilidad de asestar un golpe de suerte por cada punto de suerte."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Ahora, las criaturas amistosas tienen +<resolved>3</resolved> % de probabilidad de asestar un golpe de suerte por cada punto de suerte."
+        "description": "Ahora, las criaturas amistosas tienen <style=Positive_effect>+<resolved>3</resolved> %</style> de probabilidad de asestar un golpe de suerte por cada punto de suerte."
       }
     ],
     "statLabels": {
@@ -34092,7 +34092,7 @@
       {
         "level": 1,
         "cost": 6,
-        "description": "Tu golpe heroico inflige +<resolved>20</resolved> de daño básico."
+        "description": "Tu golpe heroico inflige <style=Positive_effect>+<resolved>20</resolved> [icon:PDMG]</style> de daño básico."
       }
     ],
     "statLabels": {
@@ -34364,7 +34364,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Proporciona una asignación única de <resolved>7500</resolved> de oro, <resolved>15</resolved> de madera y <resolved>15</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>7500</resolved></style> de oro, <style=Positive_effect><resolved>15</resolved></style> de madera y <style=Positive_effect><resolved>15</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -34636,17 +34636,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de fénix en tus ciudades aumenta en <resolved>1</resolved>. Su daño máximo aumenta en <resolved>10</resolved>."
+        "description": "El crecimiento de fénix en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Su daño máximo aumenta en <style=Positive_effect><resolved>10</resolved> [icon:DMG]</style>."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de fénix en tus ciudades aumenta en <resolved>1</resolved>. Su daño máximo aumenta en <resolved>15</resolved>."
+        "description": "El crecimiento de fénix en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Su daño máximo aumenta en <style=Positive_effect><resolved>15</resolved> [icon:DMG]</style>."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "El crecimiento de fénix en tus ciudades aumenta en <resolved>1</resolved>. Su daño máximo aumenta en <resolved>20</resolved>."
+        "description": "El crecimiento de fénix en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Su daño máximo aumenta en <style=Positive_effect><resolved>20</resolved> [icon:DMG]</style>."
       }
     ],
     "statLabels": {
@@ -34918,7 +34918,7 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Tus faunas, lupuciérnagas y herbomantes obtienen <resolved>2</resolved> de velocidad e iniciativa."
+        "description": "Tus faunas, lupuciérnagas y herbomantes obtienen <style=Positive_effect><resolved>2</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       }
     ],
     "statLabels": {
@@ -35190,7 +35190,7 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Las aptitudes de tus íriyad de enredadera, náyades, qilin y fénix cuestan -<resolved>1</resolved> carga(s) de concentración."
+        "description": "Las aptitudes de tus íriyad de enredadera, náyades, qilin y fénix cuestan <style=Positive_effect>-<resolved>1</resolved></style> carga(s) de concentración."
       }
     ],
     "statLabels": {
@@ -35462,7 +35462,7 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Produce <resolved>250</resolved> puntos de astrología al día."
+        "description": "Produce <style=Positive_effect><resolved>250</resolved></style> puntos de astrología al día."
       }
     ],
     "statLabels": {
@@ -35734,7 +35734,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Las recargas de todos los hechizos de batalla de tus héroes se reducen en <resolved>1</resolved> ronda(s)."
+        "description": "Las recargas de todos los hechizos de batalla de tus héroes se reducen en <style=Positive_effect><resolved>1</resolved></style> ronda(s)."
       }
     ],
     "statLabels": {
@@ -36006,17 +36006,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>250</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>250</resolved></style> de oro al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>500</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Produce <resolved>750</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>750</resolved></style> de oro al día."
       }
     ],
     "statLabels": {
@@ -36294,7 +36294,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen +<resolved>500</resolved> al máximo de energía nigromántica."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>500</resolved></style> al máximo de energía nigromántica."
       }
     ],
     "statLabels": {
@@ -36572,7 +36572,7 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Proporciona una asignación única de <resolved>2500</resolved> de oro, <resolved>5</resolved> de madera y <resolved>5</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>2500</resolved></style> de oro, <style=Positive_effect><resolved>5</resolved></style> de madera y <style=Positive_effect><resolved>5</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -36850,12 +36850,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de esqueletos en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>2</resolved> de ataque y defensa."
+        "description": "El crecimiento de esqueletos en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de esqueletos en tus ciudades aumenta en <resolved>8</resolved>. Obtienen <resolved>2</resolved> de ataque y defensa."
+        "description": "El crecimiento de esqueletos en tus ciudades aumenta en <style=Positive_effect><resolved>8</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       }
     ],
     "statLabels": {
@@ -37133,12 +37133,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de apariciones en tus ciudades aumenta en <resolved>4</resolved>. Su daño mínimo aumenta en <resolved>1</resolved>."
+        "description": "El crecimiento de apariciones en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Su daño mínimo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:DMG]</style>."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de apariciones en tus ciudades aumenta en <resolved>8</resolved>. Su daño mínimo aumenta en <resolved>1</resolved>."
+        "description": "El crecimiento de apariciones en tus ciudades aumenta en <style=Positive_effect><resolved>8</resolved></style>. Su daño mínimo aumenta en <style=Positive_effect><resolved>1</resolved> [icon:DMG]</style>."
       }
     ],
     "statLabels": {
@@ -37416,17 +37416,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus héroes obtienen <resolved>1</resolved> de defensa."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>1</resolved> [icon:DEF]</style> de defensa."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de defensa."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved> [icon:DEF]</style> de defensa."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Tus héroes obtienen <resolved>3</resolved> de defensa."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>3</resolved> [icon:DEF]</style> de defensa."
       }
     ],
     "statLabels": {
@@ -37704,7 +37704,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen un <resolved>2.5</resolved> % de poder de nigromancia."
+        "description": "Tus héroes obtienen un <style=Positive_effect><resolved>2.5</resolved> %</style> de poder de nigromancia."
       }
     ],
     "statLabels": {
@@ -37982,17 +37982,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus ciudades generan +<resolved>10</resolved> % de puntos de ley."
+        "description": "Tus ciudades generan <style=Positive_effect>+<resolved>10</resolved> %</style> de puntos de ley."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus ciudades generan +<resolved>20</resolved> % de puntos de ley."
+        "description": "Tus ciudades generan <style=Positive_effect>+<resolved>20</resolved> %</style> de puntos de ley."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Tus ciudades generan +<resolved>30</resolved> % de puntos de ley."
+        "description": "Tus ciudades generan <style=Positive_effect>+<resolved>30</resolved> %</style> de puntos de ley."
       }
     ],
     "statLabels": {
@@ -38548,12 +38548,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de mascotas no muertas en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>2</resolved> de iniciativa."
+        "description": "El crecimiento de mascotas no muertas en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:INIT]</style> de iniciativa."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de mascotas no muertas en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>2</resolved> de iniciativa."
+        "description": "El crecimiento de mascotas no muertas en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved> [icon:INIT]</style> de iniciativa."
       }
     ],
     "statLabels": {
@@ -38831,12 +38831,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de ladrones de tumbas en tus ciudades aumenta en <resolved>2</resolved>. Invocan +<resolved>50</resolved> % de unidades."
+        "description": "El crecimiento de ladrones de tumbas en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Invocan <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de ladrones de tumbas en tus ciudades aumenta en <resolved>4</resolved>. Invocan +<resolved>50</resolved> % de unidades."
+        "description": "El crecimiento de ladrones de tumbas en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Invocan <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades."
       }
     ],
     "statLabels": {
@@ -39114,12 +39114,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>1</resolved> de suerte."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>1</resolved> [icon:LUCK]</style> de suerte."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus héroes obtienen <resolved>2</resolved> de suerte."
+        "description": "Tus héroes obtienen <style=Positive_effect><resolved>2</resolved> [icon:LUCK]</style> de suerte."
       }
     ],
     "statLabels": {
@@ -39397,12 +39397,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>1</resolved> de mercurio al día."
+        "description": "Produce <style=Positive_effect><resolved>1</resolved></style> de mercurio al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>2</resolved> de mercurio al día."
+        "description": "Produce <style=Positive_effect><resolved>2</resolved></style> de mercurio al día."
       }
     ],
     "statLabels": {
@@ -39680,17 +39680,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus mejoras de hechizos cuestan -<resolved>20</resolved>% de polvo alquímico."
+        "description": "Tus mejoras de hechizos cuestan <style=Positive_effect>-<resolved>20</resolved>%</style> de polvo alquímico."
       },
       {
         "level": 2,
         "cost": 1,
-        "description": "Tus mejoras de hechizos cuestan -<resolved>30</resolved>% de polvo alquímico."
+        "description": "Tus mejoras de hechizos cuestan <style=Positive_effect>-<resolved>30</resolved>%</style> de polvo alquímico."
       },
       {
         "level": 3,
         "cost": 1,
-        "description": "Tus mejoras de hechizos cuestan -<resolved>40</resolved>% de polvo alquímico."
+        "description": "Tus mejoras de hechizos cuestan <style=Positive_effect>-<resolved>40</resolved>%</style> de polvo alquímico."
       }
     ],
     "statLabels": {
@@ -39968,7 +39968,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Tus héroes obtienen +<resolved>500</resolved> al máximo de energía nigromántica."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>500</resolved></style> al máximo de energía nigromántica."
       }
     ],
     "statLabels": {
@@ -40246,7 +40246,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Proporciona una asignación única de <resolved>5000</resolved> de oro, <resolved>10</resolved> de madera y <resolved>10</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>5000</resolved></style> de oro, <style=Positive_effect><resolved>10</resolved></style> de madera y <style=Positive_effect><resolved>10</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -40524,7 +40524,7 @@
       {
         "level": 1,
         "cost": 6,
-        "description": "El vampirismo de las criaturas amistosas aumenta un <resolved>50</resolved> %."
+        "description": "El vampirismo de las criaturas amistosas aumenta un <style=Positive_effect><resolved>50</resolved> %</style>."
       }
     ],
     "statLabels": {
@@ -40802,12 +40802,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de liches en tus ciudades aumenta en <resolved>1</resolved>. Sus aptitudes curativas restauran un <resolved>50</resolved> % más de PV."
+        "description": "El crecimiento de liches en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Sus aptitudes curativas restauran un <style=Positive_effect><resolved>50</resolved> % [icon:HP]</style> más de PV."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de liches en tus ciudades aumenta en <resolved>2</resolved>. Sus aptitudes curativas restauran un <resolved>50</resolved> % más de PV."
+        "description": "El crecimiento de liches en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Sus aptitudes curativas restauran un <style=Positive_effect><resolved>50</resolved> % [icon:HP]</style> más de PV."
       }
     ],
     "statLabels": {
@@ -41085,12 +41085,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de caballeros del terror en tus ciudades aumenta en <resolved>1</resolved>. Su daño máximo aumenta en <resolved>6</resolved>."
+        "description": "El crecimiento de caballeros del terror en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Su daño máximo aumenta en <style=Positive_effect><resolved>6</resolved> [icon:DMG]</style>."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de caballeros del terror en tus ciudades aumenta en <resolved>2</resolved>. Su daño máximo aumenta en <resolved>6</resolved>."
+        "description": "El crecimiento de caballeros del terror en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Su daño máximo aumenta en <style=Positive_effect><resolved>6</resolved> [icon:DMG]</style>."
       }
     ],
     "statLabels": {
@@ -41646,7 +41646,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus héroes obtienen un <resolved>2.5</resolved> % de poder de nigromancia."
+        "description": "Tus héroes obtienen un <style=Positive_effect><resolved>2.5</resolved> %</style> de poder de nigromancia."
       }
     ],
     "statLabels": {
@@ -41924,17 +41924,17 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Tus criaturas de la Necrópolis cuestan -<resolved>10</resolved> % de oro."
+        "description": "Tus criaturas de la Necrópolis cuestan <style=Positive_effect>-<resolved>10</resolved> %</style> de oro."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus criaturas de la Necrópolis cuestan -<resolved>15</resolved> % de oro."
+        "description": "Tus criaturas de la Necrópolis cuestan <style=Positive_effect>-<resolved>15</resolved> %</style> de oro."
       },
       {
         "level": 3,
         "cost": 3,
-        "description": "Tus criaturas de la Necrópolis cuestan -<resolved>20</resolved> % de oro."
+        "description": "Tus criaturas de la Necrópolis cuestan <style=Positive_effect>-<resolved>20</resolved> %</style> de oro."
       }
     ],
     "statLabels": {
@@ -42212,12 +42212,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de vampiros en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>25</resolved> PV."
+        "description": "El crecimiento de vampiros en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>25</resolved> [icon:HP]</style> PV."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de vampiros en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>25</resolved> PV."
+        "description": "El crecimiento de vampiros en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>25</resolved> [icon:HP]</style> PV."
       }
     ],
     "statLabels": {
@@ -42495,7 +42495,7 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Las criaturas amistosas que luchan en su terreno nativo obtienen <resolved>1</resolved> de velocidad."
+        "description": "Las criaturas amistosas que luchan en su terreno nativo obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       }
     ],
     "statLabels": {
@@ -42773,17 +42773,17 @@
       {
         "level": 1,
         "cost": 0,
-        "description": "Las aptitudes de las criaturas amistosas invocan +<resolved>20</resolved> % de unidades."
+        "description": "Las aptitudes de las criaturas amistosas invocan <style=Positive_effect>+<resolved>20</resolved> %</style> de unidades."
       },
       {
         "level": 2,
         "cost": 0,
-        "description": "Las aptitudes de las criaturas amistosas invocan +<resolved>30</resolved> % de unidades."
+        "description": "Las aptitudes de las criaturas amistosas invocan <style=Positive_effect>+<resolved>30</resolved> %</style> de unidades."
       },
       {
         "level": 3,
         "cost": 0,
-        "description": "Las aptitudes de las criaturas amistosas invocan +<resolved>40</resolved> % de unidades."
+        "description": "Las aptitudes de las criaturas amistosas invocan <style=Positive_effect>+<resolved>40</resolved> %</style> de unidades."
       }
     ],
     "statLabels": {
@@ -43061,12 +43061,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas enemigas reciben +<resolved>25</resolved> % de efectos de daño prolongado."
+        "description": "Las criaturas enemigas reciben <style=Positive_effect>+<resolved>25</resolved> % [icon:PDMG]</style> de efectos de daño prolongado."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Las criaturas enemigas reciben +<resolved>50</resolved> % de efectos de daño prolongado."
+        "description": "Las criaturas enemigas reciben <style=Positive_effect>+<resolved>50</resolved> % [icon:PDMG]</style> de efectos de daño prolongado."
       }
     ],
     "statLabels": {
@@ -43344,7 +43344,7 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Tus héroes obtienen +<resolved>500</resolved> al máximo de energía nigromántica."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>500</resolved></style> al máximo de energía nigromántica."
       }
     ],
     "statLabels": {
@@ -43622,7 +43622,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Proporciona una asignación única de <resolved>7500</resolved> de oro, <resolved>15</resolved> de madera y <resolved>15</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>7500</resolved></style> de oro, <style=Positive_effect><resolved>15</resolved></style> de madera y <style=Positive_effect><resolved>15</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -43900,12 +43900,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas enemigas disminuye un <resolved>1</resolved> % por cada punto de su moral o suerte, respectivamente."
+        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas enemigas disminuye un <style=Positive_effect><resolved>1</resolved> %</style> por cada punto de su moral [icon:MOR] o suerte [icon:LUCK], respectivamente."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas enemigas disminuye un <resolved>2</resolved> % por cada punto de su moral o suerte, respectivamente."
+        "description": "La probabilidad de que la moral o la suerte se activen para las criaturas enemigas disminuye un <style=Positive_effect><resolved>2</resolved> %</style> por cada punto de su moral [icon:MOR] o suerte [icon:LUCK], respectivamente."
       }
     ],
     "statLabels": {
@@ -44183,7 +44183,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Las criaturas amistosas pueden realizar+<resolved>1</resolved> contraataques por ronda."
+        "description": "Las criaturas amistosas pueden realizar<style=Positive_effect>+<resolved>1</resolved></style> contraataques por ronda."
       }
     ],
     "statLabels": {
@@ -44461,7 +44461,7 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Las criaturas enemigas que no sean de Necrópolis infligen -<resolved>5</resolved> % y reciben +<resolved>5</resolved> % de daño. Tus criaturas que no sean de Necrópolis obtienen el efecto contrario."
+        "description": "Las criaturas enemigas que no sean de Necrópolis infligen <style=Positive_effect>-<resolved>5</resolved> % [icon:PDMG]</style> y reciben <style=Positive_effect>+<resolved>5</resolved> % [icon:PDMG]</style> de daño. Tus criaturas que no sean de Necrópolis obtienen el efecto contrario."
       }
     ],
     "statLabels": {
@@ -44739,7 +44739,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Los hechizos de nochesombra de tus héroes obtienen <resolved>1</resolved> nivel(es)."
+        "description": "Los hechizos de nochesombra de tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es)."
       }
     ],
     "statLabels": {
@@ -45017,7 +45017,7 @@
       {
         "level": 1,
         "cost": 6,
-        "description": "El enemigo pierde <resolved>1</resolved> nivel(es) en todos los hechizos de escuela de magia."
+        "description": "El enemigo pierde <style=Positive_effect><resolved>1</resolved></style> nivel(es) en todos los hechizos de escuela de magia."
       }
     ],
     "statLabels": {
@@ -45295,12 +45295,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>250</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>250</resolved></style> de oro al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>500</resolved> de oro al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro al día."
       }
     ],
     "statLabels": {
@@ -45596,12 +45596,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Tus héroes obtienen +<resolved>10</resolved> % de EXP."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>10</resolved> %</style> de EXP."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Tus héroes obtienen +<resolved>20</resolved> % de EXP."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>20</resolved> %</style> de EXP."
       }
     ],
     "statLabels": {
@@ -45897,7 +45897,7 @@
       {
         "level": 1,
         "cost": 1,
-        "description": "Proporciona una asignación única de <resolved>2500</resolved> de oro, <resolved>5</resolved> de madera y <resolved>5</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>2500</resolved></style> de oro, <style=Positive_effect><resolved>5</resolved></style> de madera y <style=Positive_effect><resolved>5</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -46193,17 +46193,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Las criaturas amistosas obtienen <resolved>1</resolved> de ataque y defensa cuando luchan en su terreno nativo."
+        "description": "Las criaturas amistosas obtienen <style=Positive_effect><resolved>1</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] cuando luchan en su terreno nativo."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Las criaturas amistosas obtienen <resolved>2</resolved> de ataque y defensa cuando luchan en su terreno nativo."
+        "description": "Las criaturas amistosas obtienen <style=Positive_effect><resolved>2</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] cuando luchan en su terreno nativo."
       },
       {
         "level": 3,
         "cost": 3,
-        "description": "Las criaturas amistosas obtienen <resolved>3</resolved> de ataque y defensa cuando luchan en su terreno nativo."
+        "description": "Las criaturas amistosas obtienen <style=Positive_effect><resolved>3</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF] cuando luchan en su terreno nativo."
       }
     ],
     "statLabels": {
@@ -46499,12 +46499,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de ra'shoth en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>1</resolved> de iniciativa."
+        "description": "El crecimiento de ra'shoth en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de ra'shoth en tus ciudades aumenta en <resolved>8</resolved>. Obtienen <resolved>1</resolved> de iniciativa."
+        "description": "El crecimiento de ra'shoth en tus ciudades aumenta en <style=Positive_effect><resolved>8</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:INIT]</style> de iniciativa."
       }
     ],
     "statLabels": {
@@ -46800,7 +46800,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas de rango 1 obtienen un <resolved>10</resolved> % del ataque y el poder de hechizo de su héroe como ataque, y el <resolved>10</resolved> % de su defensa y conocimiento como defensa."
+        "description": "Las criaturas amistosas de rango 1 obtienen un <style=Positive_effect><resolved>10</resolved> %</style> del ataque [icon:ATK] y el poder de hechizo [icon:SP] de su héroe como ataque, y el <style=Positive_effect><resolved>10</resolved> %</style> de su defensa [icon:DEF] y conocimiento [icon:KNW] como defensa."
       }
     ],
     "statLabels": {
@@ -47096,17 +47096,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus héroes obtienen +<resolved>1</resolved> de poder de hechizo."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>1</resolved> [icon:SP]</style> de poder de hechizo."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus héroes obtienen +<resolved>2</resolved> de poder de hechizo."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>2</resolved> [icon:SP]</style> de poder de hechizo."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Tus héroes obtienen +<resolved>3</resolved> de poder de hechizo."
+        "description": "Tus héroes obtienen <style=Positive_effect>+<resolved>3</resolved> [icon:SP]</style> de poder de hechizo."
       }
     ],
     "statLabels": {
@@ -47402,12 +47402,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Tus ciudades producen +<resolved>1</resolved> de madera y mineral."
+        "description": "Tus ciudades producen <style=Positive_effect>+<resolved>1</resolved></style> de madera y mineral."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Tus ciudades producen +<resolved>2</resolved> de madera y mineral."
+        "description": "Tus ciudades producen <style=Positive_effect>+<resolved>2</resolved></style> de madera y mineral."
       }
     ],
     "statLabels": {
@@ -47703,17 +47703,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Tus héroes del Cisma restauran +<resolved>5</resolved> % de maná cada mañana."
+        "description": "Tus héroes del Cisma restauran <style=Positive_effect>+<resolved>5</resolved> %</style> de maná cada mañana."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Tus héroes del Cisma restauran +<resolved>10</resolved> % de maná cada mañana."
+        "description": "Tus héroes del Cisma restauran <style=Positive_effect>+<resolved>10</resolved> %</style> de maná cada mañana."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Tus héroes del Cisma restauran +<resolved>15</resolved> % de maná cada mañana."
+        "description": "Tus héroes del Cisma restauran <style=Positive_effect>+<resolved>15</resolved> %</style> de maná cada mañana."
       }
     ],
     "statLabels": {
@@ -48009,7 +48009,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas de rango 2 obtienen un <resolved>10</resolved> % del ataque y el poder de hechizo de su héroe como ataque, y el <resolved>10</resolved> % de su defensa y conocimiento como defensa."
+        "description": "Las criaturas amistosas de rango 2 obtienen un <style=Positive_effect><resolved>10</resolved> %</style> del ataque [icon:ATK] y el poder de hechizo [icon:SP] de su héroe como ataque, y el <style=Positive_effect><resolved>10</resolved> %</style> de su defensa [icon:DEF] y conocimiento [icon:KNW] como defensa."
       }
     ],
     "statLabels": {
@@ -48305,7 +48305,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas de rango 3 obtienen un <resolved>10</resolved> % del ataque y el poder de hechizo de su héroe como ataque, y el <resolved>10</resolved> % de su defensa y conocimiento como defensa."
+        "description": "Las criaturas amistosas de rango 3 obtienen un <style=Positive_effect><resolved>10</resolved> %</style> del ataque [icon:ATK] y el poder de hechizo [icon:SP] de su héroe como ataque, y el <style=Positive_effect><resolved>10</resolved> %</style> de su defensa [icon:DEF] y conocimiento [icon:KNW] como defensa."
       }
     ],
     "statLabels": {
@@ -48601,7 +48601,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de cultores en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>5</resolved> PV."
+        "description": "El crecimiento de cultores en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>5</resolved> [icon:HP]</style> PV."
       }
     ],
     "statLabels": {
@@ -48897,7 +48897,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de cultores en tus ciudades aumenta en <resolved>2</resolved>. Infligen +<resolved>2</resolved> de daño."
+        "description": "El crecimiento de jinetes de aga'shoth en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Infligen <style=Positive_effect>+<resolved>2</resolved> [icon:PDMG]</style> de daño."
       }
     ],
     "statLabels": {
@@ -49193,12 +49193,12 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Produce <resolved>1</resolved> de mercurio al día."
+        "description": "Produce <style=Positive_effect><resolved>1</resolved></style> de mercurio al día."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Produce <resolved>2</resolved> de mercurio al día."
+        "description": "Produce <style=Positive_effect><resolved>2</resolved></style> de mercurio al día."
       }
     ],
     "statLabels": {
@@ -49494,7 +49494,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Los hechizos arcanos de tus héroes obtienen <resolved>1</resolved> nivel(es)."
+        "description": "Los hechizos arcanos de tus héroes obtienen <style=Positive_effect><resolved>1</resolved></style> nivel(es)."
       }
     ],
     "statLabels": {
@@ -50086,7 +50086,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Proporciona una asignación única de <resolved>5000</resolved> de oro, <resolved>10</resolved> de madera y <resolved>10</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>5000</resolved></style> de oro, <style=Positive_effect><resolved>10</resolved></style> de madera y <style=Positive_effect><resolved>10</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -50382,7 +50382,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas de rango 4 obtienen un <resolved>10</resolved> % del ataque y el poder de hechizo de su héroe como ataque, y el <resolved>10</resolved> % de su defensa y conocimiento como defensa."
+        "description": "Las criaturas amistosas de rango 4 obtienen un <style=Positive_effect><resolved>10</resolved> %</style> del ataque [icon:ATK] y el poder de hechizo [icon:SP] de su héroe como ataque, y el <style=Positive_effect><resolved>10</resolved> %</style> de su defensa [icon:DEF] y conocimiento [icon:KNW] como defensa."
       }
     ],
     "statLabels": {
@@ -50678,12 +50678,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de shoth majestuosos en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>1</resolved> de velocidad."
+        "description": "El crecimiento de shoth majestuosos en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de shoth majestuosos en tus ciudades aumenta en <resolved>4</resolved>. Obtienen <resolved>1</resolved> de velocidad."
+        "description": "El crecimiento de shoth majestuosos en tus ciudades aumenta en <style=Positive_effect><resolved>4</resolved></style>. Obtienen <style=Positive_effect><resolved>1</resolved> [icon:SPD]</style> de velocidad."
       }
     ],
     "statLabels": {
@@ -50979,12 +50979,12 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "Todos los efectos aplicados por tus héroes y criaturas amistosas duran <resolved>1</resolved> ronda(s) adicional(es)."
+        "description": "Todos los efectos aplicados por tus héroes y criaturas amistosas duran <style=Positive_effect><resolved>1</resolved></style> ronda(s) adicional(es)."
       },
       {
         "level": 2,
         "cost": 4,
-        "description": "Todos los efectos aplicados por tus héroes y criaturas amistosas duran <resolved>2</resolved> ronda(s) adicional(es)."
+        "description": "Todos los efectos aplicados por tus héroes y criaturas amistosas duran <style=Positive_effect><resolved>2</resolved></style> ronda(s) adicional(es)."
       }
     ],
     "statLabels": {
@@ -51280,7 +51280,7 @@
       {
         "level": 1,
         "cost": 0,
-        "description": "En cada ronda de la batalla, los héroes enemigos pierden <resolved>6</resolved> de maná."
+        "description": "En cada ronda de la batalla, los héroes enemigos pierden <style=Positive_effect><resolved>6</resolved></style> de maná."
       }
     ],
     "statLabels": {
@@ -51576,17 +51576,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Los hechizos de tus héroes del Cisma y las aptitudes de las criaturas amistosas invocan +<resolved>10</resolved> % de unidades."
+        "description": "Los hechizos de tus héroes del Cisma y las aptitudes de las criaturas amistosas invocan <style=Positive_effect>+<resolved>10</resolved> %</style> de unidades."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Los hechizos de tus héroes del Cisma y las aptitudes de las criaturas amistosas invocan +<resolved>20</resolved> % de unidades."
+        "description": "Los hechizos de tus héroes del Cisma y las aptitudes de las criaturas amistosas invocan <style=Positive_effect>+<resolved>20</resolved> %</style> de unidades."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Los hechizos de tus héroes del Cisma y las aptitudes de las criaturas amistosas invocan +<resolved>30</resolved> % de unidades."
+        "description": "Los hechizos de tus héroes del Cisma y las aptitudes de las criaturas amistosas invocan <style=Positive_effect>+<resolved>30</resolved> %</style> de unidades."
       }
     ],
     "statLabels": {
@@ -51882,17 +51882,17 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Al destruir artefactos, obtienes +<resolved>10</resolved> % de polvo alquímico."
+        "description": "Al destruir artefactos, obtienes <style=Positive_effect>+<resolved>10</resolved> %</style> de polvo alquímico."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "Al destruir artefactos, obtienes +<resolved>20</resolved> % de polvo alquímico."
+        "description": "Al destruir artefactos, obtienes <style=Positive_effect>+<resolved>20</resolved> %</style> de polvo alquímico."
       },
       {
         "level": 3,
         "cost": 2,
-        "description": "Al destruir artefactos, obtienes +<resolved>30</resolved> % de polvo alquímico."
+        "description": "Al destruir artefactos, obtienes <style=Positive_effect>+<resolved>30</resolved> %</style> de polvo alquímico."
       }
     ],
     "statLabels": {
@@ -52188,7 +52188,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas de rango 5 obtienen un <resolved>10</resolved> % del ataque y el poder de hechizo de su héroe como ataque, y el <resolved>10</resolved> % de su defensa y conocimiento como defensa."
+        "description": "Las criaturas amistosas de rango 5 obtienen un <style=Positive_effect><resolved>10</resolved> %</style> del ataque [icon:ATK] y el poder de hechizo [icon:SP] de su héroe como ataque, y el <style=Positive_effect><resolved>10</resolved> %</style> de su defensa [icon:DEF] y conocimiento [icon:KNW] como defensa."
       }
     ],
     "statLabels": {
@@ -52484,7 +52484,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas de rango 6 obtienen un <resolved>10</resolved> % del ataque y el poder de hechizo de su héroe como ataque, y el <resolved>10</resolved> % de su defensa y conocimiento como defensa."
+        "description": "Las criaturas amistosas de rango 6 obtienen un <style=Positive_effect><resolved>10</resolved> %</style> del ataque [icon:ATK] y el poder de hechizo [icon:SP] de su héroe como ataque, y el <style=Positive_effect><resolved>10</resolved> %</style> de su defensa [icon:DEF] y conocimiento [icon:KNW] como defensa."
       }
     ],
     "statLabels": {
@@ -52780,7 +52780,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de cóncubos en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>6</resolved> de ataque y defensa."
+        "description": "El crecimiento de cóncubos en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>6</resolved></style> de ataque [icon:ATK] y defensa [icon:DEF]."
       }
     ],
     "statLabels": {
@@ -53076,7 +53076,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de árbitros en tus ciudades aumenta en <resolved>1</resolved>. Infligen +<resolved>4</resolved> de daño."
+        "description": "El crecimiento de árbitros en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Infligen <style=Positive_effect>+<resolved>4</resolved> [icon:PDMG]</style> de daño."
       }
     ],
     "statLabels": {
@@ -53372,7 +53372,7 @@
       {
         "level": 1,
         "cost": 4,
-        "description": "En cada ronda de la batalla, el enemigo pierde <resolved>1</resolved> carga(s) de concentración."
+        "description": "En cada ronda de la batalla, el enemigo pierde <style=Positive_effect><resolved>1</resolved></style> carga(s) de concentración."
       }
     ],
     "statLabels": {
@@ -53964,7 +53964,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Proporciona una asignación única de <resolved>7500</resolved> de oro, <resolved>15</resolved> de madera y <resolved>15</resolved> de mineral cuando se promulga."
+        "description": "Proporciona una asignación única de <style=Positive_effect><resolved>7500</resolved></style> de oro, <style=Positive_effect><resolved>15</resolved></style> de madera y <style=Positive_effect><resolved>15</resolved></style> de mineral cuando se promulga."
       }
     ],
     "statLabels": {
@@ -54260,7 +54260,7 @@
       {
         "level": 1,
         "cost": 2,
-        "description": "Las criaturas amistosas de rango 7 obtienen un <resolved>10</resolved> % del ataque y el poder de hechizo de su héroe como ataque, y el <resolved>10</resolved> % de su defensa y conocimiento como defensa."
+        "description": "Las criaturas amistosas de rango 7 obtienen un <style=Positive_effect><resolved>10</resolved> %</style> del ataque [icon:ATK] y el poder de hechizo [icon:SP] de su héroe como ataque, y el <style=Positive_effect><resolved>10</resolved> %</style> de su defensa [icon:DEF] y conocimiento [icon:KNW] como defensa."
       }
     ],
     "statLabels": {
@@ -54556,12 +54556,12 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "El crecimiento de enviados abisales en tus ciudades aumenta en <resolved>1</resolved>. Obtienen <resolved>2</resolved> de velocidad e iniciativa."
+        "description": "El crecimiento de enviados abisales en tus ciudades aumenta en <style=Positive_effect><resolved>1</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       },
       {
         "level": 2,
         "cost": 2,
-        "description": "El crecimiento de enviados abisales en tus ciudades aumenta en <resolved>2</resolved>. Obtienen <resolved>2</resolved> de velocidad e iniciativa."
+        "description": "El crecimiento de enviados abisales en tus ciudades aumenta en <style=Positive_effect><resolved>2</resolved></style>. Obtienen <style=Positive_effect><resolved>2</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       }
     ],
     "statLabels": {
@@ -54857,7 +54857,7 @@
       {
         "level": 1,
         "cost": 5,
-        "description": "Todas las criaturas enemigas pierden <resolved>1</resolved> de velocidad e iniciativa."
+        "description": "Todas las criaturas enemigas pierden <style=Positive_effect><resolved>1</resolved></style> de velocidad [icon:SPD] e iniciativa [icon:INIT]."
       }
     ],
     "statLabels": {
@@ -55449,17 +55449,17 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Produce <resolved>500</resolved> puntos de astrología al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología al día."
       },
       {
         "level": 2,
         "cost": 3,
-        "description": "Produce <resolved>1000</resolved> puntos de astrología al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de astrología al día."
       },
       {
         "level": 3,
         "cost": 3,
-        "description": "Produce <resolved>1500</resolved> puntos de astrología al día."
+        "description": "Produce <style=Positive_effect><resolved>1500</resolved></style> puntos de astrología al día."
       }
     ],
     "statLabels": {
@@ -55755,7 +55755,7 @@
       {
         "level": 1,
         "cost": 3,
-        "description": "Las recargas de todos los hechizos de batalla de los héroes enemigos aumentan en <resolved>1</resolved> ronda(s)."
+        "description": "Las recargas de todos los hechizos de batalla de los héroes enemigos aumentan en <style=Positive_effect><resolved>1</resolved></style> ronda(s)."
       }
     ],
     "statLabels": {
@@ -56051,7 +56051,7 @@
       {
         "level": 1,
         "cost": -1,
-        "description": "Comienza cada batalla con +<unresolved>&lt;current_law_modInt_bonuses_0_parameters_1&gt;</unresolved> carga(s) de concentración."
+        "description": "Comienza cada batalla con <style=Positive_effect>+<unresolved>&lt;current_law_modInt_bonuses_0_parameters_1&gt;</unresolved></style> carga(s) de concentración."
       }
     ],
     "statLabels": {

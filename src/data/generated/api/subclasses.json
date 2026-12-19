@@ -1,7 +1,169 @@
 [
   {
-    "id": "sub_class_demons_might_1",
-    "name": "Madre de cría",
+    "id": "sub_class_demons_might_general_1",
+    "name": "Guardia de la Colmena",
+    "faction": "demon",
+    "factionDisplay": "Colmena",
+    "classType": "might",
+    "classDisplay": "Ejecutor",
+    "icon": "icons/hero_sub_classes/sub_class_demons_magic_1_icon",
+    "description": "El héroe obtiene Vuelo constante.",
+    "factionIcon": "icons/fractions/hive_icon",
+    "classIcon": "icons/hero_classes/might_demon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_6",
+        "skillName": "skill_sub_class_6",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_7",
+        "skillName": "skill_sub_class_7",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_demons_magic_general_1",
+    "name": "Guardia de la Colmena",
+    "faction": "demon",
+    "factionDisplay": "Colmena",
+    "classType": "magic",
+    "classDisplay": "Heraldo",
+    "icon": "icons/hero_sub_classes/sub_class_demons_magic_1_icon",
+    "description": "El héroe obtiene Vuelo constante.",
+    "factionIcon": "icons/fractions/hive_icon",
+    "classIcon": "icons/hero_classes/magic_demon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_6",
+        "skillName": "skill_sub_class_6",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_7",
+        "skillName": "skill_sub_class_7",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_demons_might_general_2",
+    "name": "Devorador de almas",
+    "faction": "demon",
+    "factionDisplay": "Colmena",
+    "classType": "might",
+    "classDisplay": "Ejecutor",
+    "icon": "icons/hero_sub_classes/sub_class_demons_might_2_icon",
+    "description": "Otorga una aptitud de batalla nueva. Permite al héroe consumir un cadáver objetivo y obtener ataque [icon:ATK], defensa [icon:DEF] y poder de hechizo [icon:SP] adicionales hasta el final de la batalla.",
+    "factionIcon": "icons/fractions/hive_icon",
+    "classIcon": "icons/hero_classes/might_demon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_1",
+        "skillName": "skill_sub_class_1",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_3",
+        "skillName": "skill_sub_class_3",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_demons_magic_general_2",
+    "name": "Devorador de almas",
+    "faction": "demon",
+    "factionDisplay": "Colmena",
+    "classType": "magic",
+    "classDisplay": "Heraldo",
+    "icon": "icons/hero_sub_classes/sub_class_demons_might_2_icon",
+    "description": "Otorga una aptitud de batalla nueva. Permite al héroe consumir un cadáver objetivo y obtener ataque [icon:ATK], defensa [icon:DEF] y poder de hechizo [icon:SP] adicionales hasta el final de la batalla.",
+    "factionIcon": "icons/fractions/hive_icon",
+    "classIcon": "icons/hero_classes/magic_demon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_1",
+        "skillName": "skill_sub_class_1",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_3",
+        "skillName": "skill_sub_class_3",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_demons_might_general_3",
+    "name": "Progenitor",
+    "faction": "demon",
+    "factionDisplay": "Colmena",
+    "classType": "might",
+    "classDisplay": "Ejecutor",
+    "icon": "icons/hero_sub_classes/sub_class_demons_magic_4_icon",
+    "description": "<style=Positive_effect>+<resolved>200</resolved> %</style> al crecimiento de criaturas en todas tus ciudades.",
+    "factionIcon": "icons/fractions/hive_icon",
+    "classIcon": "icons/hero_classes/might_demon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_15",
+        "skillName": "skill_sub_class_15",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_17",
+        "skillName": "skill_sub_class_17",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_demons_magic_general_3",
+    "name": "Progenitor",
+    "faction": "demon",
+    "factionDisplay": "Colmena",
+    "classType": "magic",
+    "classDisplay": "Heraldo",
+    "icon": "icons/hero_sub_classes/sub_class_demons_might_4_icon",
+    "description": "<style=Positive_effect>+<resolved>200</resolved> %</style> al crecimiento de criaturas en todas tus ciudades.",
+    "factionIcon": "icons/fractions/hive_icon",
+    "classIcon": "icons/hero_classes/magic_demon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_15",
+        "skillName": "skill_sub_class_15",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_17",
+        "skillName": "skill_sub_class_17",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_demons_might_general_4",
+    "name": "Guardián de la progenie",
     "faction": "demon",
     "factionDisplay": "Colmena",
     "classType": "might",
@@ -12,29 +174,14 @@
     "classIcon": "icons/hero_classes/might_demon_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_formation",
-        "skillName": "Arte de batalla experto",
-        "icon": "icons/hero_skills/skill_formation_3"
+        "skillId": "skill_sub_class_13",
+        "skillName": "skill_sub_class_13",
+        "icon": null
       },
       {
-        "skillId": "skill_mastery",
-        "skillName": "Sabiduría experta",
-        "icon": "icons/hero_skills/skill_mastery_3"
-      },
-      {
-        "skillId": "skill_magic_night",
-        "skillName": "Magia de nochesombra experta",
-        "icon": "icons/hero_skills/skill_magic_night_3"
-      },
-      {
-        "skillId": "skill_leadership",
-        "skillName": "Liderazgo experto",
-        "icon": "icons/hero_skills/skill_leadership_3"
-      },
-      {
-        "skillId": "skill_economy",
-        "skillName": "Economía experta",
-        "icon": "icons/hero_skills/skill_economy_3"
+        "skillId": "skill_sub_class_14",
+        "skillName": "skill_sub_class_14",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -42,125 +189,26 @@
     }
   },
   {
-    "id": "sub_class_demons_might_2",
-    "name": "Devorador de almas",
-    "faction": "demon",
-    "factionDisplay": "Colmena",
-    "classType": "might",
-    "classDisplay": "Ejecutor",
-    "icon": "icons/hero_sub_classes/sub_class_demons_might_2_icon",
-    "description": "Otorga una nueva aptitud. Permite al héroe consumir un cadáver objetivo y obtener ataque, defensa y poder de hechizo adicionales hasta el final de la batalla.",
-    "factionIcon": "icons/fractions/hive_icon",
-    "classIcon": "icons/hero_classes/might_demon_icon",
-    "requiredSkills": [
-      {
-        "skillId": "skill_resistance",
-        "skillName": "Resistencia experta",
-        "icon": "icons/hero_skills/skill_resistance_3"
-      },
-      {
-        "skillId": "skill_battlemage",
-        "skillName": "Magia de batalla experta",
-        "icon": "icons/hero_skills/skill_battlemage_3"
-      },
-      {
-        "skillId": "skill_magic_day",
-        "skillName": "Magia de luz solar experta",
-        "icon": "icons/hero_skills/skill_magic_day_3"
-      },
-      {
-        "skillId": "skill_enlightenment",
-        "skillName": "Percepción experta",
-        "icon": "icons/hero_skills/skill_enlightenment_3"
-      },
-      {
-        "skillId": "skill_logistic",
-        "skillName": "Logística experta",
-        "icon": "icons/hero_skills/skill_logistic_3"
-      }
-    ],
-    "statLabels": {
-      "requiredSkills": "Habilidades necesarias"
-    }
-  },
-  {
-    "id": "sub_class_demons_magic_1",
-    "name": "Progenitor",
+    "id": "sub_class_demons_magic_general_4",
+    "name": "Guardián de la progenie",
     "faction": "demon",
     "factionDisplay": "Colmena",
     "classType": "magic",
     "classDisplay": "Heraldo",
-    "icon": "icons/hero_sub_classes/sub_class_demons_magic_1_icon",
-    "description": "+<resolved>200</resolved> % al crecimiento de criaturas en todas tus ciudades.",
+    "icon": "icons/hero_sub_classes/sub_class_demons_might_1_icon",
+    "description": "Duplica las estadísticas básicas de las larvas de fuego invocadas.",
     "factionIcon": "icons/fractions/hive_icon",
     "classIcon": "icons/hero_classes/magic_demon_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_protection",
-        "skillName": "Defensa experta",
-        "icon": "icons/hero_skills/skill_protection_3"
+        "skillId": "skill_sub_class_13",
+        "skillName": "skill_sub_class_13",
+        "icon": null
       },
       {
-        "skillId": "skill_summoner",
-        "skillName": "Invocar avatar experta",
-        "icon": "icons/hero_skills/skill_summoner_3"
-      },
-      {
-        "skillId": "skill_magic_space",
-        "skillName": "Magia arcana experta",
-        "icon": "icons/hero_skills/skill_magic_space_3"
-      },
-      {
-        "skillId": "skill_diplomacy",
-        "skillName": "Diplomacia experta",
-        "icon": "icons/hero_skills/skill_diplomacy_3"
-      },
-      {
-        "skillId": "skill_tactics",
-        "skillName": "Tácticas expertas",
-        "icon": "icons/hero_skills/skill_tactics_3"
-      }
-    ],
-    "statLabels": {
-      "requiredSkills": "Habilidades necesarias"
-    }
-  },
-  {
-    "id": "sub_class_demons_magic_2",
-    "name": "Señor del caos",
-    "faction": "demon",
-    "factionDisplay": "Colmena",
-    "classType": "magic",
-    "classDisplay": "Heraldo",
-    "icon": "icons/hero_sub_classes/sub_class_demons_magic_2_icon",
-    "description": "Golpe heroico inflige +<resolved>2</resolved> de daño por cada punto de atributo del héroe.",
-    "factionIcon": "icons/fractions/hive_icon",
-    "classIcon": "icons/hero_classes/magic_demon_icon",
-    "requiredSkills": [
-      {
-        "skillId": "skill_assault",
-        "skillName": "Ofensiva experta",
-        "icon": "icons/hero_skills/skill_assault_3"
-      },
-      {
-        "skillId": "skill_sorcery",
-        "skillName": "Hechicería experta",
-        "icon": "icons/hero_skills/skill_sorcery_3"
-      },
-      {
-        "skillId": "skill_magic_primal",
-        "skillName": "Magia primigenia experta",
-        "icon": "icons/hero_skills/skill_magic_primal_3"
-      },
-      {
-        "skillId": "skill_luck",
-        "skillName": "Suerte experta",
-        "icon": "icons/hero_skills/skill_luck_3"
-      },
-      {
-        "skillId": "skill_scouting",
-        "skillName": "Exploración experta",
-        "icon": "icons/hero_skills/skill_scouting_3"
+        "skillId": "skill_sub_class_14",
+        "skillName": "skill_sub_class_14",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -169,82 +217,25 @@
   },
   {
     "id": "sub_class_dungeon_might_1",
-    "name": "Guardaespaldas de Baltasar",
+    "name": "Protector de Jadame",
     "faction": "dungeon",
     "factionDisplay": "Mazmorra",
     "classType": "might",
     "classDisplay": "Adalid",
-    "icon": "icons/hero_sub_classes/sub_class_dungeon_might_1_icon",
-    "description": "El héroe obtiene +<resolved>40</resolved> % de ataque.",
+    "icon": "icons/hero_sub_classes/sub_class_dungeon_might_3_icon",
+    "description": "Golpe heroico inflige <style=Positive_effect>+<resolved>2</resolved> [icon:PDMG]</style> de daño por cada punto de atributo del héroe.",
     "factionIcon": "icons/fractions/dungeon_icon",
     "classIcon": "icons/hero_classes/might_dungeon_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_assault",
-        "skillName": "Ofensiva experta",
-        "icon": "icons/hero_skills/skill_assault_3"
+        "skillId": "skill_sub_class_5",
+        "skillName": "skill_sub_class_5",
+        "icon": null
       },
       {
-        "skillId": "skill_mastery",
-        "skillName": "Sabiduría experta",
-        "icon": "icons/hero_skills/skill_mastery_3"
-      },
-      {
-        "skillId": "skill_magic_night",
-        "skillName": "Magia de nochesombra experta",
-        "icon": "icons/hero_skills/skill_magic_night_3"
-      },
-      {
-        "skillId": "skill_leadership",
-        "skillName": "Liderazgo experto",
-        "icon": "icons/hero_skills/skill_leadership_3"
-      },
-      {
-        "skillId": "skill_diplomacy",
-        "skillName": "Diplomacia experta",
-        "icon": "icons/hero_skills/skill_diplomacy_3"
-      }
-    ],
-    "statLabels": {
-      "requiredSkills": "Habilidades necesarias"
-    }
-  },
-  {
-    "id": "sub_class_dungeon_might_2",
-    "name": "Enviado de Lengua de Plata",
-    "faction": "dungeon",
-    "factionDisplay": "Mazmorra",
-    "classType": "might",
-    "classDisplay": "Adalid",
-    "icon": "icons/hero_sub_classes/sub_class_dungeon_might_2_icon",
-    "description": "El héroe obtiene +<resolved>40</resolved> % de defensa.",
-    "factionIcon": "icons/fractions/dungeon_icon",
-    "classIcon": "icons/hero_classes/might_dungeon_icon",
-    "requiredSkills": [
-      {
-        "skillId": "skill_protection",
-        "skillName": "Defensa experta",
-        "icon": "icons/hero_skills/skill_protection_3"
-      },
-      {
-        "skillId": "skill_sorcery",
-        "skillName": "Hechicería experta",
-        "icon": "icons/hero_skills/skill_sorcery_3"
-      },
-      {
-        "skillId": "skill_magic_day",
-        "skillName": "Magia de luz solar experta",
-        "icon": "icons/hero_skills/skill_magic_day_3"
-      },
-      {
-        "skillId": "skill_luck",
-        "skillName": "Suerte experta",
-        "icon": "icons/hero_skills/skill_luck_3"
-      },
-      {
-        "skillId": "skill_scouting",
-        "skillName": "Exploración experta",
-        "icon": "icons/hero_skills/skill_scouting_3"
+        "skillId": "skill_sub_class_2",
+        "skillName": "skill_sub_class_2",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -253,40 +244,25 @@
   },
   {
     "id": "sub_class_dungeon_magic_1",
-    "name": "Heredero de Amelchia",
+    "name": "Gran lanzahechizos",
     "faction": "dungeon",
     "factionDisplay": "Mazmorra",
     "classType": "magic",
     "classDisplay": "Brujo",
-    "icon": "icons/hero_sub_classes/sub_class_dungeon_magic_1_icon",
-    "description": "El héroe obtiene +<resolved>40</resolved> % de poder de hechizo.",
+    "icon": "icons/hero_sub_classes/sub_class_dungeon_magic_3_icon",
+    "description": "El héroe puede usar todos los hechizos de la escuela de magia.",
     "factionIcon": "icons/fractions/dungeon_icon",
     "classIcon": "icons/hero_classes/magic_dungeon_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_formation",
-        "skillName": "Arte de batalla experto",
-        "icon": "icons/hero_skills/skill_formation_3"
+        "skillId": "skill_sub_class_10",
+        "skillName": "skill_sub_class_10",
+        "icon": null
       },
       {
-        "skillId": "skill_summoner",
-        "skillName": "Invocar avatar experta",
-        "icon": "icons/hero_skills/skill_summoner_3"
-      },
-      {
-        "skillId": "skill_magic_primal",
-        "skillName": "Magia primigenia experta",
-        "icon": "icons/hero_skills/skill_magic_primal_3"
-      },
-      {
-        "skillId": "skill_enlightenment",
-        "skillName": "Percepción experta",
-        "icon": "icons/hero_skills/skill_enlightenment_3"
-      },
-      {
-        "skillId": "skill_tactics",
-        "skillName": "Tácticas expertas",
-        "icon": "icons/hero_skills/skill_tactics_3"
+        "skillId": "skill_sub_class_16",
+        "skillName": "skill_sub_class_16",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -294,41 +270,107 @@
     }
   },
   {
-    "id": "sub_class_dungeon_magic_2",
-    "name": "Gran mercader",
+    "id": "sub_class_dungeon_might_general_1",
+    "name": "Señor Supremo de Jadame",
+    "faction": "dungeon",
+    "factionDisplay": "Mazmorra",
+    "classType": "might",
+    "classDisplay": "Adalid",
+    "icon": "icons/hero_sub_classes/sub_class_dungeon_might_5_icon",
+    "description": "Al comienzo del día, produce un <style=Positive_effect>+<resolved>5</resolved> %</style> de los recursos actuales del jugador (como mínimo, <resolved>1</resolved>).",
+    "factionIcon": "icons/fractions/dungeon_icon",
+    "classIcon": "icons/hero_classes/might_dungeon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_11",
+        "skillName": "skill_sub_class_11",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_15",
+        "skillName": "skill_sub_class_15",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_dungeon_magic_general_1",
+    "name": "Señor Supremo de Jadame",
     "faction": "dungeon",
     "factionDisplay": "Mazmorra",
     "classType": "magic",
     "classDisplay": "Brujo",
-    "icon": "icons/hero_sub_classes/sub_class_dungeon_magic_2_icon",
-    "description": "Produce +<resolved>10000</resolved> de oro al día.",
+    "icon": "icons/hero_sub_classes/sub_class_dungeon_magic_5_icon",
+    "description": "Al comienzo del día, produce un <style=Positive_effect>+<resolved>5</resolved> %</style> de los recursos actuales del jugador (como mínimo, <resolved>1</resolved>).",
     "factionIcon": "icons/fractions/dungeon_icon",
     "classIcon": "icons/hero_classes/magic_dungeon_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_resistance",
-        "skillName": "Resistencia experta",
-        "icon": "icons/hero_skills/skill_resistance_3"
+        "skillId": "skill_sub_class_11",
+        "skillName": "skill_sub_class_11",
+        "icon": null
       },
       {
-        "skillId": "skill_battlemage",
-        "skillName": "Magia de batalla experta",
-        "icon": "icons/hero_skills/skill_battlemage_3"
+        "skillId": "skill_sub_class_15",
+        "skillName": "skill_sub_class_15",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_dungeon_might_general_2",
+    "name": "Emisario del Triunvirato",
+    "faction": "dungeon",
+    "factionDisplay": "Mazmorra",
+    "classType": "might",
+    "classDisplay": "Adalid",
+    "icon": "icons/hero_sub_classes/sub_class_dungeon_might_4_icon",
+    "description": "El héroe obtiene <style=Positive_effect>+<resolved>20</resolved> %</style> de ataque [icon:ATK], defensa [icon:DEF] y poder de hechizo [icon:SP].",
+    "factionIcon": "icons/fractions/dungeon_icon",
+    "classIcon": "icons/hero_classes/might_dungeon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_18",
+        "skillName": "skill_sub_class_18",
+        "icon": null
       },
       {
-        "skillId": "skill_magic_space",
-        "skillName": "Magia arcana experta",
-        "icon": "icons/hero_skills/skill_magic_space_3"
+        "skillId": "skill_sub_class_20",
+        "skillName": "skill_sub_class_20",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_dungeon_magic_general_2",
+    "name": "Emisario del Triunvirato",
+    "faction": "dungeon",
+    "factionDisplay": "Mazmorra",
+    "classType": "magic",
+    "classDisplay": "Brujo",
+    "icon": "icons/hero_sub_classes/sub_class_dungeon_magic_4_icon",
+    "description": "El héroe obtiene <style=Positive_effect>+<resolved>20</resolved> %</style> de ataque [icon:ATK], defensa [icon:DEF] y poder de hechizo [icon:SP].",
+    "factionIcon": "icons/fractions/dungeon_icon",
+    "classIcon": "icons/hero_classes/magic_dungeon_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_18",
+        "skillName": "skill_sub_class_18",
+        "icon": null
       },
       {
-        "skillId": "skill_logistic",
-        "skillName": "Logística experta",
-        "icon": "icons/hero_skills/skill_logistic_3"
-      },
-      {
-        "skillId": "skill_economy",
-        "skillName": "Economía experta",
-        "icon": "icons/hero_skills/skill_economy_3"
+        "skillId": "skill_sub_class_20",
+        "skillName": "skill_sub_class_20",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -337,82 +379,25 @@
   },
   {
     "id": "sub_class_human_might_1",
-    "name": "Bravucón",
-    "faction": "human",
-    "factionDisplay": "Templo",
-    "classType": "might",
-    "classDisplay": "Caballero",
-    "icon": "icons/hero_sub_classes/sub_class_human_might_1_icon",
-    "description": "Golpe heroico inflige +<resolved>60</resolved> de daño básico.",
-    "factionIcon": "icons/fractions/human_icon",
-    "classIcon": "icons/hero_classes/might_human_icon",
-    "requiredSkills": [
-      {
-        "skillId": "skill_assault",
-        "skillName": "Ofensiva experta",
-        "icon": "icons/hero_skills/skill_assault_3"
-      },
-      {
-        "skillId": "skill_mastery",
-        "skillName": "Sabiduría experta",
-        "icon": "icons/hero_skills/skill_mastery_3"
-      },
-      {
-        "skillId": "skill_magic_night",
-        "skillName": "Magia de nochesombra experta",
-        "icon": "icons/hero_skills/skill_magic_night_3"
-      },
-      {
-        "skillId": "skill_leadership",
-        "skillName": "Liderazgo experto",
-        "icon": "icons/hero_skills/skill_leadership_3"
-      },
-      {
-        "skillId": "skill_luck",
-        "skillName": "Suerte experta",
-        "icon": "icons/hero_skills/skill_luck_3"
-      }
-    ],
-    "statLabels": {
-      "requiredSkills": "Habilidades necesarias"
-    }
-  },
-  {
-    "id": "sub_class_human_might_2",
     "name": "Dechado",
     "faction": "human",
     "factionDisplay": "Templo",
     "classType": "might",
     "classDisplay": "Caballero",
-    "icon": "icons/hero_sub_classes/sub_class_human_might_2_icon",
-    "description": "Las criaturas amistosas infligen siempre el daño máximo y reciben el daño mínimo.",
+    "icon": "icons/hero_sub_classes/sub_class_human_might_1_icon",
+    "description": "Las criaturas amistosas infligen siempre el daño [icon:PDMG] máximo y reciben el daño mínimo.",
     "factionIcon": "icons/fractions/human_icon",
     "classIcon": "icons/hero_classes/might_human_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_formation",
-        "skillName": "Arte de batalla experto",
-        "icon": "icons/hero_skills/skill_formation_3"
+        "skillId": "skill_sub_class_1",
+        "skillName": "skill_sub_class_1",
+        "icon": null
       },
       {
-        "skillId": "skill_summoner",
-        "skillName": "Invocar avatar experta",
-        "icon": "icons/hero_skills/skill_summoner_3"
-      },
-      {
-        "skillId": "skill_magic_day",
-        "skillName": "Magia de luz solar experta",
-        "icon": "icons/hero_skills/skill_magic_day_3"
-      },
-      {
-        "skillId": "skill_diplomacy",
-        "skillName": "Diplomacia experta",
-        "icon": "icons/hero_skills/skill_diplomacy_3"
-      },
-      {
-        "skillId": "skill_tactics",
-        "skillName": "Tácticas expertas",
-        "icon": "icons/hero_skills/skill_tactics_3"
+        "skillId": "skill_sub_class_2",
+        "skillName": "skill_sub_class_2",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -421,40 +406,25 @@
   },
   {
     "id": "sub_class_human_magic_1",
-    "name": "Gran Inquisidor",
+    "name": "Ascendente",
     "faction": "human",
     "factionDisplay": "Templo",
     "classType": "magic",
     "classDisplay": "Clérigo",
-    "icon": "icons/hero_sub_classes/sub_class_human_magic_1_icon",
-    "description": "El héroe enemigo solo puede usar cada hechizo una vez por batalla.",
+    "icon": "icons/hero_sub_classes/sub_class_human_magic_2_icon",
+    "description": "Todos los hechizos del héroe cuestan siempre <style=Positive_effect><resolved>0</resolved></style> de maná.",
     "factionIcon": "icons/fractions/human_icon",
     "classIcon": "icons/hero_classes/magic_human_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_protection",
-        "skillName": "Defensa experta",
-        "icon": "icons/hero_skills/skill_protection_3"
+        "skillId": "skill_sub_class_4",
+        "skillName": "skill_sub_class_4",
+        "icon": null
       },
       {
-        "skillId": "skill_battlemage",
-        "skillName": "Magia de batalla experta",
-        "icon": "icons/hero_skills/skill_battlemage_3"
-      },
-      {
-        "skillId": "skill_magic_space",
-        "skillName": "Magia arcana experta",
-        "icon": "icons/hero_skills/skill_magic_space_3"
-      },
-      {
-        "skillId": "skill_enlightenment",
-        "skillName": "Percepción experta",
-        "icon": "icons/hero_skills/skill_enlightenment_3"
-      },
-      {
-        "skillId": "skill_scouting",
-        "skillName": "Exploración experta",
-        "icon": "icons/hero_skills/skill_scouting_3"
+        "skillId": "skill_sub_class_8",
+        "skillName": "skill_sub_class_8",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -462,41 +432,107 @@
     }
   },
   {
-    "id": "sub_class_human_magic_2",
-    "name": "Ascendente",
+    "id": "sub_class_human_might_general_1",
+    "name": "Gran Inquisidor",
+    "faction": "human",
+    "factionDisplay": "Templo",
+    "classType": "might",
+    "classDisplay": "Caballero",
+    "icon": "icons/hero_sub_classes/sub_class_human_magic_4_icon",
+    "description": "El héroe enemigo solo puede usar cada hechizo una vez por batalla.",
+    "factionIcon": "icons/fractions/human_icon",
+    "classIcon": "icons/hero_classes/might_human_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_16",
+        "skillName": "skill_sub_class_16",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_18",
+        "skillName": "skill_sub_class_18",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_human_magic_general_1",
+    "name": "Gran Inquisidor",
     "faction": "human",
     "factionDisplay": "Templo",
     "classType": "magic",
     "classDisplay": "Clérigo",
-    "icon": "icons/hero_sub_classes/sub_class_human_magic_2_icon",
-    "description": "Todos los hechizos del héroe cuestan siempre 0 de maná.",
+    "icon": "icons/hero_sub_classes/sub_class_human_might_4_icon",
+    "description": "El héroe enemigo solo puede usar cada hechizo una vez por batalla.",
     "factionIcon": "icons/fractions/human_icon",
     "classIcon": "icons/hero_classes/magic_human_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_resistance",
-        "skillName": "Resistencia experta",
-        "icon": "icons/hero_skills/skill_resistance_3"
+        "skillId": "skill_sub_class_16",
+        "skillName": "skill_sub_class_16",
+        "icon": null
       },
       {
-        "skillId": "skill_sorcery",
-        "skillName": "Hechicería experta",
-        "icon": "icons/hero_skills/skill_sorcery_3"
+        "skillId": "skill_sub_class_18",
+        "skillName": "skill_sub_class_18",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_human_might_general_2",
+    "name": "Guardián de la vida",
+    "faction": "human",
+    "factionDisplay": "Templo",
+    "classType": "might",
+    "classDisplay": "Caballero",
+    "icon": "icons/hero_sub_classes/sub_class_human_might_5_icon",
+    "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven a todas las unidades perdidas en esa batalla.",
+    "factionIcon": "icons/fractions/human_icon",
+    "classIcon": "icons/hero_classes/might_human_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_17",
+        "skillName": "skill_sub_class_17",
+        "icon": null
       },
       {
-        "skillId": "skill_magic_primal",
-        "skillName": "Magia primigenia experta",
-        "icon": "icons/hero_skills/skill_magic_primal_3"
+        "skillId": "skill_sub_class_10",
+        "skillName": "skill_sub_class_10",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_human_magic_general_2",
+    "name": "Guardián de la vida",
+    "faction": "human",
+    "factionDisplay": "Templo",
+    "classType": "magic",
+    "classDisplay": "Clérigo",
+    "icon": "icons/hero_sub_classes/sub_class_human_magic_5_icon",
+    "description": "Tras ganar una batalla, las formaciones amistosas supervivientes reviven a todas las unidades perdidas en esa batalla.",
+    "factionIcon": "icons/fractions/human_icon",
+    "classIcon": "icons/hero_classes/magic_human_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_17",
+        "skillName": "skill_sub_class_17",
+        "icon": null
       },
       {
-        "skillId": "skill_logistic",
-        "skillName": "Logística experta",
-        "icon": "icons/hero_skills/skill_logistic_3"
-      },
-      {
-        "skillId": "skill_economy",
-        "skillName": "Economía experta",
-        "icon": "icons/hero_skills/skill_economy_3"
+        "skillId": "skill_sub_class_10",
+        "skillName": "skill_sub_class_10",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -505,49 +541,7 @@
   },
   {
     "id": "sub_class_nature_might_1",
-    "name": "Pozo de vigor",
-    "faction": "nature",
-    "factionDisplay": "Foresta",
-    "classType": "might",
-    "classDisplay": "Guardián",
-    "icon": "icons/hero_sub_classes/sub_class_nature_might_1_icon",
-    "description": "Genera el máximo de cargas de concentración al comienzo de cada ronda, <b>excepto la primera</b>.",
-    "factionIcon": "icons/fractions/spring_icon",
-    "classIcon": "icons/hero_classes/might_nature_icon",
-    "requiredSkills": [
-      {
-        "skillId": "skill_resistance",
-        "skillName": "Resistencia experta",
-        "icon": "icons/hero_skills/skill_resistance_3"
-      },
-      {
-        "skillId": "skill_battlemage",
-        "skillName": "Magia de batalla experta",
-        "icon": "icons/hero_skills/skill_battlemage_3"
-      },
-      {
-        "skillId": "skill_magic_day",
-        "skillName": "Magia de luz solar experta",
-        "icon": "icons/hero_skills/skill_magic_day_3"
-      },
-      {
-        "skillId": "skill_leadership",
-        "skillName": "Liderazgo experto",
-        "icon": "icons/hero_skills/skill_leadership_3"
-      },
-      {
-        "skillId": "skill_enlightenment",
-        "skillName": "Percepción experta",
-        "icon": "icons/hero_skills/skill_enlightenment_3"
-      }
-    ],
-    "statLabels": {
-      "requiredSkills": "Habilidades necesarias"
-    }
-  },
-  {
-    "id": "sub_class_nature_might_2",
-    "name": "Favorecidos por el azar",
+    "name": "Defensor del bosque",
     "faction": "nature",
     "factionDisplay": "Foresta",
     "classType": "might",
@@ -558,29 +552,14 @@
     "classIcon": "icons/hero_classes/might_nature_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_assault",
-        "skillName": "Ofensiva experta",
-        "icon": "icons/hero_skills/skill_assault_3"
+        "skillId": "skill_sub_class_7",
+        "skillName": "skill_sub_class_7",
+        "icon": null
       },
       {
-        "skillId": "skill_mastery",
-        "skillName": "Sabiduría experta",
-        "icon": "icons/hero_skills/skill_mastery_3"
-      },
-      {
-        "skillId": "skill_magic_primal",
-        "skillName": "Magia primigenia experta",
-        "icon": "icons/hero_skills/skill_magic_primal_3"
-      },
-      {
-        "skillId": "skill_luck",
-        "skillName": "Suerte experta",
-        "icon": "icons/hero_skills/skill_luck_3"
-      },
-      {
-        "skillId": "skill_diplomacy",
-        "skillName": "Diplomacia experta",
-        "icon": "icons/hero_skills/skill_diplomacy_3"
+        "skillId": "skill_sub_class_12",
+        "skillName": "skill_sub_class_12",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -589,40 +568,25 @@
   },
   {
     "id": "sub_class_nature_magic_1",
-    "name": "Enviado celestial",
+    "name": "Archidruida",
     "faction": "nature",
     "factionDisplay": "Foresta",
     "classType": "magic",
     "classDisplay": "Druida",
-    "icon": "icons/hero_sub_classes/sub_class_nature_magic_1_icon",
-    "description": "El héroe puede usar todos los hechizos.",
+    "icon": "icons/hero_sub_classes/sub_class_nature_magic_4_icon",
+    "description": "Aumenta el nivel de todos los hechizos de la escuela de magia del héroe al máximo.",
     "factionIcon": "icons/fractions/spring_icon",
     "classIcon": "icons/hero_classes/magic_nature_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_protection",
-        "skillName": "Defensa experta",
-        "icon": "icons/hero_skills/skill_protection_3"
+        "skillId": "skill_sub_class_10",
+        "skillName": "skill_sub_class_10",
+        "icon": null
       },
       {
-        "skillId": "skill_summoner",
-        "skillName": "Invocar avatar experta",
-        "icon": "icons/hero_skills/skill_summoner_3"
-      },
-      {
-        "skillId": "skill_magic_space",
-        "skillName": "Magia arcana experta",
-        "icon": "icons/hero_skills/skill_magic_space_3"
-      },
-      {
-        "skillId": "skill_scouting",
-        "skillName": "Exploración experta",
-        "icon": "icons/hero_skills/skill_scouting_3"
-      },
-      {
-        "skillId": "skill_economy",
-        "skillName": "Economía experta",
-        "icon": "icons/hero_skills/skill_economy_3"
+        "skillId": "skill_sub_class_11",
+        "skillName": "skill_sub_class_11",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -630,41 +594,107 @@
     }
   },
   {
-    "id": "sub_class_nature_magic_2",
+    "id": "sub_class_nature_might_general_1",
+    "name": "Portador de la naturaleza",
+    "faction": "nature",
+    "factionDisplay": "Foresta",
+    "classType": "might",
+    "classDisplay": "Guardián",
+    "icon": "icons/hero_sub_classes/sub_class_nature_might_4_icon",
+    "description": "Genera el máximo de cargas de concentración al comienzo de cada ronda.",
+    "factionIcon": "icons/fractions/spring_icon",
+    "classIcon": "icons/hero_classes/might_nature_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_9",
+        "skillName": "skill_sub_class_9",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_13",
+        "skillName": "skill_sub_class_13",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_nature_magic_general_1",
+    "name": "Portador de la naturaleza",
+    "faction": "nature",
+    "factionDisplay": "Foresta",
+    "classType": "magic",
+    "classDisplay": "Druida",
+    "icon": "icons/hero_sub_classes/sub_class_nature_might_4_icon",
+    "description": "Genera el máximo de cargas de concentración al comienzo de cada ronda.",
+    "factionIcon": "icons/fractions/spring_icon",
+    "classIcon": "icons/hero_classes/magic_nature_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_9",
+        "skillName": "skill_sub_class_9",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_13",
+        "skillName": "skill_sub_class_13",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_nature_might_general_2",
+    "name": "Furia del cielo",
+    "faction": "nature",
+    "factionDisplay": "Foresta",
+    "classType": "might",
+    "classDisplay": "Guardián",
+    "icon": "icons/hero_sub_classes/sub_class_nature_might_3_icon",
+    "description": "Golpe heroico inflige daño [icon:PDMG] a todos los enemigos en un radio de 1 casilla.",
+    "factionIcon": "icons/fractions/spring_icon",
+    "classIcon": "icons/hero_classes/might_nature_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_5",
+        "skillName": "skill_sub_class_5",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_19",
+        "skillName": "skill_sub_class_19",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_nature_magic_general_2",
     "name": "Furia del cielo",
     "faction": "nature",
     "factionDisplay": "Foresta",
     "classType": "magic",
     "classDisplay": "Druida",
-    "icon": "icons/hero_sub_classes/sub_class_nature_magic_2_icon",
-    "description": "Golpe heroico inflige daño a todos los enemigos en un radio de 1 casilla.",
+    "icon": "icons/hero_sub_classes/sub_class_nature_might_3_icon",
+    "description": "Golpe heroico inflige daño [icon:PDMG] a todos los enemigos en un radio de 1 casilla.",
     "factionIcon": "icons/fractions/spring_icon",
     "classIcon": "icons/hero_classes/magic_nature_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_formation",
-        "skillName": "Arte de batalla experto",
-        "icon": "icons/hero_skills/skill_formation_3"
+        "skillId": "skill_sub_class_5",
+        "skillName": "skill_sub_class_5",
+        "icon": null
       },
       {
-        "skillId": "skill_sorcery",
-        "skillName": "Hechicería experta",
-        "icon": "icons/hero_skills/skill_sorcery_3"
-      },
-      {
-        "skillId": "skill_magic_night",
-        "skillName": "Magia de nochesombra experta",
-        "icon": "icons/hero_skills/skill_magic_night_3"
-      },
-      {
-        "skillId": "skill_logistic",
-        "skillName": "Logística experta",
-        "icon": "icons/hero_skills/skill_logistic_3"
-      },
-      {
-        "skillId": "skill_tactics",
-        "skillName": "Tácticas expertas",
-        "icon": "icons/hero_skills/skill_tactics_3"
+        "skillId": "skill_sub_class_19",
+        "skillName": "skill_sub_class_19",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -684,71 +714,14 @@
     "classIcon": "icons/hero_classes/might_undead_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_protection",
-        "skillName": "Defensa experta",
-        "icon": "icons/hero_skills/skill_protection_3"
+        "skillId": "skill_sub_class_1",
+        "skillName": "skill_sub_class_1",
+        "icon": null
       },
       {
-        "skillId": "skill_sorcery",
-        "skillName": "Hechicería experta",
-        "icon": "icons/hero_skills/skill_sorcery_3"
-      },
-      {
-        "skillId": "skill_magic_primal",
-        "skillName": "Magia primigenia experta",
-        "icon": "icons/hero_skills/skill_magic_primal_3"
-      },
-      {
-        "skillId": "skill_luck",
-        "skillName": "Suerte experta",
-        "icon": "icons/hero_skills/skill_luck_3"
-      },
-      {
-        "skillId": "skill_scouting",
-        "skillName": "Exploración experta",
-        "icon": "icons/hero_skills/skill_scouting_3"
-      }
-    ],
-    "statLabels": {
-      "requiredSkills": "Habilidades necesarias"
-    }
-  },
-  {
-    "id": "sub_class_undead_might_2",
-    "name": "Podredumbre ambulante",
-    "faction": "undead",
-    "factionDisplay": "Necrópolis",
-    "classType": "might",
-    "classDisplay": "Caballero de la muerte",
-    "icon": "icons/hero_sub_classes/sub_class_undead_might_2_icon",
-    "description": "Todos los enemigos tienen siempre la mínima moral posible.",
-    "factionIcon": "icons/fractions/undead_icon",
-    "classIcon": "icons/hero_classes/might_undead_icon",
-    "requiredSkills": [
-      {
-        "skillId": "skill_resistance",
-        "skillName": "Resistencia experta",
-        "icon": "icons/hero_skills/skill_resistance_3"
-      },
-      {
-        "skillId": "skill_mastery",
-        "skillName": "Sabiduría experta",
-        "icon": "icons/hero_skills/skill_mastery_3"
-      },
-      {
-        "skillId": "skill_magic_night",
-        "skillName": "Magia de nochesombra experta",
-        "icon": "icons/hero_skills/skill_magic_night_3"
-      },
-      {
-        "skillId": "skill_diplomacy",
-        "skillName": "Diplomacia experta",
-        "icon": "icons/hero_skills/skill_diplomacy_3"
-      },
-      {
-        "skillId": "skill_tactics",
-        "skillName": "Tácticas expertas",
-        "icon": "icons/hero_skills/skill_tactics_3"
+        "skillId": "skill_sub_class_12",
+        "skillName": "skill_sub_class_12",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -768,29 +741,14 @@
     "classIcon": "icons/hero_classes/magic_undead_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_formation",
-        "skillName": "Arte de batalla experto",
-        "icon": "icons/hero_skills/skill_formation_3"
+        "skillId": "skill_sub_class_3",
+        "skillName": "skill_sub_class_3",
+        "icon": null
       },
       {
-        "skillId": "skill_summoner",
-        "skillName": "Invocar avatar experta",
-        "icon": "icons/hero_skills/skill_summoner_3"
-      },
-      {
-        "skillId": "skill_magic_space",
-        "skillName": "Magia arcana experta",
-        "icon": "icons/hero_skills/skill_magic_space_3"
-      },
-      {
-        "skillId": "skill_enlightenment",
-        "skillName": "Percepción experta",
-        "icon": "icons/hero_skills/skill_enlightenment_3"
-      },
-      {
-        "skillId": "skill_logistic",
-        "skillName": "Logística experta",
-        "icon": "icons/hero_skills/skill_logistic_3"
+        "skillId": "skill_sub_class_14",
+        "skillName": "skill_sub_class_14",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -798,41 +756,107 @@
     }
   },
   {
-    "id": "sub_class_undead_magic_2",
+    "id": "sub_class_undead_might_general_1",
+    "name": "Cronomante",
+    "faction": "undead",
+    "factionDisplay": "Necrópolis",
+    "classType": "might",
+    "classDisplay": "Caballero de la muerte",
+    "icon": "icons/hero_sub_classes/sub_class_undead_might_5_icon",
+    "description": "Cada día restaura la energía nigromántica del héroe hasta su nivel máximo.",
+    "factionIcon": "icons/fractions/undead_icon",
+    "classIcon": "icons/hero_classes/might_undead_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_8",
+        "skillName": "skill_sub_class_8",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_9",
+        "skillName": "skill_sub_class_9",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_undead_magic_general_1",
     "name": "Cronomante",
     "faction": "undead",
     "factionDisplay": "Necrópolis",
     "classType": "magic",
     "classDisplay": "Nigromante",
-    "icon": "icons/hero_sub_classes/sub_class_undead_magic_2_icon",
+    "icon": "icons/hero_sub_classes/sub_class_undead_magic_5_icon",
     "description": "Cada día restaura la energía nigromántica del héroe hasta su nivel máximo.",
     "factionIcon": "icons/fractions/undead_icon",
     "classIcon": "icons/hero_classes/magic_undead_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_assault",
-        "skillName": "Ofensiva experta",
-        "icon": "icons/hero_skills/skill_assault_3"
+        "skillId": "skill_sub_class_8",
+        "skillName": "skill_sub_class_8",
+        "icon": null
       },
       {
-        "skillId": "skill_battlemage",
-        "skillName": "Magia de batalla experta",
-        "icon": "icons/hero_skills/skill_battlemage_3"
+        "skillId": "skill_sub_class_9",
+        "skillName": "skill_sub_class_9",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_undead_might_general_2",
+    "name": "Barquero de almas",
+    "faction": "undead",
+    "factionDisplay": "Necrópolis",
+    "classType": "might",
+    "classDisplay": "Caballero de la muerte",
+    "icon": "icons/hero_sub_classes/sub_class_undead_might_4_icon",
+    "description": "El héroe puede convertir a cualquier criatura de su ejército en una unidad no muerta del mismo rango.",
+    "factionIcon": "icons/fractions/undead_icon",
+    "classIcon": "icons/hero_classes/might_undead_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_6",
+        "skillName": "skill_sub_class_6",
+        "icon": null
       },
       {
-        "skillId": "skill_magic_day",
-        "skillName": "Magia de luz solar experta",
-        "icon": "icons/hero_skills/skill_magic_day_3"
+        "skillId": "skill_sub_class_15",
+        "skillName": "skill_sub_class_15",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_undead_magic_general_2",
+    "name": "Barquero de almas",
+    "faction": "undead",
+    "factionDisplay": "Necrópolis",
+    "classType": "magic",
+    "classDisplay": "Nigromante",
+    "icon": "icons/hero_sub_classes/sub_class_undead_magic_4_icon",
+    "description": "El héroe puede convertir a cualquier criatura de su ejército en una unidad no muerta del mismo rango.",
+    "factionIcon": "icons/fractions/undead_icon",
+    "classIcon": "icons/hero_classes/magic_undead_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_6",
+        "skillName": "skill_sub_class_6",
+        "icon": null
       },
       {
-        "skillId": "skill_economy",
-        "skillName": "Economía experta",
-        "icon": "icons/hero_skills/skill_economy_3"
-      },
-      {
-        "skillId": "skill_tactics",
-        "skillName": "Tácticas expertas",
-        "icon": "icons/hero_skills/skill_tactics_3"
+        "skillId": "skill_sub_class_15",
+        "skillName": "skill_sub_class_15",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -841,82 +865,25 @@
   },
   {
     "id": "sub_class_unfrozen_might_1",
-    "name": "Sin límites",
-    "faction": "unfrozen",
-    "factionDisplay": "Cisma",
-    "classType": "might",
-    "classDisplay": "Juramentado",
-    "icon": "icons/hero_sub_classes/sub_class_unfrozen_might_1_icon",
-    "description": "Aumenta el nivel de todos los hechizos del héroe al máximo.",
-    "factionIcon": "icons/fractions/unfrozen_icon",
-    "classIcon": "icons/hero_classes/might_unfrozen_icon",
-    "requiredSkills": [
-      {
-        "skillId": "skill_assault",
-        "skillName": "Ofensiva experta",
-        "icon": "icons/hero_skills/skill_assault_3"
-      },
-      {
-        "skillId": "skill_sorcery",
-        "skillName": "Hechicería experta",
-        "icon": "icons/hero_skills/skill_sorcery_3"
-      },
-      {
-        "skillId": "skill_magic_day",
-        "skillName": "Magia de luz solar experta",
-        "icon": "icons/hero_skills/skill_magic_day_3"
-      },
-      {
-        "skillId": "skill_leadership",
-        "skillName": "Liderazgo experto",
-        "icon": "icons/hero_skills/skill_leadership_3"
-      },
-      {
-        "skillId": "skill_scouting",
-        "skillName": "Exploración experta",
-        "icon": "icons/hero_skills/skill_scouting_3"
-      }
-    ],
-    "statLabels": {
-      "requiredSkills": "Habilidades necesarias"
-    }
-  },
-  {
-    "id": "sub_class_unfrozen_might_2",
-    "name": "Insensible",
+    "name": "Invisible",
     "faction": "unfrozen",
     "factionDisplay": "Cisma",
     "classType": "might",
     "classDisplay": "Juramentado",
     "icon": "icons/hero_sub_classes/sub_class_unfrozen_might_2_icon",
-    "description": "El enemigo pierde todas las cargas de concentración al comienzo de cada ronda, <b>excepto la primera</b>.",
+    "description": "El enemigo pierde todas las cargas de concentración al comienzo de cada ronda.",
     "factionIcon": "icons/fractions/unfrozen_icon",
     "classIcon": "icons/hero_classes/might_unfrozen_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_resistance",
-        "skillName": "Resistencia experta",
-        "icon": "icons/hero_skills/skill_resistance_3"
+        "skillId": "skill_sub_class_13",
+        "skillName": "skill_sub_class_13",
+        "icon": null
       },
       {
-        "skillId": "skill_mastery",
-        "skillName": "Sabiduría experta",
-        "icon": "icons/hero_skills/skill_mastery_3"
-      },
-      {
-        "skillId": "skill_magic_night",
-        "skillName": "Magia de nochesombra experta",
-        "icon": "icons/hero_skills/skill_magic_night_3"
-      },
-      {
-        "skillId": "skill_diplomacy",
-        "skillName": "Diplomacia experta",
-        "icon": "icons/hero_skills/skill_diplomacy_3"
-      },
-      {
-        "skillId": "skill_economy",
-        "skillName": "Economía experta",
-        "icon": "icons/hero_skills/skill_economy_3"
+        "skillId": "skill_sub_class_18",
+        "skillName": "skill_sub_class_18",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -925,40 +892,25 @@
   },
   {
     "id": "sub_class_unfrozen_magic_1",
-    "name": "Imparable",
+    "name": "Insondable",
     "faction": "unfrozen",
     "factionDisplay": "Cisma",
     "classType": "magic",
     "classDisplay": "Portavoz de la Grieta",
-    "icon": "icons/hero_sub_classes/sub_class_unfrozen_magic_1_icon",
-    "description": "El héroe obtiene +<resolved>8</resolved> de ataque, defensa, poder de hechizo y conocimiento.",
+    "icon": "icons/hero_sub_classes/sub_class_unfrozen_magic_2_icon",
+    "description": "Todos los enemigos infligen siempre el daño [icon:PDMG] mínimo y reciben el daño máximo.",
     "factionIcon": "icons/fractions/unfrozen_icon",
     "classIcon": "icons/hero_classes/magic_unfrozen_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_formation",
-        "skillName": "Arte de batalla experto",
-        "icon": "icons/hero_skills/skill_formation_3"
+        "skillId": "skill_sub_class_2",
+        "skillName": "skill_sub_class_2",
+        "icon": null
       },
       {
-        "skillId": "skill_battlemage",
-        "skillName": "Magia de batalla experta",
-        "icon": "icons/hero_skills/skill_battlemage_3"
-      },
-      {
-        "skillId": "skill_magic_primal",
-        "skillName": "Magia primigenia experta",
-        "icon": "icons/hero_skills/skill_magic_primal_3"
-      },
-      {
-        "skillId": "skill_enlightenment",
-        "skillName": "Percepción experta",
-        "icon": "icons/hero_skills/skill_enlightenment_3"
-      },
-      {
-        "skillId": "skill_tactics",
-        "skillName": "Tácticas expertas",
-        "icon": "icons/hero_skills/skill_tactics_3"
+        "skillId": "skill_sub_class_19",
+        "skillName": "skill_sub_class_19",
+        "icon": null
       }
     ],
     "statLabels": {
@@ -966,41 +918,107 @@
     }
   },
   {
-    "id": "sub_class_unfrozen_magic_2",
-    "name": "Insondable",
+    "id": "sub_class_unfrozen_might_general_1",
+    "name": "Imparable",
+    "faction": "unfrozen",
+    "factionDisplay": "Cisma",
+    "classType": "might",
+    "classDisplay": "Juramentado",
+    "icon": "icons/hero_sub_classes/sub_class_unfrozen_might_4_icon",
+    "description": "El héroe obtiene <style=Positive_effect>+<resolved>8</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
+    "factionIcon": "icons/fractions/unfrozen_icon",
+    "classIcon": "icons/hero_classes/might_unfrozen_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_5",
+        "skillName": "skill_sub_class_5",
+        "icon": null
+      },
+      {
+        "skillId": "skill_sub_class_20",
+        "skillName": "skill_sub_class_20",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_unfrozen_magic_general_1",
+    "name": "Imparable",
     "faction": "unfrozen",
     "factionDisplay": "Cisma",
     "classType": "magic",
     "classDisplay": "Portavoz de la Grieta",
-    "icon": "icons/hero_sub_classes/sub_class_unfrozen_magic_2_icon",
-    "description": "Todos los enemigos infligen siempre el daño mínimo y reciben el daño máximo.",
+    "icon": "icons/hero_sub_classes/sub_class_unfrozen_magic_4_icon",
+    "description": "El héroe obtiene <style=Positive_effect>+<resolved>8</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
     "factionIcon": "icons/fractions/unfrozen_icon",
     "classIcon": "icons/hero_classes/magic_unfrozen_icon",
     "requiredSkills": [
       {
-        "skillId": "skill_protection",
-        "skillName": "Defensa experta",
-        "icon": "icons/hero_skills/skill_protection_3"
+        "skillId": "skill_sub_class_5",
+        "skillName": "skill_sub_class_5",
+        "icon": null
       },
       {
-        "skillId": "skill_summoner",
-        "skillName": "Invocar avatar experta",
-        "icon": "icons/hero_skills/skill_summoner_3"
+        "skillId": "skill_sub_class_20",
+        "skillName": "skill_sub_class_20",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_unfrozen_might_general_2",
+    "name": "Insensible",
+    "faction": "unfrozen",
+    "factionDisplay": "Cisma",
+    "classType": "might",
+    "classDisplay": "Juramentado",
+    "icon": "icons/hero_sub_classes/sub_class_unfrozen_might_5_icon",
+    "description": "Otorga una nueva aptitud de batalla. Permite al héroe matar a una formación amistosa objetivo y restaurar una cantidad de maná equivalente al número de unidades que contiene.",
+    "factionIcon": "icons/fractions/unfrozen_icon",
+    "classIcon": "icons/hero_classes/might_unfrozen_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_4",
+        "skillName": "skill_sub_class_4",
+        "icon": null
       },
       {
-        "skillId": "skill_magic_space",
-        "skillName": "Magia arcana experta",
-        "icon": "icons/hero_skills/skill_magic_space_3"
+        "skillId": "skill_sub_class_14",
+        "skillName": "skill_sub_class_14",
+        "icon": null
+      }
+    ],
+    "statLabels": {
+      "requiredSkills": "Habilidades necesarias"
+    }
+  },
+  {
+    "id": "sub_class_unfrozen_magic_general_2",
+    "name": "Insensible",
+    "faction": "unfrozen",
+    "factionDisplay": "Cisma",
+    "classType": "magic",
+    "classDisplay": "Portavoz de la Grieta",
+    "icon": "icons/hero_sub_classes/sub_class_unfrozen_magic_5_icon",
+    "description": "Otorga una nueva aptitud de batalla. Permite al héroe matar a una formación amistosa objetivo y restaurar una cantidad de maná equivalente al número de unidades que contiene.",
+    "factionIcon": "icons/fractions/unfrozen_icon",
+    "classIcon": "icons/hero_classes/magic_unfrozen_icon",
+    "requiredSkills": [
+      {
+        "skillId": "skill_sub_class_4",
+        "skillName": "skill_sub_class_4",
+        "icon": null
       },
       {
-        "skillId": "skill_luck",
-        "skillName": "Suerte experta",
-        "icon": "icons/hero_skills/skill_luck_3"
-      },
-      {
-        "skillId": "skill_logistic",
-        "skillName": "Logística experta",
-        "icon": "icons/hero_skills/skill_logistic_3"
+        "skillId": "skill_sub_class_14",
+        "skillName": "skill_sub_class_14",
+        "icon": null
       }
     ],
     "statLabels": {

@@ -9,7 +9,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_main_level_1",
     "category": "mains",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Otorga al reino <resolved>500</resolved> de oro, puntos de ley y puntos de astrología al día. +<resolved>1</resolved> al límite de héroes.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>500</resolved></style> de oro, puntos de ley y puntos de astrología al día. <style=Positive_effect>+<resolved>1</resolved></style> al límite de héroes.",
     "costs": [
       {
         "resourceName": "gold",
@@ -35,7 +35,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_main_level_2",
     "category": "mains",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Otorga al reino <resolved>750</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>750</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
     "costs": [
       {
         "resourceName": "gold",
@@ -66,17 +66,17 @@
       {
         "sid": "main_building_1",
         "iconPath": "icons/cities_buildings/main_building_1",
-        "description": "Produce <resolved>500</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_2",
         "iconPath": "icons/cities_buildings/main_building_2",
-        "description": "Produce <resolved>500</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_3",
         "iconPath": "icons/cities_buildings/main_building_3",
-        "description": "Produce <resolved>500</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -91,7 +91,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_main_level_3",
     "category": "mains",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Otorga al reino <resolved>1000</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>1000</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
     "costs": [
       {
         "resourceName": "gold",
@@ -122,17 +122,17 @@
       {
         "sid": "main_building_4",
         "iconPath": "icons/cities_buildings/main_building_4",
-        "description": "Produce <resolved>1000</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_5",
         "iconPath": "icons/cities_buildings/main_building_5",
-        "description": "Produce <resolved>1000</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_6",
         "iconPath": "icons/cities_buildings/main_building_6",
-        "description": "Produce <resolved>1000</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -1111,7 +1111,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_bank",
     "category": "banks",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Produce <resolved>1000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1151,7 +1151,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_treasury",
     "category": "banks",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Produce <resolved>2000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>2000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1200,7 +1200,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_resource_depot",
     "category": "banks",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Produce <resolved>1</resolved> cristal(es) al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> cristal(es) al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1237,7 +1237,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_resource_depot_2",
     "category": "banks",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Produce <resolved>5</resolved> de polvo alquímico al día.",
+    "description": "Produce <style=Positive_effect><resolved>5</resolved></style> de polvo alquímico al día.",
     "costs": [
       {
         "resourceName": "gemstones",
@@ -1303,7 +1303,7 @@
       {
         "sid": "siege_walls_2_demon",
         "iconPath": "icons/cities_buildings/siege_walls_2_demon",
-        "description": "Aparecen trampas en el campo de batalla. Infligen daño y detienen a cualquier criatura que las pise."
+        "description": "Aparecen trampas en el campo de batalla. Infligen daño [icon:PDMG] y detienen a cualquier criatura que las pise."
       },
       {
         "sid": "siege_walls_3",
@@ -1323,7 +1323,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_walls_level_2",
     "category": "walls",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen +<resolved>50</resolved> % de unidades.",
+    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1355,12 +1355,12 @@
       {
         "sid": "siege_walls_5",
         "iconPath": "icons/cities_buildings/siege_walls_5",
-        "description": "Mejora las torres. Infligen un <resolved>150</resolved> % de daño."
+        "description": "Mejora las torres. Infligen un <style=Positive_effect><resolved>150</resolved> % [icon:PDMG]</style> de daño."
       },
       {
         "sid": "siege_walls_6",
         "iconPath": "icons/cities_buildings/siege_walls_6",
-        "description": "+<resolved>50</resolved> % de durabilidad a todas las estructuras defensivas."
+        "description": "<style=Positive_effect>+<resolved>50</resolved> %</style> de durabilidad a todas las estructuras defensivas."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -1375,7 +1375,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_walls_level_3",
     "category": "walls",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1402,7 +1402,7 @@
       {
         "sid": "siege_walls_7_demon",
         "iconPath": "icons/cities_buildings/siege_walls_7_demon",
-        "description": "Mejora la torre principal. Ahora inflige daño a todos los enemigos adyacentes al objetivo."
+        "description": "Mejora la torre principal. Ahora inflige daño [icon:PDMG] a todos los enemigos adyacentes al objetivo."
       },
       {
         "sid": "siege_walls_8_demon",
@@ -1412,7 +1412,7 @@
       {
         "sid": "siege_walls_9_demon",
         "iconPath": "icons/cities_buildings/siege_walls_9_demon",
-        "description": "Mejora la torre principal. Ahora inflige un <resolved>300</resolved> % de daño."
+        "description": "Mejora la torre principal. Ahora inflige un <style=Positive_effect><resolved>300</resolved> % [icon:PDMG]</style> de daño."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -1427,7 +1427,7 @@
     "iconPath": "icons/cities_buildings/demon/demon_build_beelzebubs_hand_icon",
     "category": "heroBonusBanks",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Otorga +<resolved>2</resolved> de ataque a cualquier héroe visitante.",
+    "description": "Otorga <style=Positive_effect>+<resolved>2</resolved> [icon:ATK]</style> de ataque a cualquier héroe visitante.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1497,7 +1497,7 @@
     "iconPath": "icons/cities_buildings/demon/d_build_graal",
     "category": "graals",
     "factionIcon": "icons/fractions/hive_icon",
-    "description": "Todas las criaturas amistosas obtienen +<resolved>10</resolved> de ataque en combate. +<resolved>50</resolved> % de daño por golpe de suerte, incluido el daño por hechizos de héroes. Las viviendas de esta ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Todas las criaturas amistosas obtienen <style=Positive_effect>+<resolved>10</resolved></style> de ataque en combate. <style=Positive_effect>+<resolved>50</resolved> % [icon:PDMG]</style> de daño por golpe de suerte, incluido el daño por hechizos de héroes. Las viviendas de esta ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "graal",
@@ -1523,7 +1523,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_main_level_1",
     "category": "mains",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Otorga al reino <resolved>500</resolved> de oro, puntos de ley y puntos de astrología al día. +<resolved>1</resolved> al límite de héroes.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>500</resolved></style> de oro, puntos de ley y puntos de astrología al día. <style=Positive_effect>+<resolved>1</resolved></style> al límite de héroes.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1549,7 +1549,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_main_level_2",
     "category": "mains",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Otorga al reino <resolved>750</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>750</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1580,17 +1580,17 @@
       {
         "sid": "main_building_1",
         "iconPath": "icons/cities_buildings/main_building_1",
-        "description": "Produce <resolved>500</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_2",
         "iconPath": "icons/cities_buildings/main_building_2",
-        "description": "Produce <resolved>500</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_3",
         "iconPath": "icons/cities_buildings/main_building_3",
-        "description": "Produce <resolved>500</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -1605,7 +1605,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_main_level_3",
     "category": "mains",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Otorga al reino <resolved>1000</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>1000</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
     "costs": [
       {
         "resourceName": "gold",
@@ -1636,17 +1636,17 @@
       {
         "sid": "main_building_4",
         "iconPath": "icons/cities_buildings/main_building_4",
-        "description": "Produce <resolved>1000</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_5",
         "iconPath": "icons/cities_buildings/main_building_5",
-        "description": "Produce <resolved>1000</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_6",
         "iconPath": "icons/cities_buildings/main_building_6",
-        "description": "Produce <resolved>1000</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -2728,7 +2728,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_bank",
     "category": "banks",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Produce <resolved>1000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -2768,7 +2768,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_treasury",
     "category": "banks",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Produce <resolved>2000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>2000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -2817,7 +2817,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_resource_depot",
     "category": "banks",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Produce <resolved>1</resolved> gema(s) al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> gema(s) al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -2854,7 +2854,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_resource_depot_2",
     "category": "banks",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Produce <resolved>5</resolved> de polvo alquímico al día.",
+    "description": "Produce <style=Positive_effect><resolved>5</resolved></style> de polvo alquímico al día.",
     "costs": [
       {
         "resourceName": "gemstones",
@@ -2920,7 +2920,7 @@
       {
         "sid": "siege_walls_2_dungeon",
         "iconPath": "icons/cities_buildings/siege_walls_2_dungeon",
-        "description": "Aparecen trampas en el campo de batalla. Infligen daño y detienen a cualquier criatura que las pise."
+        "description": "Aparecen trampas en el campo de batalla. Infligen daño [icon:PDMG] y detienen a cualquier criatura que las pise."
       },
       {
         "sid": "siege_walls_3",
@@ -2940,7 +2940,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_walls_level_2",
     "category": "walls",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen +<resolved>50</resolved> % de unidades.",
+    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -2972,12 +2972,12 @@
       {
         "sid": "siege_walls_5",
         "iconPath": "icons/cities_buildings/siege_walls_5",
-        "description": "Mejora las torres. Infligen un <resolved>150</resolved> % de daño."
+        "description": "Mejora las torres. Infligen un <style=Positive_effect><resolved>150</resolved> % [icon:PDMG]</style> de daño."
       },
       {
         "sid": "siege_walls_6",
         "iconPath": "icons/cities_buildings/siege_walls_6",
-        "description": "+<resolved>50</resolved> % de durabilidad a todas las estructuras defensivas."
+        "description": "<style=Positive_effect>+<resolved>50</resolved> %</style> de durabilidad a todas las estructuras defensivas."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -2992,7 +2992,7 @@
     "iconPath": "icons/cities_buildings/dungeon/g_build_walls_level_3",
     "category": "walls",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -3019,7 +3019,7 @@
       {
         "sid": "siege_walls_7_dungeon",
         "iconPath": "icons/cities_buildings/siege_walls_7_dungeon",
-        "description": "Mejora la torre principal. Ahora inflige daño a todos los enemigos adyacentes al objetivo."
+        "description": "Mejora la torre principal. Ahora inflige daño [icon:PDMG] a todos los enemigos adyacentes al objetivo."
       },
       {
         "sid": "siege_walls_8_dungeon",
@@ -3029,7 +3029,7 @@
       {
         "sid": "siege_walls_9_dungeon",
         "iconPath": "icons/cities_buildings/siege_walls_9_dungeon",
-        "description": "Mejora la torre principal. Ahora inflige un <resolved>300</resolved> % de daño."
+        "description": "Mejora la torre principal. Ahora inflige un <style=Positive_effect><resolved>300</resolved> % [icon:PDMG]</style> de daño."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -3096,7 +3096,7 @@
     "iconPath": "icons/cities_buildings/dungeon/dungeon_build_spy_network",
     "category": "graals",
     "factionIcon": "icons/fractions/dungeon_icon",
-    "description": "Elimina por completo la niebla de guerra. Las viviendas de esta ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Elimina por completo la niebla de guerra. Las viviendas de esta ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "graal",
@@ -3122,7 +3122,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_main_level_1",
     "category": "mains",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Otorga al reino <resolved>500</resolved> de oro, puntos de ley y puntos de astrología al día. +<resolved>1</resolved> al límite de héroes.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>500</resolved></style> de oro, puntos de ley y puntos de astrología al día. <style=Positive_effect>+<resolved>1</resolved></style> al límite de héroes.",
     "costs": [
       {
         "resourceName": "gold",
@@ -3148,7 +3148,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_main_level_2",
     "category": "mains",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Otorga al reino <resolved>750</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>750</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
     "costs": [
       {
         "resourceName": "gold",
@@ -3179,17 +3179,17 @@
       {
         "sid": "main_building_1",
         "iconPath": "icons/cities_buildings/main_building_1",
-        "description": "Produce <resolved>500</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_2",
         "iconPath": "icons/cities_buildings/main_building_2",
-        "description": "Produce <resolved>500</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_3",
         "iconPath": "icons/cities_buildings/main_building_3",
-        "description": "Produce <resolved>500</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -3204,7 +3204,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_main_level_3",
     "category": "mains",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Otorga al reino <resolved>1000</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>1000</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
     "costs": [
       {
         "resourceName": "gold",
@@ -3235,17 +3235,17 @@
       {
         "sid": "main_building_4",
         "iconPath": "icons/cities_buildings/main_building_4",
-        "description": "Produce <resolved>1000</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_5",
         "iconPath": "icons/cities_buildings/main_building_5",
-        "description": "Produce <resolved>1000</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_6",
         "iconPath": "icons/cities_buildings/main_building_6",
-        "description": "Produce <resolved>1000</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -4217,7 +4217,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_bank",
     "category": "banks",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Produce <resolved>1000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4257,7 +4257,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_treasury",
     "category": "banks",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Produce <resolved>2000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>2000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4306,7 +4306,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_resource_depot",
     "category": "banks",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Produce <resolved>1</resolved> gema(s) al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> gema(s) al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4343,7 +4343,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_resource_depot_2",
     "category": "banks",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Produce <resolved>5</resolved> de polvo alquímico al día.",
+    "description": "Produce <style=Positive_effect><resolved>5</resolved></style> de polvo alquímico al día.",
     "costs": [
       {
         "resourceName": "gemstones",
@@ -4409,7 +4409,7 @@
       {
         "sid": "siege_walls_2_human",
         "iconPath": "icons/cities_buildings/siege_walls_2_human",
-        "description": "Aparecen trampas en el campo de batalla. Infligen daño y detienen a cualquier criatura que las pise."
+        "description": "Aparecen trampas en el campo de batalla. Infligen daño [icon:PDMG] y detienen a cualquier criatura que las pise."
       },
       {
         "sid": "siege_walls_3",
@@ -4429,7 +4429,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_walls_level_2",
     "category": "walls",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen +<resolved>50</resolved> % de unidades.",
+    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4461,12 +4461,12 @@
       {
         "sid": "siege_walls_5",
         "iconPath": "icons/cities_buildings/siege_walls_5",
-        "description": "Mejora las torres. Infligen un <resolved>150</resolved> % de daño."
+        "description": "Mejora las torres. Infligen un <style=Positive_effect><resolved>150</resolved> % [icon:PDMG]</style> de daño."
       },
       {
         "sid": "siege_walls_6",
         "iconPath": "icons/cities_buildings/siege_walls_6",
-        "description": "+<resolved>50</resolved> % de durabilidad a todas las estructuras defensivas."
+        "description": "<style=Positive_effect>+<resolved>50</resolved> %</style> de durabilidad a todas las estructuras defensivas."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -4481,7 +4481,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_walls_level_3",
     "category": "walls",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4508,7 +4508,7 @@
       {
         "sid": "siege_walls_7_human",
         "iconPath": "icons/cities_buildings/siege_walls_7_human",
-        "description": "Mejora la torre principal. Ahora inflige daño a todos los enemigos adyacentes al objetivo."
+        "description": "Mejora la torre principal. Ahora inflige daño [icon:PDMG] a todos los enemigos adyacentes al objetivo."
       },
       {
         "sid": "siege_walls_8_human",
@@ -4518,7 +4518,7 @@
       {
         "sid": "siege_walls_9_human",
         "iconPath": "icons/cities_buildings/siege_walls_9_human",
-        "description": "Mejora la torre principal. Ahora inflige un <resolved>300</resolved> % de daño."
+        "description": "Mejora la torre principal. Ahora inflige un <style=Positive_effect><resolved>300</resolved> % [icon:PDMG]</style> de daño."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -4605,7 +4605,7 @@
     "iconPath": "icons/cities_buildings/human/h_build_golden_calf",
     "category": "graals",
     "factionIcon": "icons/fractions/human_icon",
-    "description": "Las ciudades del propietario producen <resolved>1000</resolved> de oro y <resolved>1</resolved> de cada otro recurso al día. Las viviendas de esta ciudad producen +<resolved>100</resolved> % unidades.",
+    "description": "Las ciudades del propietario producen <style=Positive_effect><resolved>1000</resolved></style> de oro y <style=Positive_effect><resolved>1</resolved></style> de cada otro recurso al día. Las viviendas de esta ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> unidades.",
     "costs": [
       {
         "resourceName": "graal",
@@ -4631,7 +4631,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_main_level_1",
     "category": "mains",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Otorga al reino <resolved>500</resolved> de oro, puntos de ley y puntos de astrología al día. +<resolved>1</resolved> al límite de héroes.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>500</resolved></style> de oro, puntos de ley y puntos de astrología al día. <style=Positive_effect>+<resolved>1</resolved></style> al límite de héroes.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4657,7 +4657,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_main_level_2",
     "category": "mains",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Otorga al reino <resolved>750</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>750</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4688,17 +4688,17 @@
       {
         "sid": "main_building_1",
         "iconPath": "icons/cities_buildings/main_building_1",
-        "description": "Produce <resolved>500</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_2",
         "iconPath": "icons/cities_buildings/main_building_2",
-        "description": "Produce <resolved>500</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_3",
         "iconPath": "icons/cities_buildings/main_building_3",
-        "description": "Produce <resolved>500</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -4713,7 +4713,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_main_level_3",
     "category": "mains",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Otorga al reino <resolved>1000</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>1000</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
     "costs": [
       {
         "resourceName": "gold",
@@ -4744,17 +4744,17 @@
       {
         "sid": "main_building_4",
         "iconPath": "icons/cities_buildings/main_building_4",
-        "description": "Produce <resolved>1000</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_5",
         "iconPath": "icons/cities_buildings/main_building_5",
-        "description": "Produce <resolved>1000</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_6",
         "iconPath": "icons/cities_buildings/main_building_6",
-        "description": "Produce <resolved>1000</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -5805,7 +5805,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_bank",
     "category": "banks",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Produce <resolved>1000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -5845,7 +5845,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_treasury",
     "category": "banks",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Produce <resolved>2000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>2000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -5894,7 +5894,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_resource_depot",
     "category": "banks",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Produce <resolved>1</resolved> cristal(es) al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> cristal(es) al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -5931,7 +5931,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_resource_depot_2",
     "category": "banks",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Produce <resolved>5</resolved> de polvo alquímico al día.",
+    "description": "Produce <style=Positive_effect><resolved>5</resolved></style> de polvo alquímico al día.",
     "costs": [
       {
         "resourceName": "gemstones",
@@ -5997,7 +5997,7 @@
       {
         "sid": "siege_walls_2_nature",
         "iconPath": "icons/cities_buildings/siege_walls_2_nature",
-        "description": "Aparecen trampas en el campo de batalla. Infligen daño y detienen a cualquier criatura que las pise."
+        "description": "Aparecen trampas en el campo de batalla. Infligen daño [icon:PDMG] y detienen a cualquier criatura que las pise."
       },
       {
         "sid": "siege_walls_3",
@@ -6017,7 +6017,7 @@
     "iconPath": "icons/cities_buildings/nature/n_build_walls_level_2",
     "category": "walls",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen +<resolved>50</resolved> % de unidades.",
+    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -6049,12 +6049,12 @@
       {
         "sid": "siege_walls_5",
         "iconPath": "icons/cities_buildings/siege_walls_5",
-        "description": "Mejora las torres. Infligen un <resolved>150</resolved> % de daño."
+        "description": "Mejora las torres. Infligen un <style=Positive_effect><resolved>150</resolved> % [icon:PDMG]</style> de daño."
       },
       {
         "sid": "siege_walls_6",
         "iconPath": "icons/cities_buildings/siege_walls_6",
-        "description": "+<resolved>50</resolved> % de durabilidad a todas las estructuras defensivas."
+        "description": "<style=Positive_effect>+<resolved>50</resolved> %</style> de durabilidad a todas las estructuras defensivas."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -6069,7 +6069,7 @@
     "iconPath": "icons/cities_buildings/nature/n_build_walls_level_3",
     "category": "walls",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -6096,7 +6096,7 @@
       {
         "sid": "siege_walls_7_nature",
         "iconPath": "icons/cities_buildings/siege_walls_7_nature",
-        "description": "Mejora la torre principal. Ahora inflige daño a todos los enemigos adyacentes al objetivo."
+        "description": "Mejora la torre principal. Ahora inflige daño [icon:PDMG] a todos los enemigos adyacentes al objetivo."
       },
       {
         "sid": "siege_walls_8_nature",
@@ -6106,7 +6106,7 @@
       {
         "sid": "siege_walls_9_nature",
         "iconPath": "icons/cities_buildings/siege_walls_9_nature",
-        "description": "Mejora la torre principal. Ahora inflige un <resolved>300</resolved> % de daño."
+        "description": "Mejora la torre principal. Ahora inflige un <style=Positive_effect><resolved>300</resolved> % [icon:PDMG]</style> de daño."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -6121,7 +6121,7 @@
     "iconPath": "icons/cities_buildings/nature/build_mother_nature_icon",
     "category": "heroBonusBanks",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "Otorga +<resolved>2</resolved> de poder de hechizo a cualquier héroe visitante.",
+    "description": "Otorga <style=Positive_effect>+<resolved>2</resolved> [icon:SP]</style> de poder de hechizo a cualquier héroe visitante.",
     "costs": [
       {
         "resourceName": "gold",
@@ -6191,7 +6191,7 @@
     "iconPath": "icons/cities_buildings/nature/nature_build_spring_of_life",
     "category": "graals",
     "factionIcon": "icons/fractions/spring_icon",
-    "description": "+<resolved>1</resolved> al crecimiento de todas las criaturas en todas tus ciudades. Las viviendas de esta ciudad producen +<resolved>100</resolved> % unidades.",
+    "description": "<style=Positive_effect>+<resolved>1</resolved></style> al crecimiento de todas las criaturas en todas tus ciudades. Las viviendas de esta ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> unidades.",
     "costs": [
       {
         "resourceName": "graal",
@@ -6217,7 +6217,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_main_level_1",
     "category": "mains",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Otorga al reino <resolved>500</resolved> de oro, puntos de ley y puntos de astrología al día. +<resolved>1</resolved> al límite de héroes.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>500</resolved></style> de oro, puntos de ley y puntos de astrología al día. <style=Positive_effect>+<resolved>1</resolved></style> al límite de héroes.",
     "costs": [
       {
         "resourceName": "gold",
@@ -6243,7 +6243,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_main_level_2",
     "category": "mains",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Otorga al reino <resolved>750</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>750</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
     "costs": [
       {
         "resourceName": "gold",
@@ -6274,17 +6274,17 @@
       {
         "sid": "main_building_1",
         "iconPath": "icons/cities_buildings/main_building_1",
-        "description": "Produce <resolved>500</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_2",
         "iconPath": "icons/cities_buildings/main_building_2",
-        "description": "Produce <resolved>500</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_3",
         "iconPath": "icons/cities_buildings/main_building_3",
-        "description": "Produce <resolved>500</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -6299,7 +6299,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_main_level_3",
     "category": "mains",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Otorga al reino <resolved>1000</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>1000</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
     "costs": [
       {
         "resourceName": "gold",
@@ -6330,17 +6330,17 @@
       {
         "sid": "main_building_4",
         "iconPath": "icons/cities_buildings/main_building_4",
-        "description": "Produce <resolved>1000</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_5",
         "iconPath": "icons/cities_buildings/main_building_5",
-        "description": "Produce <resolved>1000</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_6",
         "iconPath": "icons/cities_buildings/main_building_6",
-        "description": "Produce <resolved>1000</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -7324,7 +7324,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_bank",
     "category": "banks",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Produce <resolved>1000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7364,7 +7364,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_treasure",
     "category": "banks",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Produce <resolved>2000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>2000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7413,7 +7413,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_resource_silo",
     "category": "banks",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Produce <resolved>1</resolved> de mercurio al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> de mercurio al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7450,7 +7450,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_resource_silo_2",
     "category": "banks",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Produce <resolved>5</resolved> de polvo alquímico al día.",
+    "description": "Produce <style=Positive_effect><resolved>5</resolved></style> de polvo alquímico al día.",
     "costs": [
       {
         "resourceName": "gemstones",
@@ -7516,7 +7516,7 @@
       {
         "sid": "siege_walls_2_undead",
         "iconPath": "icons/cities_buildings/siege_walls_2_undead",
-        "description": "Aparecen trampas en el campo de batalla. Infligen daño y detienen a cualquier criatura que las pise."
+        "description": "Aparecen trampas en el campo de batalla. Infligen daño [icon:PDMG] y detienen a cualquier criatura que las pise."
       },
       {
         "sid": "siege_walls_3",
@@ -7536,7 +7536,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_walls_level_2",
     "category": "walls",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen +<resolved>50</resolved> % de unidades.",
+    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7568,12 +7568,12 @@
       {
         "sid": "siege_walls_5",
         "iconPath": "icons/cities_buildings/siege_walls_5",
-        "description": "Mejora las torres. Infligen un <resolved>150</resolved> % de daño."
+        "description": "Mejora las torres. Infligen un <style=Positive_effect><resolved>150</resolved> % [icon:PDMG]</style> de daño."
       },
       {
         "sid": "siege_walls_6",
         "iconPath": "icons/cities_buildings/siege_walls_6",
-        "description": "+<resolved>50</resolved> % de durabilidad a todas las estructuras defensivas."
+        "description": "<style=Positive_effect>+<resolved>50</resolved> %</style> de durabilidad a todas las estructuras defensivas."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -7588,7 +7588,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_walls_level_3",
     "category": "walls",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7615,7 +7615,7 @@
       {
         "sid": "siege_walls_7_undead",
         "iconPath": "icons/cities_buildings/siege_walls_7_undead",
-        "description": "Mejora la torre principal. Ahora inflige daño a todos los enemigos adyacentes al objetivo."
+        "description": "Mejora la torre principal. Ahora inflige daño [icon:PDMG] a todos los enemigos adyacentes al objetivo."
       },
       {
         "sid": "siege_walls_8_undead",
@@ -7625,7 +7625,7 @@
       {
         "sid": "siege_walls_9_undead",
         "iconPath": "icons/cities_buildings/siege_walls_9_undead",
-        "description": "Mejora la torre principal. Ahora inflige un <resolved>300</resolved> % de daño."
+        "description": "Mejora la torre principal. Ahora inflige un <style=Positive_effect><resolved>300</resolved> % [icon:PDMG]</style> de daño."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -7718,7 +7718,7 @@
     "iconPath": "icons/cities_buildings/undead/n_build_gaping_maw",
     "category": "graals",
     "factionIcon": "icons/fractions/undead_icon",
-    "description": "Todas las criaturas amistosas obtienen +<resolved>10</resolved> de defensa y reciben -<resolved>50</resolved> % de daño por golpe de suerte en combate (incluido el daño por hechizos). Las viviendas de esta ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Todas las criaturas amistosas obtienen <style=Positive_effect>+<resolved>10</resolved> [icon:DEF]</style> de defensa y reciben <style=Positive_effect>-<resolved>50</resolved> % [icon:PDMG]</style> de daño por golpe de suerte en combate (incluido el daño por hechizos). Las viviendas de esta ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "graal",
@@ -7744,7 +7744,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_main_level_1",
     "category": "mains",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Otorga al reino <resolved>500</resolved> de oro, puntos de ley y puntos de astrología al día. +<resolved>1</resolved> al límite de héroes.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>500</resolved></style> de oro, puntos de ley y puntos de astrología al día. <style=Positive_effect>+<resolved>1</resolved></style> al límite de héroes.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7770,7 +7770,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_main_level_2",
     "category": "mains",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Otorga al reino <resolved>750</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>750</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 1.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7801,17 +7801,17 @@
       {
         "sid": "main_building_1",
         "iconPath": "icons/cities_buildings/main_building_1",
-        "description": "Produce <resolved>500</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_2",
         "iconPath": "icons/cities_buildings/main_building_2",
-        "description": "Produce <resolved>500</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_3",
         "iconPath": "icons/cities_buildings/main_building_3",
-        "description": "Produce <resolved>500</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>500</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -7826,7 +7826,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_main_level_3",
     "category": "mains",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Otorga al reino <resolved>1000</resolved> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
+    "description": "Otorga al reino <style=Positive_effect><resolved>1000</resolved></style> de oro, puntos de ley y puntos de astrología al día. Permite al propietario elegir una mejora económica de nivel 2.",
     "costs": [
       {
         "resourceName": "gold",
@@ -7857,17 +7857,17 @@
       {
         "sid": "main_building_4",
         "iconPath": "icons/cities_buildings/main_building_4",
-        "description": "Produce <resolved>1000</resolved> de oro más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro más al día."
       },
       {
         "sid": "main_building_5",
         "iconPath": "icons/cities_buildings/main_building_5",
-        "description": "Produce <resolved>1000</resolved> puntos de ley más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de ley más al día."
       },
       {
         "sid": "main_building_6",
         "iconPath": "icons/cities_buildings/main_building_6",
-        "description": "Produce <resolved>1000</resolved> puntos de astrología más al día."
+        "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> puntos de astrología más al día."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -8888,7 +8888,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_bank",
     "category": "banks",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Produce <resolved>1000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>1000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -8928,7 +8928,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_treasury",
     "category": "banks",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Produce <resolved>2000</resolved> de oro al día.",
+    "description": "Produce <style=Positive_effect><resolved>2000</resolved></style> de oro al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -8977,7 +8977,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_resource_depot",
     "category": "banks",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Produce <resolved>1</resolved> de mercurio al día.",
+    "description": "Produce <style=Positive_effect><resolved>1</resolved></style> de mercurio al día.",
     "costs": [
       {
         "resourceName": "gold",
@@ -9014,7 +9014,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_resource_depot_2",
     "category": "banks",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Produce <resolved>5</resolved> de polvo alquímico al día.",
+    "description": "Produce <style=Positive_effect><resolved>5</resolved></style> de polvo alquímico al día.",
     "costs": [
       {
         "resourceName": "gemstones",
@@ -9080,7 +9080,7 @@
       {
         "sid": "siege_walls_2_unfrozen",
         "iconPath": "icons/cities_buildings/siege_walls_2_unfrozen",
-        "description": "Aparecen trampas en el campo de batalla. Infligen daño y detienen a cualquier criatura que las pise."
+        "description": "Aparecen trampas en el campo de batalla. Infligen daño [icon:PDMG] y detienen a cualquier criatura que las pise."
       },
       {
         "sid": "siege_walls_3",
@@ -9100,7 +9100,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_walls_level_2",
     "category": "walls",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen +<resolved>50</resolved> % de unidades.",
+    "description": "Añade dos torres a las almenas que disparan a los atacantes durante los asedios. Permite al constructor elegir una mejora defensiva de nivel 2. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>50</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -9132,12 +9132,12 @@
       {
         "sid": "siege_walls_5",
         "iconPath": "icons/cities_buildings/siege_walls_5",
-        "description": "Mejora las torres. Infligen un <resolved>150</resolved> % de daño."
+        "description": "Mejora las torres. Infligen un <style=Positive_effect><resolved>150</resolved> % [icon:PDMG]</style> de daño."
       },
       {
         "sid": "siege_walls_6",
         "iconPath": "icons/cities_buildings/siege_walls_6",
-        "description": "+<resolved>50</resolved> % de durabilidad a todas las estructuras defensivas."
+        "description": "<style=Positive_effect>+<resolved>50</resolved> %</style> de durabilidad a todas las estructuras defensivas."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -9152,7 +9152,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_walls_level_3",
     "category": "walls",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen +<resolved>100</resolved> % de unidades.",
+    "description": "Añade una gran torre más a las almenas que dispara a los atacantes durante los asedios y se asienta junto a la muralla. Permite al constructor elegir una mejora defensiva de nivel 3. Las viviendas de la ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> de unidades.",
     "costs": [
       {
         "resourceName": "gold",
@@ -9179,7 +9179,7 @@
       {
         "sid": "siege_walls_7_unfrozen",
         "iconPath": "icons/cities_buildings/siege_walls_7_unfrozen",
-        "description": "Mejora la torre principal. Ahora inflige daño a todos los enemigos adyacentes al objetivo."
+        "description": "Mejora la torre principal. Ahora inflige daño [icon:PDMG] a todos los enemigos adyacentes al objetivo."
       },
       {
         "sid": "siege_walls_8_unfrozen",
@@ -9189,7 +9189,7 @@
       {
         "sid": "siege_walls_9_unfrozen",
         "iconPath": "icons/cities_buildings/siege_walls_9_unfrozen",
-        "description": "Mejora la torre principal. Ahora inflige un <resolved>300</resolved> % de daño."
+        "description": "Mejora la torre principal. Ahora inflige un <style=Positive_effect><resolved>300</resolved> % [icon:PDMG]</style> de daño."
       }
     ],
     "upgradesLabel": "Mejoras"
@@ -9204,7 +9204,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_endless_library",
     "category": "heroBonusBanks",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Otorga +<resolved>2</resolved> de conocimiento a cualquier héroe visitante.",
+    "description": "Otorga <style=Positive_effect>+<resolved>2</resolved> [icon:KNW]</style> de conocimiento a cualquier héroe visitante.",
     "costs": [
       {
         "resourceName": "gold",
@@ -9274,7 +9274,7 @@
     "iconPath": "icons/cities_buildings/unfrozen/u_build_frigid_firmament",
     "category": "graals",
     "factionIcon": "icons/fractions/unfrozen_icon",
-    "description": "Construir una cofradía de magos en esta ciudad desbloquea todos los hechizos del rango correspondiente. Las viviendas de esta ciudad producen +<resolved>100</resolved> % unidades.",
+    "description": "Construir una cofradía de magos en esta ciudad desbloquea todos los hechizos del rango correspondiente. Las viviendas de esta ciudad producen <style=Positive_effect>+<resolved>100</resolved> %</style> unidades.",
     "costs": [
       {
         "resourceName": "graal",
