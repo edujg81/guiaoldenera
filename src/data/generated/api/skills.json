@@ -160,13 +160,13 @@
     "skillType": "Common",
     "level1": {
       "levelName": "Magia de batalla básica",
-      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>20</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Positive_effect><resolved>20</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
+      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>20</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Negative_effect><resolved>20</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
       "icon": "icons/hero_skills/skill_battlemage",
       "subSkillChoices": []
     },
     "level2": {
       "levelName": "Magia de batalla avanzada",
-      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>30</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Positive_effect><resolved>30</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
+      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>30</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Negative_effect><resolved>30</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
       "icon": "icons/hero_skills/skill_battlemage_2",
       "subSkillChoices": [
         {
@@ -197,7 +197,7 @@
     },
     "level3": {
       "levelName": "Magia de batalla experta",
-      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>40</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Positive_effect><resolved>40</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
+      "description": "El ataque y la defensa de las criaturas amistosas aumentan en un <style=Positive_effect><resolved>40</resolved> %</style> del poder de hechizo [icon:SP] y el conocimiento [icon:KNW] del héroe respectivamente, pero se reducen en un <style=Negative_effect><resolved>40</resolved> %</style> del ataque [icon:ATK] y la defensa [icon:DEF] del héroe.",
       "icon": "icons/hero_skills/skill_battlemage_3",
       "subSkillChoices": [
         {

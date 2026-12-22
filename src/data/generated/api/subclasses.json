@@ -115,7 +115,7 @@
     "classType": "might",
     "classDisplay": "Ejecutor",
     "icon": "icons/hero_sub_classes/sub_class_demons_magic_4_icon",
-    "description": "<style=Positive_effect>+<resolved>200</resolved> %</style> al crecimiento de criaturas en todas tus ciudades.",
+    "description": "<style=Positive_effect>+<resolved>100</resolved> %</style> al crecimiento de criaturas en todas tus ciudades.",
     "factionIcon": "icons/fractions/hive_icon",
     "classIcon": "icons/hero_classes/might_demon_icon",
     "requiredSkills": [
@@ -142,7 +142,7 @@
     "classType": "magic",
     "classDisplay": "Heraldo",
     "icon": "icons/hero_sub_classes/sub_class_demons_might_4_icon",
-    "description": "<style=Positive_effect>+<resolved>200</resolved> %</style> al crecimiento de criaturas en todas tus ciudades.",
+    "description": "<style=Positive_effect>+<resolved>100</resolved> %</style> al crecimiento de criaturas en todas tus ciudades.",
     "factionIcon": "icons/fractions/hive_icon",
     "classIcon": "icons/hero_classes/magic_demon_icon",
     "requiredSkills": [
@@ -925,7 +925,7 @@
     "classType": "might",
     "classDisplay": "Juramentado",
     "icon": "icons/hero_sub_classes/sub_class_unfrozen_might_4_icon",
-    "description": "El héroe obtiene <style=Positive_effect>+<resolved>8</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
+    "description": "El héroe obtiene <style=Positive_effect>+<resolved>5</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
     "factionIcon": "icons/fractions/unfrozen_icon",
     "classIcon": "icons/hero_classes/might_unfrozen_icon",
     "requiredSkills": [
@@ -952,7 +952,7 @@
     "classType": "magic",
     "classDisplay": "Portavoz de la Grieta",
     "icon": "icons/hero_sub_classes/sub_class_unfrozen_magic_4_icon",
-    "description": "El héroe obtiene <style=Positive_effect>+<resolved>8</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
+    "description": "El héroe obtiene <style=Positive_effect>+<resolved>5</resolved></style> de ataque [icon:ATK], defensa [icon:DEF], poder de hechizo [icon:SP] y conocimiento [icon:KNW].",
     "factionIcon": "icons/fractions/unfrozen_icon",
     "classIcon": "icons/hero_classes/magic_unfrozen_icon",
     "requiredSkills": [

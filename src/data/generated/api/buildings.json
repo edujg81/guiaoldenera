@@ -2202,11 +2202,6 @@
         "buildingName": "Anfiteatro",
         "buildingId": "dungeon_Build_Tier_3_L1",
         "iconPath": "icons/cities_buildings/dungeon/g_build_tier_3_level_1"
-      },
-      {
-        "buildingName": "Laberinto",
-        "buildingId": "dungeon_Build_Tier_4_L1",
-        "iconPath": "icons/cities_buildings/dungeon/g_build_tier_4_level_1"
       }
     ],
     "requirementsLabel": "Edificios necesarios",
@@ -9251,13 +9246,7 @@
     ],
     "costLabel": "Coste de construcción:",
     "effects": null,
-    "requirements": [
-      {
-        "buildingName": "Gran biblioteca",
-        "buildingId": "unfrozen_Build_Endless_Library_L1",
-        "iconPath": "icons/cities_buildings/unfrozen/u_build_endless_library"
-      }
-    ],
+    "requirements": null,
     "requirementsLabel": "Edificios necesarios",
     "recruitableUnits": null,
     "recruitableUnitsLabel": "Reclutar criaturas",
